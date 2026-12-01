@@ -1,0 +1,7 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: icr.io/cpopen/ibmcloud-object-storage-driver:1.9.20@sha256:130fd42e94a746237aa73d787f32fc97e6efb19eccbd9f6262c13298f7314bd2
+  - name: icr.io/cpopen/ibmcloud-object-storage-plugin:1.9.20@sha256:4417bb9935483bf52a2f1471b8c83c36689a84b6c985ba31dccb67435f5f3b83
+  - name: icr.io/cpopen/ibmcloud-object-storage/pause:3.10.2@sha256:43dd087d981ca391ea4aeb9d0d411dfc6e13647d17701d9aac84154aaa06a886
