@@ -1,0 +1,13 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-licensing-catalog@sha256:6c8e179fefe596de3d2e9b79638f498f97aaeec0eaa6865c07b5f635272218ad
+    packages:
+    - name: ibm-licensing-operator-app
+      channels:
+      - name: v4.2
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/cpfs/cpfs-utils:4.6.27@sha256:641c67b9de8bbb4a4d2e392dfb1e1687c3e22aca4f674c29277fca5090950f02
+  - name: icr.io/cpopen/ibm-licensing-catalog:cd-20261125-1740@sha256:6c8e179fefe596de3d2e9b79638f498f97aaeec0eaa6865c07b5f635272218ad

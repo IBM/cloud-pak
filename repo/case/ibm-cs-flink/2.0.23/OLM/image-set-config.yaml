@@ -1,0 +1,12 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-opencontent-flink-operator-catalog@sha256:6ebfa5d6796c0e46f4e68e5156ab7e7a1536ce561ea1669d7dfc5f9af357c9f2
+    packages:
+    - name: ibm-opencontent-flink
+      channels:
+      - name: v2.0
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/ibm-opencontent-flink-operator-catalog:cd-20261105-1153@sha256:6ebfa5d6796c0e46f4e68e5156ab7e7a1536ce561ea1669d7dfc5f9af357c9f2

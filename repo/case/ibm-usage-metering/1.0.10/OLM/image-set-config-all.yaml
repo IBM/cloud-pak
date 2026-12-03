@@ -1,0 +1,14 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-usage-metering-operator-catalog@sha256:0b3da8319c38d1535ae4c08f9cd53f0327dcaa2199b7176ccb552aab8bbf5d66
+    packages:
+    - name: ibm-usage-metering-operator
+      channels:
+      - name: v1.0
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/cpfs/cpfs-utils:4.6.27@sha256:641c67b9de8bbb4a4d2e392dfb1e1687c3e22aca4f674c29277fca5090950f02
+  - name: icr.io/cpopen/cpfs/ibm-licensing:4.2.27@sha256:64283026ccb8432e105abee1814f8cc996300bcd830c1d1640acb0a5821bb155
+  - name: icr.io/cpopen/ibm-usage-metering-operator-catalog:cd-20261125-1740@sha256:0b3da8319c38d1535ae4c08f9cd53f0327dcaa2199b7176ccb552aab8bbf5d66
