@@ -1,0 +1,9 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cp4a/odm/dbserver:9.0.0.1-IF032@sha256:b6e3e01c9bdef0bee7aa3f6d0f12b86b8f526c067a6036859aa7d74335dceb29
+  - name: cp.icr.io/cp/cp4a/odm/odm-decisioncenter:9.0.0.1-IF032@sha256:a186a62bdc69d8d0e4ff786b3d1eec698d192bc1bdc9681a126a28a51a645a4e
+  - name: cp.icr.io/cp/cp4a/odm/odm-decisionrunner:9.0.0.1-IF032@sha256:cc6b294f583ac676442fc7dbe4a459b4b5a435060874ea1743f6f15b6a8ee641
+  - name: cp.icr.io/cp/cp4a/odm/odm-decisionserverconsole:9.0.0.1-IF032@sha256:24159d7516da2a1212bb7cbad8674a17245b939a943a653035dff77587185c34
+  - name: cp.icr.io/cp/cp4a/odm/odm-decisionserverruntime:9.0.0.1-IF032@sha256:437b01d0ab43bf8b19b0a6274831073c285cbcf9a1d3abd04648174477ac79d5
