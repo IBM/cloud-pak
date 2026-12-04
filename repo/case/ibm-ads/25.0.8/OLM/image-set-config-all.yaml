@@ -1,0 +1,60 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-ads-operator-catalog@sha256:295306a59f5f0c25534136acf270facbdf6da50c552074cc7d6a90670a74bc2e
+    packages:
+    - name: ibm-ads-kn-operator
+      channels:
+      - name: v25.0
+    full: true
+  - catalog: icr.io/cpopen/ibm-cs-install-catalog@sha256:7d66d6ebc1f8842f6b998a3967eabaff94f987a4994085ed75454b7bfde293cb
+    packages:
+    - name: ibm-common-service-operator
+      channels:
+      - name: v4.19
+    - name: ibm-namespace-scope-operator
+      channels:
+      - name: v4.3
+    - name: ibm-odlm
+      channels:
+      - name: v4.5
+    full: true
+  - catalog: icr.io/cpopen/ibm-iam-operator-catalog@sha256:bd7535ee4056f917eb1fc8a2dd4d4c6844bff7108e49617d012af17252e5247c
+    packages:
+    - name: ibm-commonui-operator-app
+      channels:
+      - name: v4.15
+    - name: ibm-iam-operator
+      channels:
+      - name: v4.18
+    full: true
+  - catalog: icr.io/cpopen/ibm-pg-operator-catalog@sha256:6c39f6b61521aac7642b4c7014519d7f6a31e930efeb5d1a9454ea3a67b7592a
+    packages:
+    - name: ibm-pg-operator
+      channels:
+      - name: v28
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/common-service-operator:4.19.5@sha256:391999298450b392ccb936ae83c2408293a5f938b5a3fc36e74da77b7a561c3b
+  - name: icr.io/cpopen/cpfs/cpfs-oadp-plugins:latest@sha256:ad0dd980535c2164923df68d67b766409038b5b425236d7b31a67a30a70e423d
+  - name: icr.io/cpopen/cpfs/cpfs-utils:latest@sha256:55543a6863f166ab66fa3a9d14d5b5c9a64bf8dcca92f0df2806b1b1b7e59a80
+  - name: icr.io/cpopen/cpfs/ibm-im-db-migrator:4.18.4@sha256:9ea6e72d1cf04b8cf43ea67a80cf4906a1ca242cefa4f49b003e584502a10e2e
+  - name: icr.io/cpopen/cpfs/must-gather:latest@sha256:c1987a6bc42d3cb7b17aa83486ffdda31a37495b3d72185aa821dfd5f465c680
+  - name: icr.io/cpopen/ibm-ads-operator-catalog:25.0.0-IF008@sha256:295306a59f5f0c25534136acf270facbdf6da50c552074cc7d6a90670a74bc2e
+  - name: icr.io/cpopen/ibm-ads-operator:25.0.0-IF001@sha256:f8cccc1e553ec0b1cacba25357fde9699bffcae0e11704b1cfebb30bff736d22
+  - name: icr.io/cpopen/ibm-ads-operator:25.0.0-IF002@sha256:a365a733011527e75a01ffb484e85e346cd685954243bb9c429918c0cb40491e
+  - name: icr.io/cpopen/ibm-ads-operator:25.0.0-IF003@sha256:cc74ca3f24afe16df76216f89ad2b2340127271d57e33b93358dafddb3131d9f
+  - name: icr.io/cpopen/ibm-ads-operator:25.0.0-IF004@sha256:c5697cc8ff53474b3d55ccfef162e7876396406190aeeb445e03f1b6d00d829f
+  - name: icr.io/cpopen/ibm-ads-operator:25.0.0-IF005@sha256:15c6f484807338b5d6a645aa62640c76bf0d53b992a60b078d9d505b687588b7
+  - name: icr.io/cpopen/ibm-ads-operator:25.0.0-IF006@sha256:b17e3f4f7d56892c8745e20c25c50e9d13fb528d37170e66cb64affe465abaf3
+  - name: icr.io/cpopen/ibm-ads-operator:25.0.0@sha256:72e98520aa261afe3beb2ae0f3b9309b616b81779d0476a72c4aff0aab3b495f
+  - name: icr.io/cpopen/ibm-common-service-catalog:v4.19.5@sha256:3138e6a0c9be1c8e83a5677332f70dcfbd5b87b0f4faa5b30c0a55f1737494de
+  - name: icr.io/cpopen/ibm-common-service-operator-bundle:4.19.5@sha256:2a31a8f22d9451240fe25263eeb62bd3c81f18d0034fd22870d4e176ab789230
+  - name: icr.io/cpopen/ibm-cs-install-catalog:cd-20261106-2001@sha256:7d66d6ebc1f8842f6b998a3967eabaff94f987a4994085ed75454b7bfde293cb
+  - name: icr.io/cpopen/ibm-iam-operator-catalog:cd-20261106-2001@sha256:bd7535ee4056f917eb1fc8a2dd4d4c6844bff7108e49617d012af17252e5247c
+  - name: icr.io/cpopen/ibm-namespace-scope-operator-bundle:4.3.10@sha256:e76bfa1b5fad9363c4365d74e261eb24e173a47eee7b51f0a30796519295d423
+  - name: icr.io/cpopen/ibm-namespace-scope-operator:4.3.10@sha256:db3927f142c4306279758561cd0a429d71e170ae71d91ed9aa84b759c8945533
+  - name: icr.io/cpopen/ibm-pg-operator-catalog:v28.4.12@sha256:6c39f6b61521aac7642b4c7014519d7f6a31e930efeb5d1a9454ea3a67b7592a
+  - name: icr.io/cpopen/odlm:4.5.13@sha256:47c219382c4f1855011ab32d2307c7e3d7200e3401adee69abd495aa24dc01d1
+  - name: icr.io/cpopen/operand-deployment-lifecycle-manager-bundle:4.5.13@sha256:5915bbda49d9134d47cb76f30ff74fc899f12d023bdc049b71bc4e857fd18e85
