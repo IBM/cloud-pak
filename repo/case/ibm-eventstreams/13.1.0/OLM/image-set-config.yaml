@@ -1,0 +1,34 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/ibm-eventstreams-admin-ui:13.0.3@sha256:8c0bdb6568a810e4361e71fd89f89a0666324fa5fde57b810b78fb91c9ab6c32
+  - name: cp.icr.io/cp/ibm-eventstreams-admin-ui:13.1.0@sha256:5cbdd676c82176a7446bb9337e32c795fb3fa55b5aa309586bc0c525b889d2e2
+  - name: cp.icr.io/cp/ibm-eventstreams-admin:13.0.3@sha256:b95b973a789f980b2e485b21a38d3bd118aeda5508295a73665ac23a7d35c8e0
+  - name: cp.icr.io/cp/ibm-eventstreams-admin:13.1.0@sha256:38fa5cec846e5ef435394942a300ddddaf84da1ca09e79bb52484682ba7cb8c8
+  - name: cp.icr.io/cp/ibm-eventstreams-apicurio-registry:13.0.3@sha256:a368df4116f4b2c745ade995749eae05bbf224298b8f3c7aede8176f1f2a491c
+  - name: cp.icr.io/cp/ibm-eventstreams-apicurio-registry:13.1.0@sha256:755e2088d10976954a386e0e7af7a35c365bf7563c50951bb75c7bcedfa653ac
+  - name: cp.icr.io/cp/ibm-eventstreams-buildah:13.1.0@sha256:3ac4d8fde6eca2ad837dc5258390f5ea704949b0539c77a394eb33a63c806b97
+  - name: cp.icr.io/cp/ibm-eventstreams-kafka-bridge:13.0.3@sha256:ea2a1eb53a5e1921d278d89978821dc6c1db40a4809bb46aecba9e49bafea124
+  - name: cp.icr.io/cp/ibm-eventstreams-kafka-bridge:13.1.0@sha256:3a03af635b3ba64505527864bd0f6ad7b5118637491d8a5b32be78e11733e65a
+  - name: cp.icr.io/cp/ibm-eventstreams-kafka:13.0.3@sha256:ba71870b8450863bd335ccfc398c08b339e795da88874b2169d2e2cfa3ba9013
+  - name: cp.icr.io/cp/ibm-eventstreams-kafka:13.1.0@sha256:c38620e0744b1a051312d575766d61e1eaffd70398a7be88bcd71b3a37a6ec5a
+  - name: cp.icr.io/cp/ibm-eventstreams-kaniko-executor:13.0.3@sha256:2226f0f088362cd7defc4fcfb52510c98dce9ec16c58c2ce77fd325ccebb7189
+  - name: cp.icr.io/cp/ibm-eventstreams-kaniko-executor:13.1.0@sha256:ca8838eb04f394cd3ae6268d70dd9bc7852c5c603aa30ae6aff407c2c5a29639
+  - name: cp.icr.io/cp/ibm-eventstreams-maven-builder:13.0.3@sha256:6a898b41c62c90174c81b861d74d038357b5550bc172d43447ce553abddcefe4
+  - name: cp.icr.io/cp/ibm-eventstreams-maven-builder:13.1.0@sha256:bcb7b05acda1fde518efc4f0052b4a93994abc8c4d4f0179567ab36ea0cbba2d
+  - name: cp.icr.io/cp/ibm-eventstreams-metrics-collector:13.0.3@sha256:532009ee6d23310549636e4bc7294458bb351f7dc332919d79da87c61ed71b8d
+  - name: cp.icr.io/cp/ibm-eventstreams-metrics-collector:13.1.0@sha256:68620483f445e9d5bf4789750685918599ba21659cf1d9f52bb70a566a4ab2e0
+  - name: cp.icr.io/cp/ibm-eventstreams-rest-producer:13.0.3@sha256:b7ab8441bc865d0de657118317f2916997c4d7da6d3dd890d112ce9f4ddefb69
+  - name: cp.icr.io/cp/ibm-eventstreams-rest-producer:13.1.0@sha256:464993f80f990db4eaec080bc8be108a7a1ea7568b9c892b6684e39172173c3a
+  - name: cp.icr.io/cp/ibm-eventstreams-schema-proxy:13.0.3@sha256:e1c5eb95ee7ca1780ea35ada0c90ae926a8513f9d04de2414674525c41b154df
+  - name: cp.icr.io/cp/ibm-eventstreams-schema-proxy:13.1.0@sha256:e0f9388fbf30970c47c122255ec59f9a5a92ba5f09b7491e3b3f3ec8e87ca6e2
+  - name: cp.icr.io/cp/ibm-eventstreams-session-store:13.0.3@sha256:4a5b44882ebbbe7a98168cd1acde2f25838a665e532e90cffc654b47ca60345a
+  - name: icr.io/cpopen/ibm-es-operator-init:13.1.0@sha256:380419a8422e3ec93f06c0923e06f1b7b55508ba371fa0c5292636e9bc2f1faf
+  - name: icr.io/cpopen/ibm-es-operator:13.1.0@sha256:636163a4e7d518a290a80c964a3c8ec9d162e0a6279b831f071fc9aff5a14778
+  - name: icr.io/cpopen/ibm-eventstreams-catalog:13.1.0@sha256:e08d865637f8ea5e158b4d046b9d20514db6cbe4cb2f6cf55eadf4356b72a52d
+  - name: icr.io/cpopen/ibm-eventstreams-operator-bundle:13.0.3@sha256:3bb6cd6aa69a02d000c0a8974509ba019c740701eb699cf65b61678f3a4a4935
+  - name: icr.io/cpopen/ibm-eventstreams-operator-bundle:13.1.0@sha256:3b545ec58c02b93316a5fc388ba7d5aa93be644fad6661acf10295f5d76bc79f
+  - name: icr.io/cpopen/ibm-eventstreams-operator-init:13.0.3@sha256:4d6153b917915c959105880a81816cb6146e5bd889a593f9cedb0ed0b4ae9e13
+  - name: icr.io/cpopen/ibm-eventstreams-operator:13.0.3@sha256:c789bcf5a6d715869d2b42e6f9d3b7d455bf435970fa3d86bac7efdb91100d7d
+  - name: icr.io/cpopen/ibm-eventstreams-operator:13.1.0@sha256:5a9d438d15e1d18852298a64dc9199efcf777bfe296b545acb210a55120226da
