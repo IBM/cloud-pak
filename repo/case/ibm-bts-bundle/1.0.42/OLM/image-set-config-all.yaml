@@ -1,0 +1,13 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-bts-operator-catalog@sha256:7aa154cf02fbe5e6fc2f249e06d50300f09ba3421740e680a170cde6d1329d4a
+    packages:
+    - name: ibm-bts-operator
+      channels:
+      - name: v3
+      - name: v3.35
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/ibm-bts-operator-catalog:3.35.16@sha256:7aa154cf02fbe5e6fc2f249e06d50300f09ba3421740e680a170cde6d1329d4a
