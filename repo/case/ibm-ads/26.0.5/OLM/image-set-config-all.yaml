@@ -1,0 +1,67 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-ads-operator-catalog@sha256:9fda204617aedb3b76a2016a28c3270a18d57ad03797beb5ce130fae7c470705
+    packages:
+    - name: ibm-ads-kn-operator
+      channels:
+      - name: v26.0
+    full: true
+  - catalog: icr.io/cpopen/ibm-cs-install-catalog@sha256:7d66d6ebc1f8842f6b998a3967eabaff94f987a4994085ed75454b7bfde293cb
+    packages:
+    - name: ibm-common-service-operator
+      channels:
+      - name: v4.19
+    - name: ibm-namespace-scope-operator
+      channels:
+      - name: v4.3
+    - name: ibm-odlm
+      channels:
+      - name: v4.5
+    full: true
+  - catalog: icr.io/cpopen/ibm-iam-operator-catalog@sha256:bd7535ee4056f917eb1fc8a2dd4d4c6844bff7108e49617d012af17252e5247c
+    packages:
+    - name: ibm-commonui-operator-app
+      channels:
+      - name: v4.15
+    - name: ibm-iam-operator
+      channels:
+      - name: v4.18
+    full: true
+  - catalog: icr.io/cpopen/ibm-pg-operator-catalog@sha256:6c39f6b61521aac7642b4c7014519d7f6a31e930efeb5d1a9454ea3a67b7592a
+    packages:
+    - name: ibm-pg-operator
+      channels:
+      - name: v28
+    full: true
+  - catalog: icr.io/cpopen/ibm-usage-metering-operator-catalog@sha256:0b3da8319c38d1535ae4c08f9cd53f0327dcaa2199b7176ccb552aab8bbf5d66
+    packages:
+    - name: ibm-usage-metering-operator
+      channels:
+      - name: v1.0
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/common-service-operator:4.19.5@sha256:391999298450b392ccb936ae83c2408293a5f938b5a3fc36e74da77b7a561c3b
+  - name: icr.io/cpopen/cpfs/cpfs-oadp-plugins:latest@sha256:ad0dd980535c2164923df68d67b766409038b5b425236d7b31a67a30a70e423d
+  - name: icr.io/cpopen/cpfs/cpfs-utils:4.6.27@sha256:641c67b9de8bbb4a4d2e392dfb1e1687c3e22aca4f674c29277fca5090950f02
+  - name: icr.io/cpopen/cpfs/cpfs-utils:latest@sha256:55543a6863f166ab66fa3a9d14d5b5c9a64bf8dcca92f0df2806b1b1b7e59a80
+  - name: icr.io/cpopen/cpfs/ibm-im-db-migrator:4.18.4@sha256:9ea6e72d1cf04b8cf43ea67a80cf4906a1ca242cefa4f49b003e584502a10e2e
+  - name: icr.io/cpopen/cpfs/ibm-licensing:4.2.27@sha256:64283026ccb8432e105abee1814f8cc996300bcd830c1d1640acb0a5821bb155
+  - name: icr.io/cpopen/cpfs/must-gather:latest@sha256:c1987a6bc42d3cb7b17aa83486ffdda31a37495b3d72185aa821dfd5f465c680
+  - name: icr.io/cpopen/ibm-ads-operator-catalog:26.0.0-IF005@sha256:9fda204617aedb3b76a2016a28c3270a18d57ad03797beb5ce130fae7c470705
+  - name: icr.io/cpopen/ibm-ads-operator:26.0.0-IF001@sha256:c494ed68e95ab5eddae9fa9f0a6c82f8b0312bbfe4bb762510f476f86f88d5af
+  - name: icr.io/cpopen/ibm-ads-operator:26.0.0-IF002@sha256:9f2325fc959408fe7efb4fc62003b05371e8db012c4d16f7abb84b0fae2b028f
+  - name: icr.io/cpopen/ibm-ads-operator:26.0.0-IF003@sha256:7caa20cbe43120ee93a8396d6c590f45eed78692cb64a7967b5a97b90fdb32e5
+  - name: icr.io/cpopen/ibm-ads-operator:26.0.0-IF004@sha256:c1cf8c6ebe6c0fc39480dd14ff48aaed08508e8c9359fc2d69cf72c1a9621b56
+  - name: icr.io/cpopen/ibm-ads-operator:26.0.0@sha256:97f9bfa73332a52dbefe9e35ccd06587701b17e51143a4d20b36705ab2261ea6
+  - name: icr.io/cpopen/ibm-common-service-catalog:v4.19.5@sha256:3138e6a0c9be1c8e83a5677332f70dcfbd5b87b0f4faa5b30c0a55f1737494de
+  - name: icr.io/cpopen/ibm-common-service-operator-bundle:4.19.5@sha256:2a31a8f22d9451240fe25263eeb62bd3c81f18d0034fd22870d4e176ab789230
+  - name: icr.io/cpopen/ibm-cs-install-catalog:cd-20261106-2001@sha256:7d66d6ebc1f8842f6b998a3967eabaff94f987a4994085ed75454b7bfde293cb
+  - name: icr.io/cpopen/ibm-iam-operator-catalog:cd-20261106-2001@sha256:bd7535ee4056f917eb1fc8a2dd4d4c6844bff7108e49617d012af17252e5247c
+  - name: icr.io/cpopen/ibm-namespace-scope-operator-bundle:4.3.10@sha256:e76bfa1b5fad9363c4365d74e261eb24e173a47eee7b51f0a30796519295d423
+  - name: icr.io/cpopen/ibm-namespace-scope-operator:4.3.10@sha256:db3927f142c4306279758561cd0a429d71e170ae71d91ed9aa84b759c8945533
+  - name: icr.io/cpopen/ibm-pg-operator-catalog:v28.4.12@sha256:6c39f6b61521aac7642b4c7014519d7f6a31e930efeb5d1a9454ea3a67b7592a
+  - name: icr.io/cpopen/ibm-usage-metering-operator-catalog:cd-20261125-1740@sha256:0b3da8319c38d1535ae4c08f9cd53f0327dcaa2199b7176ccb552aab8bbf5d66
+  - name: icr.io/cpopen/odlm:4.5.13@sha256:47c219382c4f1855011ab32d2307c7e3d7200e3401adee69abd495aa24dc01d1
+  - name: icr.io/cpopen/operand-deployment-lifecycle-manager-bundle:4.5.13@sha256:5915bbda49d9134d47cb76f30ff74fc899f12d023bdc049b71bc4e857fd18e85
