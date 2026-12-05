@@ -40,9 +40,6 @@ mirror:
     - name: ibm-cp4a-wfps-operator
       channels:
       - name: v26.0
-    - name: ibm-dpe-operator
-      channels:
-      - name: v26.0
     - name: ibm-insights-engine-operator
       channels:
       - name: v26.0
@@ -781,10 +778,9 @@ mirror:
   - name: icr.io/cpopen/common-service-operator:4.19.5@sha256:391999298450b392ccb936ae83c2408293a5f938b5a3fc36e74da77b7a561c3b
   - name: icr.io/cpopen/cp4ba-install-upgrade:26.0.0-IF005@sha256:d1eba4e0f1c160bc3dc4fa93db36ac1f755620864b16e724b50241e7f938bd09
   - name: icr.io/cpopen/cpfs/cpfs-oadp-plugins:latest@sha256:ad0dd980535c2164923df68d67b766409038b5b425236d7b31a67a30a70e423d
-  - name: icr.io/cpopen/cpfs/cpfs-utils:4.6.27@sha256:55543a6863f166ab66fa3a9d14d5b5c9a64bf8dcca92f0df2806b1b1b7e59a80
   - name: icr.io/cpopen/cpfs/cpfs-utils:4.6.27@sha256:641c67b9de8bbb4a4d2e392dfb1e1687c3e22aca4f674c29277fca5090950f02
+  - name: icr.io/cpopen/cpfs/cpfs-utils:latest@sha256:55543a6863f166ab66fa3a9d14d5b5c9a64bf8dcca92f0df2806b1b1b7e59a80
   - name: icr.io/cpopen/cpfs/ibm-im-db-migrator:4.18.4@sha256:9ea6e72d1cf04b8cf43ea67a80cf4906a1ca242cefa4f49b003e584502a10e2e
-  - name: icr.io/cpopen/cpfs/ibm-licensing:4.2.27@sha256:64283026ccb8432e105abee1814f8cc996300bcd830c1d1640acb0a5821bb155
   - name: icr.io/cpopen/cpfs/icp4data-nginx-repo:6.10.8-45@sha256:e33a24fa51814094fa12ed29641280dbaf14c491ea23a8df296cb9d8c928717a
   - name: icr.io/cpopen/cpfs/icpd-requisite:6.10.8-45@sha256:ff1ab0a662d7aa411ef6bcf07557f7dba6fe83d69e3a1b80affa358e624610b1
   - name: icr.io/cpopen/cpfs/must-gather:latest@sha256:c1987a6bc42d3cb7b17aa83486ffdda31a37495b3d72185aa821dfd5f465c680
