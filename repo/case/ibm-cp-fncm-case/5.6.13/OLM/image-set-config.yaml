@@ -1,0 +1,16 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-fncm-catalog@sha256:1aa31477c68cdae2f179930603312efeafd8e39b0ff972747e766ceba5a2b1de
+    packages:
+    - name: ibm-fncm-operator
+      channels:
+      - name: v22.1
+      - name: v22.2
+      - name: v23.1
+      - name: v23.2
+      - name: v24.0
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/ibm-fncm-catalog:v56.0.10-fbc-20261203.134212-D8AA3599B@sha256:1aa31477c68cdae2f179930603312efeafd8e39b0ff972747e766ceba5a2b1de
