@@ -1,0 +1,36 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-cp-automation-catalog@sha256:ba248e17bd13f9864a2bc2f32f3024f817291e596d54dffb937b73567ebcd40e
+    packages:
+    - name: ibm-ads-operator
+      channels:
+      - name: v24.0
+    - name: ibm-content-operator
+      channels:
+      - name: v24.0
+    - name: ibm-cp4a-operator
+      channels:
+      - name: v24.0
+    - name: ibm-cp4a-wfps-operator
+      channels:
+      - name: v24.0
+    - name: ibm-insights-engine-operator
+      channels:
+      - name: v24.0
+    - name: ibm-odm-operator
+      channels:
+      - name: v24.0
+    - name: ibm-pfs-operator
+      channels:
+      - name: v24.0
+    - name: ibm-workflow-operator
+      channels:
+      - name: v24.0
+    - name: icp4a-foundation-operator
+      channels:
+      - name: v24.0
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/ibm-cp-automation-catalog:v24.0.0-IF012-fbc-20261203.132152-2CCD9BE32@sha256:ba248e17bd13f9864a2bc2f32f3024f817291e596d54dffb937b73567ebcd40e
