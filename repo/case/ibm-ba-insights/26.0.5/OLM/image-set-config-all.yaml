@@ -1,0 +1,52 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-bai-catalog@sha256:d12b442ea08df3347d3b0881df02d8b4eb3f3def99d236bd11c8423053468eba
+    packages:
+    - name: ibm-bai-foundation-operator
+      channels:
+      - name: v24.0
+      - name: v26.0
+    - name: ibm-bai-insights-engine-operator
+      channels:
+      - name: v24.0
+      - name: v26.0
+    full: true
+  - catalog: icr.io/cpopen/ibm-bts-operator-catalog@sha256:7aa154cf02fbe5e6fc2f249e06d50300f09ba3421740e680a170cde6d1329d4a
+    packages:
+    - name: ibm-bts-operator
+      channels:
+      - name: v3
+      - name: v3.35
+    full: true
+  - catalog: icr.io/cpopen/ibm-cs-install-catalog@sha256:7d66d6ebc1f8842f6b998a3967eabaff94f987a4994085ed75454b7bfde293cb
+    packages:
+    - name: ibm-common-service-operator
+      channels:
+      - name: v4.19
+    - name: ibm-namespace-scope-operator
+      channels:
+      - name: v4.3
+    - name: ibm-odlm
+      channels:
+      - name: v4.5
+    full: true
+  - catalog: icr.io/cpopen/ibm-opencontent-flink-operator-catalog@sha256:6ebfa5d6796c0e46f4e68e5156ab7e7a1536ce561ea1669d7dfc5f9af357c9f2
+    packages:
+    - name: ibm-opencontent-flink
+      channels:
+      - name: v2.0
+    full: true
+  - catalog: icr.io/cpopen/opencontent-ibm-opensearch-operator-catalog@sha256:4970fb6cd6c046b2bf25ba5044bcf35f3c81e94c47322febe2c39716725a3389
+    packages:
+    - name: ibm-opensearch-operator
+      channels:
+      - name: v1.1
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/ibm-bai-catalog:v26.0.0-IF005-fbc-20261203.095335-2F16174E2@sha256:d12b442ea08df3347d3b0881df02d8b4eb3f3def99d236bd11c8423053468eba
+  - name: icr.io/cpopen/ibm-bts-operator-catalog:3.35.16@sha256:7aa154cf02fbe5e6fc2f249e06d50300f09ba3421740e680a170cde6d1329d4a
+  - name: icr.io/cpopen/ibm-cs-install-catalog:cd-20261106-2001@sha256:7d66d6ebc1f8842f6b998a3967eabaff94f987a4994085ed75454b7bfde293cb
+  - name: icr.io/cpopen/ibm-opencontent-flink-operator-catalog:cd-20261105-1153@sha256:6ebfa5d6796c0e46f4e68e5156ab7e7a1536ce561ea1669d7dfc5f9af357c9f2
+  - name: icr.io/cpopen/opencontent-ibm-opensearch-operator-catalog:1.5.7@sha256:4970fb6cd6c046b2bf25ba5044bcf35f3c81e94c47322febe2c39716725a3389
