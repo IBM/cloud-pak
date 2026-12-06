@@ -1,0 +1,12 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-content-assistant-catalog@sha256:0c7170a3589d9b5cd7289a0f209b52e771bad8a24aa143026131f0722e51e36f
+    packages:
+    - name: ibm-content-assistant-operator
+      channels:
+      - name: v1.0
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/ibm-content-assistant-catalog:v1.4.1-fbc-20261201.112520-59F5AE823@sha256:0c7170a3589d9b5cd7289a0f209b52e771bad8a24aa143026131f0722e51e36f
