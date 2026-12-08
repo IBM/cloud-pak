@@ -1,0 +1,9 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/stepzen/introspection-without-driver:v2026.1208@sha256:4f1126720c3aa84963d57e99862fcc14890d002f8c03cfeaba95aa8036b2a60d
+  - name: cp.icr.io/cp/stepzen/jdbc-proxy-without-driver:v2026.1208@sha256:8ed838e6c5640364796e6e7333579a24618f30defdff44907019cf1e0b282f0d
+  - name: cp.icr.io/cp/stepzen/stepzen-admin-jobs:v2026.1208@sha256:7aee0fa4722bc32a27ed51198825bb25f47f7dd32c4571e43c40fffcc6ca84f8
+  - name: cp.icr.io/cp/stepzen/zenserv2:v2026.1208@sha256:a31098cfea43b266c7d1a612cf2c42ce778d154686de552697d0c6ed8f7f30ac
+  - name: icr.io/cpopen/ibm-stepzen-graph-operator:v2026.1208@sha256:2b2c0b58d983a35ebe8abc5996bad98de949cb89cb945973cb3f946af4dc537b
