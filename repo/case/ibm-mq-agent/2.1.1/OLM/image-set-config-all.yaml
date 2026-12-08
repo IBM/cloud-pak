@@ -1,0 +1,7 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/ibm-mq-agent-embedding-service:v2.1.1@sha256:b7fe6715d741a86d7c0928b236ce7c0f6007eeee49cf72225e766b05242ee4b5
+  - name: cp.icr.io/cp/ibm-mq-agent-mcp:v2.1.1@sha256:9dc52af993c655ddebeb7a0f3c07b1b952610633cfda28810d6c21bfda413782
+  - name: cp.icr.io/cp/ibm-mq-agent-runtime:v2.1.1@sha256:71c03cb41afe8ace440c3d9b7192c287ef6bc6d0738de208d72c35261d3df008
