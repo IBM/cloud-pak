@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-watsonx-assistant-for-z-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-watsonx-assistant-for-z-3.5.2
+  publisher: IBM
+  image: icr.io/cpopen/ibm-wxa4z-catalog@sha256:ecda48a639318ab7c889323119119e43345b3570250c2ec8d1a3d06e88390b03
+  sourceType: grpc
