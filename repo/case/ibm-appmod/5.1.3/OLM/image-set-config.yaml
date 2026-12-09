@@ -1,0 +1,12 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-app-mod-accelerator-operator-catalog@sha256:1af6baf6af57cea209b47350ac5b6dbfb061ac85a7ec0c99211fd1d6aeedc807
+    packages:
+    - name: ibm-app-mod-accelerator
+      channels:
+      - name: v5.1
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/ibm-app-mod-accelerator-operator-catalog:v5.1-20261203.213840@sha256:1af6baf6af57cea209b47350ac5b6dbfb061ac85a7ec0c99211fd1d6aeedc807
