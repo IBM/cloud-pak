@@ -1,0 +1,16 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/ibm-docling/docling-models-oci/granite-docling-v2-2b-flash:main-4b0c941@sha256:37fce22737cf3311760385cd230eaf7fb0ca15a21ae4dc8e5c429bb3b47d5498
+  - name: cp.icr.io/cp/ibm-docling/docling-models-oci/granite-docling-v2-2b:main-4b0c941@sha256:b357353eee22e2005694bd234b5e0b9841236005774a110fda22a51c3c2e9dae
+  - name: cp.icr.io/cp/ibm-docling/docling-models-oci/granite-docling-v2-500m-flash:main-4b0c941@sha256:b7c8b75f5c50c333d6d593ef429e2c31341109dbf2eaae214f32f6e3aa78aa74
+  - name: cp.icr.io/cp/ibm-docling/docling-models-oci/granite-docling-v2-500m:main-4b0c941@sha256:61ef56d77a80188be9ee42bb326714af6e61c2e5de316c56d9a4f7884e080898
+  - name: cp.icr.io/cp/ibm-docling/docling-models-oci/granite-vision-3-3-2b:main-4b0c941@sha256:ac272c761dd44187eeba93b3e3bc4e1b484b9229a9080945d61113cf348ec337
+  - name: cp.icr.io/cp/ibm-docling/docling-models-oci/granite-vision-4-1-4b:main-4b0c941@sha256:68915adc8084f33e08c674fcf8a39c2f99add4547dd679dd723eb8104f922b56
+  - name: cp.icr.io/cp/ibm-docling/docling-models-oci/layout-ocelot-v21-figclassifier-25:main-4b0c941@sha256:0fc7176c6cfa3424d279d426fa9b3214b48f841fdddeec79602f378557e0d3be
+  - name: cp.icr.io/cp/ibm-docling/docling-models-oci/nemotronocrv2_1:main-4b0c941@sha256:f259e5d9ce7f12d7fb44a2faa5fa48c6aac9a7e05adef4623452abea53130e85
+  - name: cp.icr.io/cp/ibm-docling/docling-operator:main-1f67404@sha256:95282bae9e03634505b81d8497e434dd75d13798fcfe41afc1cb46924c1a5843
+  - name: cp.icr.io/cp/ibm-docling/docling-serve-inner-container-cpu:main-0ee95e6@sha256:d75c2af5091b475bfafad1de179f107f2012c06722b1ec5d444386f9f51a9f0b
+  - name: cp.icr.io/cp/ibm-docling/tritonserver:main-a1c2138@sha256:9b018b1d3c1e56afda0ca0da3233ae4cb178865bd8d3fd7e0ccb896452807e86
+  - name: cp.icr.io/cp/ibm-docling/vllm-ubi:main-1d19057@sha256:78b138d61cb17256c7183bac07a97f27780446751023472fe2ccf5a1b5f0e7cc
