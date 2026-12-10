@@ -1,0 +1,42 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/paw/admintool:1.0.457@sha256:7c1f78bf6a97e0e259a718083b2879c2f26e8ddaaa63902dd948fe94ba1c8569
+  - name: cp.icr.io/cp/paw/agentic-ai:1.0.170@sha256:ee360d7d7f5a04b08c9f10f9084f7f9f3852fdf54395215593ff91fd7bdeaeaf
+  - name: cp.icr.io/cp/paw/async-service:1.0.692@sha256:1f03e32089e114b0a1a52e69249c3e5c7e2e5028b199e97c48dd9dc7683396f6
+  - name: cp.icr.io/cp/paw/atlas-service:259@sha256:eeba5499457211a1bd35ded9151236fe284265adcd12ee56626ca676067b8b6f
+  - name: cp.icr.io/cp/paw/base-forecast:1.0.2026110401@sha256:887ace348a44939bbb06ecf0645aac3ab3550fe041b7e94ae23aa7b9e07a7f58
+  - name: cp.icr.io/cp/paw/bss-init:1.0.527@sha256:d46998a39f68aea3b7cd5267dfa23c5867feb6636f5f1c067cf1dd50e240b086
+  - name: cp.icr.io/cp/paw/bss:1.0.1645@sha256:3887352fe82ba04bfc1a57b00cd029023875a77dc017ec578506a80f0e9ee6e9
+  - name: cp.icr.io/cp/paw/dashboard-pdf-service:1.0.178@sha256:4603616cefcba6d95faa7346cff878ba82ae769c7d679566ddfa1ea304a00052
+  - name: cp.icr.io/cp/paw/k8s-config:1.0.286@sha256:3bcd0b701157e62c87d39e4afb3a76e2ced40ba759aa0887c5ecf9fa0d2276df
+  - name: cp.icr.io/cp/paw/mongo:1.0.343@sha256:5d6bf3d3850dbab3573cc045cb3da9a51f7230be3b0fbed071c0ed4d5179fb73
+  - name: cp.icr.io/cp/paw/monitor:2.1.26.4518@sha256:6bf750e04bd70101c5fdab2ec1eda86edcd8c9d8266db990ab6c1ee3c9499684
+  - name: cp.icr.io/cp/paw/mysql-cluster:2.0.301@sha256:32d4735a89fcb9480fe5862d1e8ff077be07c925f433e32f232e173317c5603f
+  - name: cp.icr.io/cp/paw/neo-idviz:9.0.5184@sha256:271a2c9db069e23aeb240b640f35863203ea54aa9b0d1bf8155f57ff469912f4
+  - name: cp.icr.io/cp/paw/neo-provision:1.0.691@sha256:108340d6c2f26acef532f65550fcff5949b635006b1b9a6486abb4c65e9d51df
+  - name: cp.icr.io/cp/paw/pa-cdn:3.0.16136@sha256:db7c60a3c64101702903716c7eb87f03ba528b5796700ce27ebe5fb7e41580c7
+  - name: cp.icr.io/cp/paw/pa-content-service:1.0.618@sha256:7bf38e54aea08570e3845671cb7c6481e8cd1f9629eea096ec3e645fb2efd536
+  - name: cp.icr.io/cp/paw/pa-evalservice:119-9077-156@sha256:35ac0448249754a8b60f0e710d2bba47e47b6f34d23b4de5b3de74d5c335b8fe
+  - name: cp.icr.io/cp/paw/pa-forecast:1.0.170@sha256:20470b560cf7f4cdfe11b3084e364754944517d940c006f454af342757ee04c6
+  - name: cp.icr.io/cp/paw/pa-gateway:1.0.1190@sha256:c347fddfa48e6f4a99a5f632b4d5bd4e1106481f84fea7751e45d0862d5880b9
+  - name: cp.icr.io/cp/paw/pa-glass:3.0.16136@sha256:d0d1d8e480b1f338574f91e789caea1f7e0a6dd1cafa35bbf68f04c55672a8a3
+  - name: cp.icr.io/cp/paw/pa-plan-service:1.0.2026103001@sha256:c7876d1e19993ab4875aa5850f8049eac8303b67cdff70b3c42724801da4277a
+  - name: cp.icr.io/cp/paw/pa-predict-svc:1.0.2038@sha256:5058a6b3740a566f322f55dc8d6e5ea832d538e7522b7ea001f83c23accb084e
+  - name: cp.icr.io/cp/paw/pa-tm1web:119-84377-156@sha256:6d71b1d02ee28caf978030b813dd9b1ba814e1eae9e6872697c4acc4b122d6eb
+  - name: cp.icr.io/cp/paw/pa-wml-svc:0.0.336@sha256:32ca3ab73bdcb1617ec28462dd193082bb5364315d7b5aa4d77c7559122254af
+  - name: cp.icr.io/cp/paw/palm-service:1.0.713@sha256:56ad41a16990bc61b037457470269e7d011fa974f41f132cdf1b33a2f94151cd
+  - name: cp.icr.io/cp/paw/paqa-service:1.0.637@sha256:a5482b83a4675cb0a20ca63cf5936bcd6e144eb68f2a0ef7e9f3ab4ab8c92a12
+  - name: cp.icr.io/cp/paw/paw-ui-api:1.0.532@sha256:61a85bc312208bddd195353ee6e4a083bfef7a271e73d9ae9ecb77af9d058e73
+  - name: cp.icr.io/cp/paw/prism-app:3.0.5789@sha256:4ab62f4d1010908f9235b77499d8d7a858136499f12101831eb7293fe6d10fe9
+  - name: cp.icr.io/cp/paw/prism-platform:3.0.3408@sha256:6a763343849bfbfb3febbc8a1af5151c21960546d529392dafafd660b879fa82
+  - name: cp.icr.io/cp/paw/prism-proxy:3.0.12356@sha256:0f88af538f4c38805658050acb37bdaef6a62412e339d122283d0aea4ab976ef
+  - name: cp.icr.io/cp/paw/redis:1.0.304@sha256:7e95b0b7ceade64a4b5ebb0e9ac4344423fd18fb66ea0c45a6503b23ed8ed0d4
+  - name: cp.icr.io/cp/paw/share-app:1.0.848@sha256:1cfda3748b7815815063ab75364fe9517189a5b06b5aa8da870ea332f12535c4
+  - name: cp.icr.io/cp/paw/share-platform:1.0.611@sha256:ae505c679fbfb4061eb4e5ca71fc87b1b5824a78c78f5d4591ce0c8cf8bc2573
+  - name: cp.icr.io/cp/paw/share-proxy:1.0.848@sha256:57455891e2efea3cd6757127bf4da124053210474901c4906a14126195cc4c16
+  - name: cp.icr.io/cp/paw/tm1proxy:1.0.566@sha256:77d0784cfba8ca1619c7ba4fc8cf16a9fe79651424e934e165af2520dfb84891
+  - name: cp.icr.io/cp/paw/user-admin:1.0.1232@sha256:b7c3b7f33672806259461d77bed71f3b1a37da8b67053175acce6375f5327422
+  - name: cp.icr.io/cp/paw/wa-proxy:1.0.1511@sha256:e9ed0e2fa0ea8164ab8cf8224dc01ac210a8d82315f4e6a7a1818e52042b13f2
+  - name: cp.icr.io/cp/paw/wa-save:1.0.300@sha256:94ce82eba4439224d5382fdc1c5f13435121e306a754ba03cfcaa3a32d95e80f
