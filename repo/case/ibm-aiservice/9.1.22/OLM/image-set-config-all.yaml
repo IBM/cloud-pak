@@ -1,0 +1,20 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/aibroker/aibroker:1.2.22@sha256:806e9aa8eeccd6838ecb8dfc74e8ee84a1dc2fdb3e112a5fc963d70f277413bf
+  - name: cp.icr.io/cp/aibroker/controller:1.0.27@sha256:0bbcb08b6074ecea676ee99e79f4d0bd6f806de2aef53f733b38d301fb23bca2
+  - name: cp.icr.io/cp/aibroker/maximo-fmea-predictor:1.0.11@sha256:22d50a98a4ecf685d0bad2858464cb93bb77617e7bed737d4b612207e9f7d4a3
+  - name: cp.icr.io/cp/aibroker/maximo-mcc-predictor:1.1.14@sha256:08d828bb5e1704bfabe675f0192402e8e8d26358ec6e8f02efc2168f7b8a3362
+  - name: cp.icr.io/cp/aibroker/maximo-mcc-train:1.1.14@sha256:627ca6f0bd6d4855556985b1051745d77ed206dd367e7a09c900b6a8851d1895
+  - name: cp.icr.io/cp/aibroker/maximo-nl2oslc-predictor:1.0.15@sha256:271bd5dbe2bd11e22dd3e1dd0df485d373504af2448ebbb9b8a1251a077b2c90
+  - name: cp.icr.io/cp/aibroker/maximo-pcc-predictor:1.2.15@sha256:04831f19c9d7e3b9dddb1e16e34acf28089aa36dacb2902ea4fd896400068edb
+  - name: cp.icr.io/cp/aibroker/maximo-pcc-train:1.2.15@sha256:3c8b39b666a144f778e24a93069331ca0cc38ea128a14e0ed5371fe8011abc41
+  - name: cp.icr.io/cp/aibroker/maximo-similarity-predictor:1.1.4@sha256:bd5b4c414f55ba3d0891aacad24ab2485c4492a7cbc85dc6b597e8377ca2bebe
+  - name: cp.icr.io/cp/aibroker/maximo-similarity-train:1.1.4@sha256:ec66aac28e0d8cd383ea42e8a637eeb7168359eabb6b42fd241a1741e6143a39
+  - name: cp.icr.io/cp/aibroker/s3:1.0.12@sha256:e2a58e031aa3353e78959d45174689643d27a57c2b05591f46ffa3ac5e7a390b
+  - name: cp.icr.io/cp/aibroker/store:1.0.30@sha256:6a155b4f24e7195036edd1f8a0ee36d9899f840d41d40a4c9b2ccb2deb6b022b
+  - name: cp.icr.io/cp/aibroker/watcher:1.0.17@sha256:3a89397000d52ed3ce6e833a00f993a1e4b89325005dabd8d60066f590234f01
+  - name: cp.icr.io/cp/aiservice/ibm-aiservice-tenant:9.1.22@sha256:44c653ee6c1f8edcddd7d0ca22881f53231a1c1749c52e1958052903c77faa92
+  - name: icr.io/cpopen/ibm-aiservice-operator-bundle:9.1.22@sha256:1f336dea3f94c5ae83ddecf826925a2b78e912209c03d3633238b04140b4ec9e
+  - name: icr.io/cpopen/ibm-aiservice:9.1.22@sha256:18326c5c7c770298f942bfbda8a8883fc0ee5000320c493623cba9b9b1892ca2

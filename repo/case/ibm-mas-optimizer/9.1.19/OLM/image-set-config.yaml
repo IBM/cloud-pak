@@ -1,0 +1,14 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/optimizer/admin-ui:10.3.61-amd64@sha256:6bdec54facb94b68f8f1c7e648f696b8d1beaf36dbb660d723700634c9ae52fa
+  - name: cp.icr.io/cp/optimizer/api:9.2.51-amd64@sha256:6c5e73bd8371824372c4863c80eea837e3b5ceb8ea59664b4e7437e48f5b33bc
+  - name: cp.icr.io/cp/optimizer/execution-service:9.2.51-amd64@sha256:6997ff53a30a1bee4a61bd76337df61bf8a5a10a2fa8a2f01d6f070c63fea38f
+  - name: cp.icr.io/cp/optimizer/ibm-mas-optimizer-appstatus:9.1.19-amd64@sha256:039251be5e3bee9c4e97728a4fbd1e8f3fa6bcb545bd96693491ed751a312673
+  - name: cp.icr.io/cp/optimizer/ibm-mas-optimizer-primary-entity:9.1.19-amd64@sha256:f6fa9fbaae824c7f60f57b02acbf7e3cfe71f146a7d393eaf31886420ef6cdb0
+  - name: cp.icr.io/cp/optimizer/ibm-mas-optimizer-ws:9.1.19-amd64@sha256:07da5373b283903631e83160b03651bd313d87f75f557fed0057f52f352fa6ea
+  - name: cp.icr.io/cp/optimizer/workspace-init:9.2.51-amd64@sha256:fb6dc80a2e16b7e383fbe75e10812b49dd76270f00e724db210cdd61466b23da
+  - name: icr.io/cpopen/ibm-mas-optimizer-operator-bundle:9.1.19-amd64@sha256:1cd71d453d120e19d9a72d8c8abd1aa1930e6ac26bd34e0eb1b3648d38308feb
+  - name: icr.io/cpopen/ibm-mas-optimizer-webhook:9.1.19-amd64@sha256:f1892fd0f168b9b1e8ff0d5be49bdc06cb55b59e3637cbc8a23287613a54a394
+  - name: icr.io/cpopen/ibm-mas-optimizer:9.1.19-amd64@sha256:1390487fa3c374080a997955c8169e75ea23792cd43ee58c9c42eed7ee7f7e2b

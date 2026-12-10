@@ -1,0 +1,20 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/assist/assist-db-job:2.0.107@sha256:7ab606360b5e412d343fb9cb5cb5e66ed17096ea45467333042fdb47d0c19e1f
+  - name: cp.icr.io/cp/assist/assist-useragent:2.0.102@sha256:f0f0a3f64713976fe5daffb6258cc6fbc49d32fd7bd1ef9b40e0ac77361599e7
+  - name: cp.icr.io/cp/assist/ema-admin-console:2.0.132@sha256:c48c09919f6aec7025bfb81293c73be3dc379454f087de0f76ded10896f2859e
+  - name: cp.icr.io/cp/assist/ema-api:2.0.157@sha256:f788f770e9b0cacf1cdbba7dbe7fd98a4d820a8a99013c66e1bbdae21c34e27b
+  - name: cp.icr.io/cp/assist/ema-common-util:2.0.101-amd64@sha256:dea73183e355060c0dc1d441be6c81037c7919489e9d1cdef7c1f0b1899c49c5
+  - name: cp.icr.io/cp/assist/ema-haproxy:2.0.101-amd64@sha256:86f58faa2bf6bcf1d200f0ef3a74288433476f67107052a78419be2f29872e57
+  - name: cp.icr.io/cp/assist/ema-monitor:2.0.110@sha256:d01707f48088525df136240f787f8a9aa221987da5817f1ca7b9e210c8df84bb
+  - name: cp.icr.io/cp/assist/ema-multi-tenant:2.0.126@sha256:ff14528807e3def0efc49910a02bef097bfa2e183290b580e3569572c888e174
+  - name: cp.icr.io/cp/assist/ema-pg-cronjob:2.0.80@sha256:d171eaec90ed4db23457ff75b6912858c90823f912ccc3b5cc7f8027313417d1
+  - name: cp.icr.io/cp/assist/ema-redis:2.0.101-amd64@sha256:ff4536ba16ab397d1f5f8d62e2acbb7e8defcdbac29247deea7118b68a4cf183
+  - name: cp.icr.io/cp/assist/ema-studio:2.0.109@sha256:144b9de5a7c2858ca0ebc7dc5d5f7cf05b7da87cc6cf1610a2a7a6cdefe8ecfc
+  - name: cp.icr.io/cp/assist/ema-technician:2.0.137@sha256:09565051ecb3d5ba6e26fe865fd6a8e1c5c3c569e224d817bf951218932a2fba
+  - name: cp.icr.io/cp/assist/ibm-mas-assist-primary-entity:9.0.24@sha256:90f2b3611b1b6b7bf28352798044cfbee69d062f8d5e49180e7c46a142742ff4
+  - name: cp.icr.io/cp/assist/ibm-mas-assist-ws:9.0.24@sha256:e14f996cc904b56c5b0750a81050792e45a9ae6c2b20d931f4067e8b65373425
+  - name: icr.io/cpopen/ibm-mas-assist-operator-bundle:9.0.24@sha256:a3c93f408add51a9fb176a22e3101234848f3270d99d19e8b59966504a4b9afd
+  - name: icr.io/cpopen/ibm-mas-assist:9.0.24@sha256:7ab237d4daed5ac2aa91841bb69e2c23c74066550833d4dd0a50a0b3cf0c7725
