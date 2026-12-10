@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-datapower-operator-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-datapower-operator-1.11.19
+  publisher: IBM
+  image: icr.io/cpopen/datapower-operator-catalog@sha256:7297b4fa9b07f51a420dad4cdadc456c0d3fbe3e2cdf21835ea03ddd9bffd011
+  sourceType: grpc
