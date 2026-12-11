@@ -1,0 +1,27 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/ibm-ucv-application-api:5.3.1.5@sha256:de7ea85e7fa16ed51cfff6b7cda1d77dac6c02ec1443bd2ef2f5f4a5e9ba80b8
+  - name: cp.icr.io/cp/ibm-ucv-continuous-release-consumer:5.3.1.5@sha256:750230404a9759c4d4bb813bf33567b13989e9fa224be7b876e83414435cb9d2
+  - name: cp.icr.io/cp/ibm-ucv-continuous-release-poller:5.3.1.5@sha256:3411ec1e06e8c7c20c7119435154c2a4cb35601cab8f41c2a8b131271606e16c
+  - name: cp.icr.io/cp/ibm-ucv-continuous-release-ui:5.3.1.5@sha256:f9ed797c3378b44c9be67b08e6291aa6f5a5e9122ce6e5e91f0a9c5be6749f47
+  - name: cp.icr.io/cp/ibm-ucv-generator-rabbitmq:5.0.0.3@sha256:0520d3cc7973f9bf2f0844891f88e5f658aeb942df419a99b9b03d2c2c5ee224
+  - name: cp.icr.io/cp/ibm-ucv-keycloak:26.6.1@sha256:e5fabde243a03c8ed5052fa3d481cf56bc6bbf42a6383c5f2db40f2b33c2de26
+  - name: cp.icr.io/cp/ibm-ucv-mcp-server:5.3.1.5@sha256:54ebed0f6c7224ef9023a8c784e9cd56c4ce70f9c411228bb5434227c3e919b2
+  - name: cp.icr.io/cp/ibm-ucv-multi-app-pipeline-api:5.3.1.5@sha256:1703b63d0cd16bfd849e0cafa304da43fa8e6295d322976c11e6c2f9d2be57c5
+  - name: cp.icr.io/cp/ibm-ucv-opensearch-dashboards:1.0.0.3@sha256:be24cdf6cd1219332342b8edb313a2b8c639463eebc56e6e83dd8a99e7f6f9ba
+  - name: cp.icr.io/cp/ibm-ucv-opensearch-dataprepper:1.0.0.3@sha256:67b58ba2dd4968b6a1898286f219a97a8d54aa27981019459c73110353c1b506
+  - name: cp.icr.io/cp/ibm-ucv-opensearch-server:1.0.0.3@sha256:33a3d774e6649ca9327d088d6ecd09665e0bef4e654da19afd1bc57c78d8ee25
+  - name: cp.icr.io/cp/ibm-ucv-postgresql:17.9@sha256:bd3c397bdba15f83a351d779c082b7026453c02da2892e59ec9924f6dfcbafe9
+  - name: cp.icr.io/cp/ibm-ucv-rcl-client:5.0.0.117@sha256:73d8c5fc653c288655ae629919670810a4bad1c797013dbaa732409ca6ea8705
+  - name: cp.icr.io/cp/ibm-ucv-release-events-api:5.3.1.5@sha256:af2f2422e8a7371f045592c07f6429a00347e2814ef55ed170da271cf302b58c
+  - name: cp.icr.io/cp/ibm-ucv-release-events-ui:5.3.1.5@sha256:06175186fb099dd3560fa2718eea6b0ecf2c21e8f33e826e6febc990a32bc7c9
+  - name: cp.icr.io/cp/ibm-ucv-reporting-consumer:5.3.1.5@sha256:35c0bcc8db703ab56bd8537e4e7b4f118657aadc3f25132b6f465d781b62df62
+  - name: cp.icr.io/cp/ibm-ucv-security-api:5.3.1.5@sha256:7d09590673995db782d4062bd21285cae5aa221c3b37297d1edbfa1f0b296f4b
+  - name: docker.io/alpine:3@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
+  - name: docker.io/bitnamilegacy/kubectl:1.22.13@sha256:d0e426ccff330d004f645bbf5f41387d9fabe097b1693c501c9688c861b4bb65
+  - name: docker.io/bitnamilegacy/nginx:1.27.1@sha256:934d1acd5ca81efbb3e968391b0a79df13d30bd21983defadaad9db995901867
+  - name: docker.io/bitnamilegacy/rabbitmq:4.1.2@sha256:fac502149c400b0e373520f02ff8288114b57d9209019b15f5695947c9dbb14d
+  - name: icr.io/cpopen/opencontent-common-utils:1.1.2@sha256:cd5065df7304b8b6e17adf174e2742902f25b98b5605f721a3dcafd0df8ad1fc
+  - name: registry.access.redhat.com/ubi10/ubi-minimal:latest@sha256:029db6a61c7389158b92b24fd06664a8e3915bdf347bfcaf5603da12aad503e0
