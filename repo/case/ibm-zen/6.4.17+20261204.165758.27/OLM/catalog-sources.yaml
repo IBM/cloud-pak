@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-zen-operator-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-zen-6.4.17+20261204.165758.27
+  publisher: IBM
+  image: icr.io/cpopen/ibm-zen-operator-catalog@sha256:0ecf06b65da46584d59839b06a21550eef01599ae460ce4d6e16fb41fbc4900c
+  sourceType: grpc

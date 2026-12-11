@@ -1,0 +1,13 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/artifacts:2.3.118@sha256:cfd4ab23ffb36b36db66703f535f87552be1ee334568caa725c2b37c58914323
+  - name: cp.icr.io/cp/cpd/ca-cpd-addon-translation:v29.1.17-10953@sha256:9c1f67ae639192ae4eff2ba79a9bf20879e43ef7ede4a555e6edd85a1bb98f6c
+  - name: cp.icr.io/cp/cpd/ca-cpd-cm:12.1.3-2611301904@sha256:20260c5f7a88d3a27bdeae555e23bb60511b983187601326e1b40f508bc10204
+  - name: cp.icr.io/cp/cpd/ca-cpd-reporting:12.1.3-2611301904@sha256:e72eb69d7c362f391749f4f785b8596189e895c9c28bfa34e5e60765346f3130
+  - name: cp.icr.io/cp/cpd/ca-cpd-rest:12.1.3-2611301904@sha256:8c01cc01121903aa59191dffd878bdfbaa6a17d79a36e24e4cfbfa321c54a5a0
+  - name: cp.icr.io/cp/cpd/ca-cpd-smarts:12.1.3-2611301904@sha256:dc7c6ff03d96306bdc2e3226006aefea691bebb66e30c605868dbaa5597e7bed
+  - name: cp.icr.io/cp/cpd/ca-cpd-ubi-lite:12.1.3-2611301811@sha256:2cd3a544fba8d4d3477fa2cbf55a5104e39916fb5577f2a2b395231d9e6e7717
+  - name: cp.icr.io/cp/cpd/ibm-cognos-addon-sp:2.2.11@sha256:663dcb4445c0bd4a7e76389a2b92e6f3182840b40fd2d96d7adb5ef18d0a760e
+  - name: icr.io/cpopen/ibm-ca-operator:v29.1.17-10953@sha256:033a7c81aba51b83f657007124959ae7d566f347a62c5e61f8fc8665dcb3a1d3
