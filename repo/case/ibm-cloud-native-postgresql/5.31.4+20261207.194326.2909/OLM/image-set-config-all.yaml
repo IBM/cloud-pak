@@ -1,0 +1,12 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: icr.io/cpopen/edb/postgresql:14.25-5.31.4@sha256:99925a73f1561569a7993e084a5d17e9c5959d2815f91253428adfc249a0d195
+  - name: icr.io/cpopen/edb/postgresql:15.20-5.31.4@sha256:0f1143ee574748b6a07ba054e5e18d5eede09c5c39b31c1c6d3acb8d4ee8b25c
+  - name: icr.io/cpopen/edb/postgresql:16.16-5.31.4@sha256:959f5d302cd88dc9eaea6063f2f44a7329c1f16869e282015d6be9e688d12906
+  - name: icr.io/cpopen/edb/postgresql:17.12-5.31.4@sha256:4be74814f511e7c0514b85e33693b715a7917fb5eac5ee7a69646b6354add4c0
+  - name: icr.io/cpopen/edb/postgresql:18.7-5.31.4@sha256:3eae3ecd62310a952c9f0a0e5a8feea44dde131ec33b7f932ec795e401da03c2
+  - name: icr.io/cpopen/ibm-cpd-cloud-native-postgresql-operator-bundle:2909@sha256:4a0e1443b99850d6155ab214ad8509a0cb112f3381a168f69781050fb9004491
+  - name: icr.io/cpopen/ibm-cpd-cloud-native-postgresql-operator-catalog:2909@sha256:19bbe025fb92ddb8ee1f8b4592ab432d19d7026cd15eb7c47e543c478a2954d0
+  - name: icr.io/cpopen/ibm-cpd-cloud-native-postgresql-operator:1.28.6@sha256:e400218bd267e21d05082e7d9336da9fb794e1132d5f21faf580f3a6c897dc0a
