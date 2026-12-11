@@ -1,0 +1,12 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-transformation-advisor-operator-catalog@sha256:2f5a29db87ef7864dd9164b3a6953da92a4fc155ec95ab7e8d2c844c62ca8ccd
+    packages:
+    - name: ibm-transformation-advisor
+      channels:
+      - name: v5.1
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/ibm-transformation-advisor-operator-catalog:v5.1-20261210.204613@sha256:2f5a29db87ef7864dd9164b3a6953da92a4fc155ec95ab7e8d2c844c62ca8ccd

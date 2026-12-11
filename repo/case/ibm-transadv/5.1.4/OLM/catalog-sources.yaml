@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-transadv-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-transadv-5.1.4
+  publisher: IBM
+  image: icr.io/cpopen/ibm-transformation-advisor-operator-catalog@sha256:2f5a29db87ef7864dd9164b3a6953da92a4fc155ec95ab7e8d2c844c62ca8ccd
+  sourceType: grpc
