@@ -1,0 +1,13 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-integration-monitoring-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-integration-monitoring-1.0.3-linux-amd64
+  publisher: IBM
+  image: icr.io/cpopen/ibm-integration-monitoring-catalog@sha256:49fbe2693047798e62d15e67d68876290dcf5f47f9931466e7979ade0afe77e4
+  sourceType: grpc
+  grpcPodConfig:
+    nodeSelector:
+      kubernetes.io/arch: amd64

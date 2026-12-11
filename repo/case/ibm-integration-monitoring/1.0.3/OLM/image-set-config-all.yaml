@@ -1,0 +1,19 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/integration/e2em-collector:12.4.17-v0984@sha256:f5362dc992a487fcc1cdee793bb65f32d75e2b39af9a0fc14f593ccf7a6bbdc0
+  - name: cp.icr.io/cp/integration/e2em-ui:12.4.17-v1229@sha256:ef350877e2062fbb865905510eb946fe59abe5d3a932bcdda54d3725e2f5817a
+  - name: cp.icr.io/cp/opencontent-ibm-opensearch-base-10:1.2.0@sha256:c9c38ed820797bbd500e68edcdf0afcd4ecb355171b185d91b0f1ccc39c8c945
+  - name: cp.icr.io/cp/opencontent-ibm-opensearch-min-3.2.0:1.2.0@sha256:652bd90b60b9573df15a2edb941824c956e7c0c061242f49feb3d57e06acc23d
+  - name: cp.icr.io/cp/opencontent-ibm-opensearch-plugin-ism-3.2.0.0:1.2.0@sha256:46fba32ffdd33933036398458494831e87c3547f41915c93c61110b794e35b29
+  - name: cp.icr.io/cp/opencontent-ibm-opensearch-plugin-knn-3.2.0.0:1.2.0@sha256:5e99d8f0cb54b922bdc713ceb161fb29550426519536aab48a93e6a8027cc9de
+  - name: cp.icr.io/cp/opencontent-ibm-opensearch-plugin-ml-common-3.2.0.0:1.2.0@sha256:73e763b5e5c5b5359926c91c428b1554ee23d7de94a533342b882fe7061de0cf
+  - name: cp.icr.io/cp/opencontent-ibm-opensearch-plugin-security-3.2.0.0:1.2.0@sha256:d8934c3a38df8e370adac198b6455acf1337efdcb5ac048f845434ec7ca1dd34
+  - name: cp.icr.io/cp/opencontent-ibm-opensearch-plugins-3.2.0:1.2.0@sha256:e36ede5fd11777b4ec0538d304d986f8416a6b93c4c910340b725a677e2a9158
+  - name: icr.io/cpopen/ibm-integration-componator-operator:v0.2.0@sha256:e73c97b3c7ba0382e068bc393ceaa5cc65839f034132c26ab80c0d4ceca2880c
+  - name: icr.io/cpopen/ibm-integration-monitoring-catalog:v1.0.3@sha256:49fbe2693047798e62d15e67d68876290dcf5f47f9931466e7979ade0afe77e4
+  - name: icr.io/cpopen/ibm-integration-monitoring-operator-bundle:v1.0.3@sha256:f8130de0f74f178019b3f768af85ab7d99f0a7f8d3dea7304e42a7b7d3d4d9c6
+  - name: icr.io/cpopen/ibm-integration-monitoring-operator:v1.0.3@sha256:576f77e03d4c77ffcb96de253875eaf3faa73ec14eac2c5a8e139bad8f6a109c
+  - name: icr.io/cpopen/integration/mutating-k8s-proxy:v2.0.0@sha256:5911339d9e420a7764ac4d07dd0aa536ef35aaa7fdf76e152b838a33616daa24
+  - name: icr.io/cpopen/opencontent-ibm-opensearch-operator:v1.2.0@sha256:59479b6ee251af7b0ac3592226fe5bf8b2e8eaa200aade0d945f2ad5596bc777
