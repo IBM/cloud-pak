@@ -1,0 +1,15 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/ftm/common/ftm-core-ui-api:3.2.13.0_iFix8-20261211-0245-8531@sha256:936083f7ac5a9f69800205e04dfc865290ca68d53d99bc2ae046ccfc7eb0424e
+  - name: cp.icr.io/cp/ftm/common/ftm-secrets-sidecar:3.2.13.0_iFix8-20261211-0442@sha256:0a6d39a95bb9f1b4285b76d7785038386853278a87c2f264d34fae77bfbfb03b
+  - name: cp.icr.io/cp/ftm/common/ftm-ui-boilerplate:3.2.13.0_iFix8-20261211-1129-18445@sha256:adf9dbdd805559234bef3fa8d9d33bf74c8769d9861ace1ad3de2095383b73dc
+  - name: cp.icr.io/cp/ftm/common/ftm-ui:3.2.13.0_iFix8-20261210-1259-133@sha256:34b7896bbe1b77c15f7c07952d2538a47a61c9b62b2f8c11fa00989617a5bb65
+  - name: cp.icr.io/cp/ftm/dp/ftm-j2ee-control-center-ui-no-struts:3.2.13.0_iFix8-20261211-0119@sha256:ed6f1bdfea4b7a4f6023e49326e2dcd59144d66c870f4107b939a2fe448c549e
+  - name: cp.icr.io/cp/ftm/dp/ftm-j2ee-control-center-ui-v3_2_13:3.2.13.0_iFix8-20261211-0119@sha256:e05e9ee8bd51c97307d0b13d2365ae3ed772e156d0d7c2c116e7d446808ba791
+  - name: icr.io/cpopen/ibm-ftm-catalog:4.5.8-20261211-1153@sha256:da23e80c5ef464231e8d947946ca57f80eb48cfe693fac2c438b907b3f3913fb
+  - name: icr.io/cpopen/ibm-ftm-operator-api-bundle:4.5.8-20261211-1153@sha256:c9988ebbf5efc145e04802f55068c7bcbe9dd6f52aaa1c6f199531a0ac830d69
+  - name: icr.io/cpopen/ibm-ftm-operator-bundle:4.5.8-20261211-1153@sha256:764938c7b75022932bc90e123f88cd9eb2940f930653c78b3ce0d31435ed4e69
+  - name: icr.io/cpopen/ibm-ftm-operator:4.5.8-20261211-1153@sha256:bf15fa09c8682b93c151d5fb5cb8a034505b1b96479673296c27c498d303b1a1
+  - name: icr.io/cpopen/ibm-ftm/openshift4/ose-kube-rbac-proxy:kube-rbac-proxy-container-v4.14.0-202611251948.p2.gb8b8259.assembly.stream.el8@sha256:6959fc992db042a44238c0e7a66e01002b4e21cd7a9962e9ec945413e9a593c1
