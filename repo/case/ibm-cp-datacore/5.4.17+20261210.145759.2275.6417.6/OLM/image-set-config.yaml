@@ -1,0 +1,18 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: icr.io/cpopen/cpd/cpdbr-api:5.3.1.17@sha256:b82ecf0544e58a80e05a51153d69463c291dc3ae523d1274f5114df2e991fdb1
+  - name: icr.io/cpopen/cpd/cpdbr-oadp:5.3.1.17@sha256:f9ead55b7ef5fdd9528ef9ee0997c6b3dc0d2232fa0fb7b5f6080c8843238681
+  - name: icr.io/cpopen/cpd/cpdbr-velero-plugin:5.3.1@sha256:e7cb93375351428b55fa72e5359639d57c7cbf1db81642a68a736e3798de35b0
+  - name: icr.io/cpopen/cpd/cpdtool:5.3.1@sha256:0a2b8c3fadcb997d89eb1d106e3d6ccc30aa226a5db895bcf93fbe24bf3a34d6
+  - name: icr.io/cpopen/cpd/ibm-network-performance:5.3.1@sha256:e488710d5422f71ff471f5c47015a673f905ff8993813a6609a4c0965e279336
+  - name: icr.io/cpopen/cpd/ibm-service-functionality:5.3.1@sha256:bbbe629317701a368a8acc138c08cc5a547cd62e9fce4cef47291656b758e7d6
+  - name: icr.io/cpopen/cpd/k8s-storage-perf:5.3.1@sha256:672020808687958693521d3b170f6ff2de27c6f2f261cdcc592d8147a13926b4
+  - name: icr.io/cpopen/cpd/k8s-storage-test:5.3.1@sha256:1078f02a43dee860909789a71b8f8914a7f8c8490ce261048b86cb9f49250f7c
+  - name: icr.io/cpopen/cpd/olm-utils-v4:5.3.1@sha256:28339969e4ac5d84f93a1111a69cf09a77022da46aa429e433dfc32901d0897b
+  - name: icr.io/cpopen/cpd/swhub-velero-plugin:5.3.1@sha256:d972f9ddccc76e65885cf23edda1fcfb8b234ca638f6dab02e53513726ed73e2
+  - name: icr.io/cpopen/cpfs/cpdbr-hook-utils:5.3.1.17@sha256:d11f21ac9962d6446770521fa218c9283e7f2b3c8dbe426f2797673f933d77ce
+  - name: icr.io/cpopen/ibm-cpd-platform-operator-bundle:6.4.17-6@sha256:ff7d4c6cc9925c711c4c88b12405fa3c77623c05ee441e51091f61ee7f6cf67d
+  - name: icr.io/cpopen/ibm-cpd-platform-operator-catalog:6.4.17-6@sha256:affb4ae2f9ffc9c6689d967c2ac721fd8f7febdca2a2d5539e85a3b9ac0fae8a
+  - name: icr.io/cpopen/ibm-cpd-platform-operator:6.4.17-6@sha256:f24496fc5b9fee3b0768e963163bf065da725156a5a34535be116b8139c5a41d
