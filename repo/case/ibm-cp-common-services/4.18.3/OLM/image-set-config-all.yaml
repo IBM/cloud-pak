@@ -1,19 +1,62 @@
 kind: ImageSetConfiguration
 apiVersion: mirror.openshift.io/v2alpha1
 mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-cs-install-catalog@sha256:c1759efc01d1b153620167c08a59faee6c578759e0de08e5114284709dd8ae74
+    packages:
+    - name: ibm-common-service-operator
+      channels:
+      - name: v4.18
+    - name: ibm-namespace-scope-operator
+      channels:
+      - name: v4.3
+    - name: ibm-odlm
+      channels:
+      - name: v4.5
+    full: true
+  - catalog: icr.io/cpopen/ibm-events-operator-catalog@sha256:228ea92d69daa2350e151d1fe6b14e6fb56eadd0d3b5b5872178180747297687
+    packages:
+    - name: ibm-events-operator
+      channels:
+      - name: v5.2
+    full: true
+  - catalog: icr.io/cpopen/ibm-iam-operator-catalog@sha256:70e1ffdea7099bc39a7ba5f0cf4553c7f69bf79e6c3c7dc2e6facc5433bd3681
+    packages:
+    - name: ibm-commonui-operator-app
+      channels:
+      - name: v4.14
+    - name: ibm-iam-operator
+      channels:
+      - name: v4.17
+    full: true
   additionalImages:
   - name: cp.icr.io/cp/cpd/edb-postgres-license-provider:2730@sha256:b259810099ca7a4150f00ccaa870b02890d1d7f022f3ac330918d515968a033b
   - name: icr.io/cpopen/common-service-operator:4.18.3@sha256:ea4e733f8ab876b864b087b95917c45c262231fc0626411febeee1a4daa91225
   - name: icr.io/cpopen/cpfs/cpfs-oadp-plugins:latest@sha256:e65ba075c40533039c3f4b37b8a7ae0ab0145abac1fdbde0f5de1a17b3b7d01d
   - name: icr.io/cpopen/cpfs/cpfs-utils:latest@sha256:1ba1f078cc3da30ee5a9234698249b24e52c924fa6b43edc4b8b072458e8363c
+  - name: icr.io/cpopen/cpfs/ibm-events-kafka-3.6.1:5.0.1@sha256:545b41cc6c044d6807bfeb7453a045e074a5670cfff9f5c311f4918946901fcb
+  - name: icr.io/cpopen/cpfs/ibm-events-kafka-3.8.0:5.1.2@sha256:2754384c6936b36ffd64f89df751cbe47993f73dd700a184af35f412b3408d72
   - name: icr.io/cpopen/cpfs/must-gather:latest@sha256:141e3b15c5d331e8ad440013dbefca13c7b87d8666f5ea8b895eddedbc0a1d2e
   - name: icr.io/cpopen/edb/postgresql:14.23-5.31.2-cpfs@sha256:063c8a38d80a2b34f06ccdf4e432424a2d1257cddbefb87794b39ae505f8c921
+  - name: icr.io/cpopen/edb/postgresql:14.25-5.31.4@sha256:99925a73f1561569a7993e084a5d17e9c5959d2815f91253428adfc249a0d195
   - name: icr.io/cpopen/edb/postgresql:15.18-5.31.2-cpfs@sha256:3d2f9ceb5f3414881d67a78f921303e47b2eb90601c0a938fea6d16611d26b0f
+  - name: icr.io/cpopen/edb/postgresql:15.20-5.31.4@sha256:0f1143ee574748b6a07ba054e5e18d5eede09c5c39b31c1c6d3acb8d4ee8b25c
   - name: icr.io/cpopen/edb/postgresql:16.14-5.31.2-cpfs@sha256:e32d271e1d9635b6d9b9b46d84f4984a28d3cc863d828a4fbb42ec082c5976bd
+  - name: icr.io/cpopen/edb/postgresql:16.16-5.31.4@sha256:959f5d302cd88dc9eaea6063f2f44a7329c1f16869e282015d6be9e688d12906
   - name: icr.io/cpopen/edb/postgresql:17.10-5.31.2-cpfs@sha256:256e0a72bbcd490af6071e82d8fb1697a24835223cd186b2673b72f6d8add4d9
+  - name: icr.io/cpopen/edb/postgresql:17.12-5.31.4@sha256:4be74814f511e7c0514b85e33693b715a7917fb5eac5ee7a69646b6354add4c0
   - name: icr.io/cpopen/edb/postgresql:18.4-5.31.2-cpfs@sha256:8b046402ce495e262f6589b4ad16d960e190f151a42751461f5939b2275511db
+  - name: icr.io/cpopen/edb/postgresql:18.7-5.31.4@sha256:3eae3ecd62310a952c9f0a0e5a8feea44dde131ec33b7f932ec795e401da03c2
   - name: icr.io/cpopen/ibm-common-service-catalog:v4.18.3@sha256:008cce2eb1459e6a87051e0e5e35ad7cbdc1123a652636a59e8917be0d42f4a2
   - name: icr.io/cpopen/ibm-common-service-operator-bundle:4.18.3@sha256:f5a64a2fc8e55d84fc8beb53c4849f1dea4ac268efb1d161b86ef2999fdb1c2a
+  - name: icr.io/cpopen/ibm-cpd-cloud-native-postgresql-operator-bundle:2909@sha256:4a0e1443b99850d6155ab214ad8509a0cb112f3381a168f69781050fb9004491
+  - name: icr.io/cpopen/ibm-cpd-cloud-native-postgresql-operator-catalog:2909@sha256:19bbe025fb92ddb8ee1f8b4592ab432d19d7026cd15eb7c47e543c478a2954d0
+  - name: icr.io/cpopen/ibm-cpd-cloud-native-postgresql-operator:1.28.6@sha256:e400218bd267e21d05082e7d9336da9fb794e1132d5f21faf580f3a6c897dc0a
+  - name: icr.io/cpopen/ibm-cs-install-catalog:efix-20261209-1634@sha256:c1759efc01d1b153620167c08a59faee6c578759e0de08e5114284709dd8ae74
+  - name: icr.io/cpopen/ibm-events-operator-catalog:5.2.1@sha256:228ea92d69daa2350e151d1fe6b14e6fb56eadd0d3b5b5872178180747297687
+  - name: icr.io/cpopen/ibm-events-operator:5.0.1@sha256:0fb78efb9e92dd0c2e52ca2488e6f1e7431e197f87e6994e15f7d621b90319f2
+  - name: icr.io/cpopen/ibm-events-operator:5.1.2@sha256:46893c166cabdd8b3422a190e220ee2e34861e797aa068100ccf53da349e3fe7
+  - name: icr.io/cpopen/ibm-iam-operator-catalog:efix-20261209-1634@sha256:70e1ffdea7099bc39a7ba5f0cf4553c7f69bf79e6c3c7dc2e6facc5433bd3681
   - name: icr.io/cpopen/ibm-namespace-scope-operator-bundle:4.3.5@sha256:25cb019f539c8862a4a2296842ef7057b420f56f0e3ce3ff5e6e9985b6111e5e
   - name: icr.io/cpopen/ibm-namespace-scope-operator:4.3.5@sha256:c4669d8c1dfd44ffc539cf2b201ad4538c73b03fd162d52e0e8ee78df1fba27e
   - name: icr.io/cpopen/odlm:4.5.7@sha256:c97bf5b5a3d396b2a3d187b73597c09ce6927a03fe0cfd36316c663834dee5fc
