@@ -1,0 +1,15 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/ibm-eventendpointmanagement/eim-backend:11.10.0@sha256:3c414b41fbac8e4abaac1514371b03b5d67baed3429363fc9305dd575a57d0d8
+  - name: cp.icr.io/cp/ibm-eventendpointmanagement/eim-backend:11.8.2@sha256:51770fa58635e07889bbc307f50cebb2b88a490b50d563eeeec3ef0d0fd967af
+  - name: icr.io/cpopen/ibm-eventendpointmanagement-operator-bundle:11.10.0@sha256:46e55dc6ddb8a8784e38c5b21a6253bf4564c7044470043c72ceb55f797bd47d
+  - name: icr.io/cpopen/ibm-eventendpointmanagement-operator-bundle:11.8.2@sha256:dbba9c271875ce3b54bf59a596e8b8b5c3187134976343e678fe9662f8d8645f
+  - name: icr.io/cpopen/ibm-eventendpointmanagement-operator-catalog:11.10.0@sha256:8f7f0a7cbadfda627fe479eaf6697461ca56225f849104ef6a40b34f81833846
+  - name: icr.io/cpopen/ibm-eventendpointmanagement-operator:11.10.0@sha256:c2c1f7af568373e27690c9980c3df77a5bc1e28b802af5fd3ac153fcf04d6dff
+  - name: icr.io/cpopen/ibm-eventendpointmanagement-operator:11.8.2@sha256:ab61a2c571affca0a953a8888a5f2cfbe28fd3ec6bea966f61428ceb6292edb4
+  - name: icr.io/cpopen/ibm-eventendpointmanagement/egw-tutorial:11.10.0@sha256:1cd2e143a349070a2475159c324ad46e375ad25052192b238af882b2ec3511d1
+  - name: icr.io/cpopen/ibm-eventendpointmanagement/egw-tutorial:11.8.2@sha256:384043677149146eafd43b29939b7052f876b0c00003fa9e7aa67a51d6fd9923
+  - name: icr.io/cpopen/ibm-eventendpointmanagement/egw:11.10.0@sha256:b710f2e839a402070a11c01b2eacbf05e8e822eb5b9d4021c354b8db20ee413c
+  - name: icr.io/cpopen/ibm-eventendpointmanagement/egw:11.8.2@sha256:e804ad50cfec97bb2ffaae93b729d20d7a923ac5fefaa9e2c5aa2cd91ca8fd16
