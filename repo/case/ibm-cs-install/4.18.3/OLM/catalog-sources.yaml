@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-cs-install-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-cs-install-4.18.3
+  publisher: IBM
+  image: icr.io/cpopen/ibm-cs-install-catalog@sha256:c1759efc01d1b153620167c08a59faee6c578759e0de08e5114284709dd8ae74
+  sourceType: grpc

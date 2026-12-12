@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: opencloud-operators
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-cp-common-services-4.18.3
+  publisher: IBM
+  image: icr.io/cpopen/ibm-common-service-catalog@sha256:008cce2eb1459e6a87051e0e5e35ad7cbdc1123a652636a59e8917be0d42f4a2
+  sourceType: grpc

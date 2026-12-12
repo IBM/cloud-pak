@@ -1,0 +1,15 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-iam-operator-catalog@sha256:70e1ffdea7099bc39a7ba5f0cf4553c7f69bf79e6c3c7dc2e6facc5433bd3681
+    packages:
+    - name: ibm-commonui-operator-app
+      channels:
+      - name: v4.14
+    - name: ibm-iam-operator
+      channels:
+      - name: v4.17
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/ibm-iam-operator-catalog:efix-20261209-1634@sha256:70e1ffdea7099bc39a7ba5f0cf4553c7f69bf79e6c3c7dc2e6facc5433bd3681
