@@ -1,0 +1,28 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/edb-postgres-license-provider:2716@sha256:b259810099ca7a4150f00ccaa870b02890d1d7f022f3ac330918d515968a033b
+  - name: cp.icr.io/cp/icp4i/ai-agent-graphs:2026-12-02-1057-41e8734b@sha256:34bc76259051a536921e334c4daae1e14b42834380c3e1562104721b4296cdb2
+  - name: cp.icr.io/cp/icp4i/cp4i-agents-embedding-model:2026-12-08-0940-c9c91ee9@sha256:5f1e724f7cb0017232711e8f40318469694f50e63b473307075958e27819c670
+  - name: cp.icr.io/cp/icp4i/cp4i-mcp:2026-12-09-1016-7c4a25b6@sha256:0bd02a37325acf86164201d9442472d2669fc8842d27f79ef2622cc908554b31
+  - name: cp.icr.io/cp/icp4i/icip-navigator:2026-09-21-1003-8b1c1bc9@sha256:1d2641141ee8e67743dd37a7741651b9f8f8732af8c9c8ec27066b1e755ad1f7
+  - name: cp.icr.io/cp/icp4i/icip-navigator:2026-12-09-0716-d62580c7@sha256:ab86fb014d7a1f295a713b4f1b3e4a98479d6c143419bc69f7b16ae793d48a97
+  - name: cp.icr.io/cp/icp4i/icip-services:2026-09-21-1213-53aa71d7@sha256:382eb83718e6734b3e0aea48cf01dad636892ba8362ba1ca46a9681878ee8745
+  - name: cp.icr.io/cp/icp4i/icip-services:2026-12-09-0716-d62580c7@sha256:611e4c244ea5d369bf2011e4da3492bf0604eb5d643dc050dc68f9483288eb16
+  - name: icr.io/cpopen/edb/postgresql:14.23-5.31.2@sha256:063c8a38d80a2b34f06ccdf4e432424a2d1257cddbefb87794b39ae505f8c921
+  - name: icr.io/cpopen/ibm-cpd-cloud-native-postgresql-operator-bundle:2716@sha256:df4f2edc4813baaa556171e2d9da5e6aee8e0c208bcc3f3cf4ded367d6c9b7a9
+  - name: icr.io/cpopen/ibm-cpd-cloud-native-postgresql-operator:1.28.3@sha256:002efb4961c762fbd31079dfad1534c63d145a626ffcc777ab928914485c55d6
+  - name: icr.io/cpopen/ibm-integration-cloud-native-postgresql-catalog:2026-07-08-1351-d949b70d@sha256:f37a533ac770aa145ee78d33f030d52b6d78ad3bf4c49ca7ffe1559d0eeb0624
+  - name: icr.io/cpopen/ibm-integration-platform-navigator-catalog:8.3.8-2026-12-10-1132-c14070e9-service-v1620@sha256:2f8d9f0f55a2fea5f68e24a26aba72832a298d66157b6ae1339ba442ef778133
+  - name: icr.io/cpopen/ibm-integration-platform-navigator-operator-bundle:7.3.30-2026-09-21-1508-3f504f3b-service-v1610@sha256:9b6169a8d2b27e694189422d5ecacb74072f32638ee7623931383eb7dc451e1d
+  - name: icr.io/cpopen/ibm-integration-platform-navigator-operator-bundle:8.3.8-2026-12-10-1132-c14070e9-service-v1620@sha256:3918c08a983e8d332f390bdfd1415a9a8e662de01d974916d673f4a3625f0dfe
+  - name: icr.io/cpopen/ibm-integration-platform-navigator-operator:7.3.30-2026-09-21-1508-3f504f3b-service-v1610@sha256:b4e5a2d52e881546940ca3c7b783dcc3fdeb2e737bcf797bef99639cbc412ce4
+  - name: icr.io/cpopen/ibm-integration-platform-navigator-operator:8.3.8-2026-12-10-1132-c14070e9-service-v1620@sha256:ebebd738af052f9c9e9510787a7920cac0cff969181450e62e021c4449ad819a
+  - name: icr.io/cpopen/ibm-integration-postgresql-operator:v28.4.12-2026-12-09-0620-337b3c01@sha256:1123a010b7b128ef25a0bef0da4a6991c2a1545350029b642deacd65741a9b2d
+  - name: icr.io/cpopen/ibm-integration-upgrade-must-gather:2026-09-18-0850-d0dfe74d@sha256:fd91d65c7f91afb61c0207bd2b3f9ce468aa2aa196cb8d8a87e2df6533cc708f
+  - name: icr.io/cpopen/ibm-integration-upgrade-must-gather:2026-12-09-0928-bb6e1dba@sha256:782e2da480429341f2ef7841e36a4ccc60c3a5c74501f379395304b570235042
+  - name: icr.io/cpopen/ibm-pg/ibm-pg-18:18.7-v28.4.12@sha256:8df8f63fd9f7bf0ae04c5f7dd2af8b49d409acff11fcf7ff612649443261d431
+  - name: registry.redhat.io/rhbk/keycloak-operator-bundle:26.6.9-2@sha256:17ec9e613945c2a39eadce7cc24ec9e82e0dcceab36323158a09855c884485bd
+  - name: registry.redhat.io/rhbk/keycloak-rhel9-operator:v26.6.9-opr.2@sha256:ce33e4b9c92fe59b34e45408c1066ddb6a2dee12b439d986bb0ce05a9a1a226a
+  - name: registry.redhat.io/rhbk/keycloak-rhel9:v26.6.9@sha256:4051e55809f125806b5eed8fac034819530c673ae21bef113f544a5223f98c0f
