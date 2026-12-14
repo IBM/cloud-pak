@@ -1,0 +1,8 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/ibm-ucda:8.3.0.0.1195655@sha256:a97a93dcab9a595e8125556f6b15fdf495a69de3538b351844f1d86bd47990ab
+  - name: icr.io/cpopen/ucda-operator-bundle:3.0.26@sha256:8ccc9ffbd699d571b786c0cd2d77262c4b12d57ea879908c720a8edc3a687a7c
+  - name: icr.io/cpopen/ucda-operator-catalog:3.0.26@sha256:bcb896527fe163c34d814f3e7b4bbf1ba9dbe08d617be1fbec2e7bf6d3c952de
+  - name: icr.io/cpopen/ucda-operator:3.0.26@sha256:1ebf19159cd0d62bfd7b5541b3cbd7792dfcfadd3840c5743c98d12792619aed

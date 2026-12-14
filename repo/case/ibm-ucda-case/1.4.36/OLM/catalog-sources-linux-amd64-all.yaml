@@ -1,0 +1,13 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ucda-operator-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-ucda-case-1.4.36-linux-amd64
+  publisher: IBM
+  image: icr.io/cpopen/ucda-operator-catalog@sha256:bcb896527fe163c34d814f3e7b4bbf1ba9dbe08d617be1fbec2e7bf6d3c952de
+  sourceType: grpc
+  grpcPodConfig:
+    nodeSelector:
+      kubernetes.io/arch: amd64
