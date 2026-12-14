@@ -1,0 +1,32 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/ibm-devops-test-emissary:7a03179915@sha256:1e8b36165d7932b6c5e55ea1184e9883bd0acadb6922aca99962d626fe604269
+  - name: cp.icr.io/cp/ibm-devops-test-jdk25:7a03179915@sha256:e0f3e5450b180eccd5b5221e94682ecc46df2d38f9feb5a9b66fb2c1e89bd6a5
+  - name: cp.icr.io/cp/ibm-devops-test-jmeter:7a03179915@sha256:c97fb17f249f325e5f5ebd6bef80501a41f9cf83e8bfe204d545c4bea12faf89
+  - name: cp.icr.io/cp/ibm-devops-test-junit:7a03179915@sha256:a0f04a2d95abd59e7b5bb16494805e9cdb362ee4a53d36b42e5182556bd17300
+  - name: cp.icr.io/cp/ibm-devops-test-keycloak:7a03179915@sha256:b764f309677a3950346ffde45992175cd481a009e654dfce904b2527e0096b1c
+  - name: cp.icr.io/cp/ibm-devops-test-postgresql-migrate:7a03179915@sha256:d02f87c95d8893423fe3389a607cdefe23afc2d73b7cfa3dfadcb2898694b382
+  - name: cp.icr.io/cp/ibm-devops-test-postgresql:7a03179915@sha256:77470632bdff91906d1eb2fcabef743bdf365f50dd5409f8c477e680f73f8f2a
+  - name: cp.icr.io/cp/ibm-devops-test-postman:7a03179915@sha256:1950d7c76401f76e940536a9408594359f79a1361365b1df11952231f95ed394
+  - name: cp.icr.io/cp/ibm-devops-test-rabbitmq:7a03179915@sha256:8888e2376655be698196e6e7870392641a915b443941d002422a100edf897138
+  - name: cp.icr.io/cp/ibm-devops-test-runtime-chrome:7a03179915@sha256:3de4f8cec05a94963a8630f43f36fa4281b172feaf930db12e4241f87fd857a9
+  - name: cp.icr.io/cp/ibm-devops-test-runtime-edge:7a03179915@sha256:f1e0ed3939a03e192949c26dbb9eccc33fb0d3781dfebc7e39efb7e056fa5909
+  - name: cp.icr.io/cp/ibm-devops-test-runtime-windows-ui-driver:7a03179915@sha256:6df80633595c4b3125f5585495ba2bc7b21d54a7b0abe1f630f63416b1ae6394
+  - name: cp.icr.io/cp/ibm-devops-test-runtime:7a03179915@sha256:46e07db81c5db525e7f42fda9b6f6636c1d5ed21ff1d2617bf7fe01f0f8e0679
+  - name: cp.icr.io/cp/ibm-devops-test-virtualization:7a03179915@sha256:fc43a7f9d0c197acf78828b512b083e3c1aed55e14d96fb56beec5fb6d6dde3e
+  - name: cp.icr.io/cp/ibm-devops-test-workbench:7a03179915@sha256:1e167c5ace1ed193b7be7eba0d4d13cd67572872ab10f02191f02d656cda9b2d
+  - name: cp.icr.io/cp/ibm-devops-testhub-bob-cli:7a03179915@sha256:40731fdfe93f1155f5fed3f100984d440299a60d3e3f513ba3e8c7614649b6f3
+  - name: cp.icr.io/cp/ibm-devops-testhub-copilot-cli:7a03179915@sha256:b5ce7b5f49c2364b78d2903e13da32f984862afe3b8866ae116d6a617dd7cca6
+  - name: cp.icr.io/cp/ibm-devops-testhub-core:7a03179915@sha256:927d740de73b2d1cea369fa8fb8c4c01e4cac8f38674bf6b71effb2402393c1b
+  - name: cp.icr.io/cp/ibm-devops-testhub-datasets:7a03179915@sha256:dded95e34fb1d097098bc3002ae3809abc155c00f504b5f26ffcfa8c4af419c1
+  - name: cp.icr.io/cp/ibm-devops-testhub-execution:7a03179915@sha256:34405bc81171677fe1dfc29936e516696b73ea3f2780f33bd5bbd00236508896
+  - name: cp.icr.io/cp/ibm-devops-testhub-extensions:7a03179915@sha256:801a07a3b196bcd0202cd10547ec28ebaf9216edf47d1946516ba124f2ae9244
+  - name: cp.icr.io/cp/ibm-devops-testhub-frontend:7a03179915@sha256:eb9de68ee9c1c303486f37a48e4fd9d29d58a96f55064f211759a1b912260d4b
+  - name: cp.icr.io/cp/ibm-devops-testhub-function:7a03179915@sha256:67b0e1e95c6cd55631e62aa6613951131cff3e4f03521f0f0398c782053a635b
+  - name: cp.icr.io/cp/ibm-devops-testhub-results:7a03179915@sha256:1e9088514861bedaa9a8762acd4d0d0306a457849feab837b5a74cbadc04b7ef
+  - name: cp.icr.io/cp/ibm-devops-testhub-rm:7a03179915@sha256:2caf093c42d3391f14d2f771a5dc1f15387b08259c130b1a7161b006b142e8f9
+  - name: cp.icr.io/cp/ibm-devops-testhub-router:7a03179915@sha256:d481938b183952409098e51c184ec7ea5f12eb8d95edc1d3a8e13c19b5421f54
+  - name: cp.icr.io/cp/ibm-devops-testhub-runtime-install:7a03179915@sha256:4422855da722465bac33e1151caccd2ebbd1dd90457fcc97998b686f4c7109da
+  - name: cp.icr.io/cp/ibm-devops-testhub-tam:7a03179915@sha256:aaa379e4838bd62d362d831eb37d45199029c8f888257aaea614778a82e3a995

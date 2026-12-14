@@ -1,0 +1,38 @@
+apiVersion: v1
+case:
+  appVersion: 2.14.2
+  catalogs:
+    operations: {}
+  certifications:
+    ibmccs: {}
+  classifications:
+    commercial: {}
+  description: Backup and Restore service for IBM Storage Fusion
+  displayDescription: Backup and Restore service for IBM Storage Fusion
+  displayName: IBM Storage Fusion Backup and Restore
+  icons: []
+  licenses:
+    isf:
+      mediaType: text/plain
+      metadata:
+        displayDescription: IBM Storage Fusion Managment Operator License
+        displayName: IBM Storage Fusion Management Operator
+      ref: LICENSE
+  metadata:
+    cpairgap_ibm_com:
+      relatedImages: true
+  name: ibm-fusion-bnr
+  organization: IBM
+  schemaversion: 1
+  specVersion: 1.1.0
+  supports:
+    architectures:
+      amd64: {}
+      ppc64le: {}
+      s390x: {}
+    k8sDistros:
+      rhocp4: {}
+  version: 2.14.2
+  webPage: https://www.ibm.com/products/spectrum-fusion
+created: 2026-12-14T13:32:59.22727430+0000
+digest: sha256:82ec0f0c8bca6fbd368172dd3f1dd8893d218beb07aa22708bb3771aa1ab3813
