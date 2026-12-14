@@ -1,0 +1,12 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/isf-operator-software-catalog@sha256:faaf72cd7d841b72bec2d41eedfb73caa23586558dae051e9eee0e4c3bdc6f76
+    packages:
+    - name: isf-operator
+      channels:
+      - name: v2.0
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/isf-operator-software-catalog:v2.13.4@sha256:faaf72cd7d841b72bec2d41eedfb73caa23586558dae051e9eee0e4c3bdc6f76

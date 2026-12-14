@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: isf-operator-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-spectrum-fusion-sds-2.13.4
+  publisher: IBM
+  image: icr.io/cpopen/isf-operator-software-catalog@sha256:faaf72cd7d841b72bec2d41eedfb73caa23586558dae051e9eee0e4c3bdc6f76
+  sourceType: grpc
