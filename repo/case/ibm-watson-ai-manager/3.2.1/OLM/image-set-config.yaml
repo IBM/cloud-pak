@@ -1,0 +1,13 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-watson-ai-manager-operator-catalog@sha256:fa7c53596150cc3288e8cbf98f6abc7e2d636bb476b83217644088abbbe40a0b
+    packages:
+    - name: aimanager-operator
+      channels:
+      - name: v5.2
+      - name: v5.3
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/ibm-watson-ai-manager-operator-catalog:v5.3.1-20261208.1237-fa7c53596@sha256:fa7c53596150cc3288e8cbf98f6abc7e2d636bb476b83217644088abbbe40a0b

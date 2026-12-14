@@ -1,0 +1,28 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-cp-waiops-case-bundle-catalog@sha256:7c2bf3868ca5c3bd0862dfc3ec1d87901194881ec492b06ca74af1a7240b23a7
+    packages:
+    - name: ibm-aiops-orchestrator
+      channels:
+      - name: v5.2
+      - name: v5.3
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/ibm-aiops-catalog:v5.3.1-20261208.1237-7e9fc84eb@sha256:7e9fc84eb6daf6a497e814ad891eb72da4330a661328043da7f516929d680d1d
+  - name: icr.io/cpopen/ibm-cp-waiops-case-bundle-catalog:v5.3.1-20261208.1237-7c2bf3868@sha256:7c2bf3868ca5c3bd0862dfc3ec1d87901194881ec492b06ca74af1a7240b23a7
+  - name: icr.io/cpopen/k8s-mirror/envoyproxy/gateway:v1.9.3_v0.15.0@sha256:01b5762fc7bec8ef2fa78a5c761ea8d3afa8dd50e531a2dc6b36430120a6c292
+  - name: icr.io/cpopen/k8s-mirror/envoyproxy/ratelimit:63c7e9c_v0.15.0@sha256:338a2888449af5c17b47892705d9db818336989d1a6ddb5bcb51e2ada9cf4f47
+  - name: icr.io/cpopen/k8s-mirror/kube-state-metrics/kube-state-metrics:v2.20.0_v0.14.0@sha256:ffb90e9ae8c19c36f419746ae657eb23f931a0bae290873a0c552d9e503c1c9b
+  - name: icr.io/cpopen/k8s-mirror/operator-framework/olm:v0.46.0_v0.13.0@sha256:6dab02695e2fdf6fc136dc493aa7ed8cb2ba97ed925f0d6bd756b4c34f96f8a6
+  - name: icr.io/cpopen/k8s-mirror/operator-framework/opm:v1.74.0_v0.14.0@sha256:853246fdced11bc1383ca33a53288f4c85b9b3a131ade99296f441078491fdc0
+  - name: icr.io/cpopen/k8s-mirror/prometheus-operator/prometheus-config-reloader:v0.95.2_v0.10.0@sha256:ea6abbda440ff372e46fde4d4f7e8287a0a585eb6d4f0130245e72b055d7c3a7
+  - name: icr.io/cpopen/k8s-mirror/prometheus-operator/prometheus-operator:v0.95.2_v0.10.0@sha256:bd769de0c821eaf6e6196b028c7f2e60f10d5c3b757eb1faab85b05723968e39
+  - name: icr.io/cpopen/k8s-mirror/prometheus/alertmanager:v0.35.1_v0.9.0@sha256:fc5efdbe191ca9968b8ee71ee195eadbbd841e32a25b1b5f4f9e74db603c2b1a
+  - name: icr.io/cpopen/k8s-mirror/prometheus/prometheus:v3.16.0_v0.10.0@sha256:0dbd8884856e248baccfea0399ca234ff330e7d7f67532b65506113ff462a0a6
+  - name: icr.io/cpopen/k8s-mirror/rancher/klipper-lb:v0.4.18_v0.42.0@sha256:845a95d1632403388ed2339d52e6ab09150228f6994f056f550d3bc8380aa3c0
+  - name: icr.io/cpopen/k8s-mirror/rancher/local-path-provisioner:v0.0.38_v0.34.0@sha256:b6c69027fb5782eaa4436ff29f76d350e76ccec99a0e06b54ea55695a1b6ff0a
+  - name: icr.io/cpopen/k8s-mirror/rancher/mirrored-coredns-coredns:50a3742_v0.37.0@sha256:48c0f231d1d8739715d464f3e166d93c39fff01d06c3a7ee36e112484e3888bd
+  - name: icr.io/cpopen/k8s-mirror/rancher/mirrored-metrics-server:994ddfe_v0.31.0@sha256:0bcb95e2a9621dd43a8b8020a7018cbe528f5b92aef076203cb03751af4df931
+  - name: icr.io/cpopen/k8s-mirror/rancher/mirrored-pause:3.6_v0.30.0@sha256:d755adbdb5a2d765e2fcc0c2a14643c855576f7dbd8c60e7267414c96d501085

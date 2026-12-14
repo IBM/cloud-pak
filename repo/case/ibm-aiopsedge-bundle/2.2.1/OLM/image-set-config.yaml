@@ -1,0 +1,13 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-aiopsedge-operator-catalog@sha256:c0922bf95a0fcc4f73de3b2be8b21a8dac62bcb58de376a15b6e8a6c2007ad9c
+    packages:
+    - name: aiopsedge-operator
+      channels:
+      - name: v5.2
+      - name: v5.3
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/ibm-aiopsedge-operator-catalog:v5.3.1-20261208.1237-c0922bf95@sha256:c0922bf95a0fcc4f73de3b2be8b21a8dac62bcb58de376a15b6e8a6c2007ad9c

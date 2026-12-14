@@ -1,0 +1,13 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-aiops-analytics-operator-catalog@sha256:a351189b1f85aaaf8d216e75bf19cdda1730630362c61892fcde342bba241172
+    packages:
+    - name: ibm-aiops-ir-ai
+      channels:
+      - name: v5.2
+      - name: v5.3
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/ibm-aiops-analytics-operator-catalog:v5.3.1-20261208.1237-a351189b1@sha256:a351189b1f85aaaf8d216e75bf19cdda1730630362c61892fcde342bba241172
