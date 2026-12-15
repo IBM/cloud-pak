@@ -1,0 +1,31 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/icp4i/ar-velero-plugin:1.8.4-2025-04-15-1422-7a9b0acf@sha256:f0227e0fcf524689d6510b4492012a6eb595463a8ffab941b43035b13b23571e
+  - name: cp.icr.io/cp/icp4i/ar-velero-plugin:1.9.4-2025-10-02-1126-92aa5ece@sha256:859cfc8c0f441170ffc32e659294e247c90eb1d236482ecc2e62e1857da1a49a
+  - name: cp.icr.io/cp/icp4i/ar-velero-plugin:2.0.5-2026-05-28-1552-79ca3a9e@sha256:edc74d7c4575c5778afbf6df2ac2a0c56e008296a2c5a85293b50c26db5c0aa6
+  - name: cp.icr.io/cp/icp4i/ar-velero-plugin:2.1.5-2026-12-10-0946-e0f3b658@sha256:0287d713ce38a30a3d186d721d4f38758d880a00e2ad048577f45f7d0814a7d0
+  - name: cp.icr.io/cp/icp4i/cp4i-asset-repo-api:1.8.4-2025-04-24-1308-29dda2d7@sha256:d38047624528d5d7ae95668a30a7730eaf73b64314e8197c8a8c2606ebb6330f
+  - name: cp.icr.io/cp/icp4i/cp4i-asset-repo-api:1.9.4-2025-10-02-1509-1a4bf72d@sha256:4e9b9e32eb9570a90448a1043d0ba8081a1814e25da630f592d60e4f60015009
+  - name: cp.icr.io/cp/icp4i/cp4i-asset-repo-api:2.0.5-2026-05-28-1259-67caf774@sha256:3ba78149730ca95ce0d7427985ee24da4997e7bab317c15e050f8934622f6417
+  - name: cp.icr.io/cp/icp4i/cp4i-asset-repo-api:2.1.5-2026-12-10-1239-621952dc@sha256:e921e4e16699dd8daf7261cac8b104b69e2c58ba6a17186854cd733596a6641d
+  - name: cp.icr.io/cp/icp4i/ibm-aa-couchdb:1.8.4-2025-04-22-1421-c1f2122c@sha256:581030d01b59aedb03660b4ad86ab6bc707e52b4a6299062970c82caca69f4be
+  - name: cp.icr.io/cp/icp4i/ibm-aa-couchdb:1.9.4-2025-10-02-1126-19186790@sha256:3bd4ccf52d23fc09eb2297a4cc718839167e871f61e753ad468b800586e8e4a0
+  - name: cp.icr.io/cp/icp4i/ibm-aa-couchdb:2.0.5-2026-05-28-1552-1c4d0150@sha256:a24884dd75f5fee78d949ebfa1db47f802c6ff35420351b1431a72295f1e1620
+  - name: cp.icr.io/cp/icp4i/ibm-aa-couchdb:2.1.5-2026-12-10-0953-8670d4d8@sha256:8f7f125de93051b4bf1c33b4328f3474d4c4e200ec2cd8cce90362aece483a96
+  - name: cp.icr.io/cp/icp4i/icp4i-asset-repo-ui:1.8.4-2025-04-24-1314-185661d1@sha256:99467e8e8561e171eb2ee1d88486570af8a3f3419d77ebed629d194dcef4bc15
+  - name: cp.icr.io/cp/icp4i/icp4i-asset-repo-ui:1.9.4-2025-10-17-1417-c393a42d@sha256:587e45e08e54d75a7cd8d661be206912ce1753f29cb37345037acdbfc4d3326c
+  - name: cp.icr.io/cp/icp4i/icp4i-asset-repo-ui:2.0.5-2026-05-29-0819-e3a76f0f@sha256:6367a500958a31fde007a78bb185abc2b21a260571eca7bde6c23262e9683016
+  - name: cp.icr.io/cp/icp4i/icp4i-asset-repo-ui:2.1.5-2026-12-10-1706-ab2e6fda@sha256:8edd15984455e208becb594d7a1780a0f15953a1ff4ab03e1ff66fc2a625d2cd
+  - name: icr.io/cpopen/ibm-integration-asset-repository-catalog:2.1.5-2026-12-12-1420-17742ad6-amd64@sha256:df47084d6bdc79f2db59d6026a143db8933a6d3c1a841203cd01b1746736fcd9
+  - name: icr.io/cpopen/ibm-integration-asset-repository-operator-bundle:1.7.29-2026-12-11-0741-7aea9f2a-1610@sha256:ea397f8821a14548f1b52e33a8908fe1a2db11387250debcfe187c2ff06f61c2
+  - name: icr.io/cpopen/ibm-integration-asset-repository-operator-bundle:1.8.4-2025-04-29-1101-7e2fce2f@sha256:7e36c8d46b4a5298c091d5a0d361d764cbddde774bc44ba90ecfd027940842c0
+  - name: icr.io/cpopen/ibm-integration-asset-repository-operator-bundle:1.9.4-2025-10-30-1036-3f2d8f42@sha256:36bb8dd9d84d835ee61d03340c2a1254d4b5af52d870e6824b8772ce47eabb31
+  - name: icr.io/cpopen/ibm-integration-asset-repository-operator-bundle:2.0.5-2026-06-02-0818-72c72800@sha256:9808ecddb9bb0e2f3d646166954483bcb7075812f92cf3ae367e6b2bdc82a0e2
+  - name: icr.io/cpopen/ibm-integration-asset-repository-operator-bundle:2.1.5-2026-12-12-1420-17742ad6@sha256:c43de2593f574762e5442e0fdc6310e41e037d32729a53401d380b36d0df4d6d
+  - name: icr.io/cpopen/ibm-integration-asset-repository-operator:1.7.29-2026-12-11-0741-7aea9f2a-1610-amd64@sha256:b4d18004dada78cd05b17b36a8f0b161c1cca7bfb840334ab5bc236ef29eeabd
+  - name: icr.io/cpopen/ibm-integration-asset-repository-operator:1.8.4-2025-04-29-1101-7e2fce2f-amd64@sha256:a963c57e9876b764bd62a6606e85f7a557d40bfc83a9ac81ce535af29dfcba92
+  - name: icr.io/cpopen/ibm-integration-asset-repository-operator:1.9.4-2025-10-30-1036-3f2d8f42-amd64@sha256:01a41df347a255cc9448a63705094d5aeb4c6b4f520360d67eb251b7549b2b8d
+  - name: icr.io/cpopen/ibm-integration-asset-repository-operator:2.0.5-2026-06-02-0818-72c72800-amd64@sha256:0620320ec6bb88813ccdfcfb3ad1ee245f944715e7553fce3a0ae5b12df2c12a
+  - name: icr.io/cpopen/ibm-integration-asset-repository-operator:2.1.5-2026-12-12-1420-17742ad6-amd64@sha256:cdd8be7edcbb8580b43fd701b761fab4270dc2b525c6bd80b91282f2c3e45c1f
