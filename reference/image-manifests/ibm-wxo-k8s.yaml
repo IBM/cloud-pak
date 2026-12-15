@@ -212,18 +212,28 @@ images:
   - image: cp/opencontent-ibm-opensearch-base-9
   - image: cp/opencontent-ibm-opensearch-min-3.2.0
   - image: cp/opencontent-ibm-opensearch-min-3.5.0
+  - image: cp/opencontent-ibm-opensearch-min-3.7.0
   - image: cp/opencontent-ibm-opensearch-plugin-ism-3.2.0.0
   - image: cp/opencontent-ibm-opensearch-plugin-ism-3.5.0.0
+  - image: cp/opencontent-ibm-opensearch-plugin-ism-3.7.0.0
   - image: cp/opencontent-ibm-opensearch-plugin-job-scheduler-3.5.0.0
+  - image: cp/opencontent-ibm-opensearch-plugin-job-scheduler-3.7.0.0
   - image: cp/opencontent-ibm-opensearch-plugin-knn-3.2.0.0
   - image: cp/opencontent-ibm-opensearch-plugin-knn-3.5.0.0
+  - image: cp/opencontent-ibm-opensearch-plugin-knn-3.7.0.0
   - image: cp/opencontent-ibm-opensearch-plugin-ml-common-3.2.0.0
   - image: cp/opencontent-ibm-opensearch-plugin-ml-common-3.5.0.0
+  - image: cp/opencontent-ibm-opensearch-plugin-ml-common-3.7.0.0
   - image: cp/opencontent-ibm-opensearch-plugin-neural-search-3.5.0.0
+  - image: cp/opencontent-ibm-opensearch-plugin-neural-search-3.7.0.0
+  - image: cp/opencontent-ibm-opensearch-plugin-observability-3.7.0.0
+  - image: cp/opencontent-ibm-opensearch-plugin-reports-scheduler-3.7.0.0
   - image: cp/opencontent-ibm-opensearch-plugin-security-3.2.0.0
   - image: cp/opencontent-ibm-opensearch-plugin-security-3.5.0.0
+  - image: cp/opencontent-ibm-opensearch-plugin-security-3.7.0.0
   - image: cp/opencontent-ibm-opensearch-plugins-3.2.0
   - image: cp/opencontent-ibm-opensearch-plugins-3.5.0
+  - image: cp/opencontent-ibm-opensearch-plugins-3.7.0
   - image: cp/opencontent-rabbitmq-3
   - image: cp/opencontent-rabbitmq-config-copy
   - image: cp/watson-assistant/analytics
@@ -233,6 +243,7 @@ images:
   - image: cp/watson-assistant/clu-serving
   - image: cp/watson-assistant/clu-training
   - image: cp/watson-assistant/conan-tools
+  - image: cp/watson-assistant/cra-migration
   - image: cp/watson-assistant/dead-letter-sink
   - image: cp/watson-assistant/dialog
   - image: cp/watson-assistant/dms-controller
@@ -255,6 +266,7 @@ images:
   - image: cp/watson-gateway
   - image: cp/watson-provisioner
   - image: cp/wxo-k8s/agent-analytics
+  - image: cp/wxo-k8s/agent-analytics-ui
   - image: cp/wxo-k8s/agent-runtime
   - image: cp/wxo-k8s/agent-runtime-native
   - image: cp/wxo-k8s/agentops-service
@@ -273,6 +285,7 @@ images:
   - image: cp/wxo-k8s/edb/postgresql
   - image: cp/wxo-k8s/ibm-data-governor-operator
   - image: cp/wxo-k8s/ibm-document-processing-operator
+  - image: cp/wxo-k8s/ibm-pg-17
   - image: cp/wxo-k8s/ibm-watsonx-orchestrate-onprem-utils
   - image: cp/wxo-k8s/ibm-watsonx-orchestrate-operator
   - image: cp/wxo-k8s/ibm-watsonx-orchestrate-operator-bundle
@@ -286,6 +299,8 @@ images:
   - image: cp/wxo-k8s/langfuse-web
   - image: cp/wxo-k8s/langfuse-worker
   - image: cp/wxo-k8s/mcp-contest-forge
+  - image: cp/wxo-k8s/mcp-context-forge
+  - image: cp/wxo-k8s/opscenter
   - image: cp/wxo-k8s/pgbouncer
   - image: cp/wxo-k8s/platformui
   - image: cp/wxo-k8s/platformuiproxy
@@ -325,9 +340,12 @@ images:
   - image: cp/wxo-k8s/wxo-cli
   - image: cp/wxo-k8s/wxo-connections
   - image: cp/wxo-k8s/wxo-connections-ui
+  - image: cp/wxo-k8s/wxo-discovery-service
   - image: cp/wxo-k8s/wxo-docker-proxy
   - image: cp/wxo-k8s/wxo-flow-runtime
   - image: cp/wxo-k8s/wxo-knowledge-mcp-server
+  - image: cp/wxo-k8s/wxo-observability-server
+  - image: cp/wxo-k8s/wxo-search
   - image: cp/wxo-k8s/wxo-server-conversation_controller
   - image: cp/wxo-k8s/wxo-server-server
   - image: cp/wxo-k8s/wxo-server-voice
