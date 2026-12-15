@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-ftm-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-ftm-4.4.6+20261213.001800
+  publisher: IBM
+  image: icr.io/cpopen/ibm-ftm-catalog@sha256:b00f48660b5e865a3e288bffc0b8fafde6a8e2b4bbf35eb9507750aff2cfd6cf
+  sourceType: grpc
