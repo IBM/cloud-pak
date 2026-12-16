@@ -1,0 +1,117 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-cert-manager-operator-catalog@sha256:128e9c69a87c61eeccbd6d9c3c1d4a118417a522a97a7bb156a23c5bfcbce514
+    packages:
+    - name: ibm-cert-manager-operator
+      channels:
+      - name: v4.2
+    full: true
+  - catalog: icr.io/cpopen/ibm-cs-install-catalog@sha256:7d66d6ebc1f8842f6b998a3967eabaff94f987a4994085ed75454b7bfde293cb
+    packages:
+    - name: ibm-common-service-operator
+      channels:
+      - name: v4.19
+    - name: ibm-namespace-scope-operator
+      channels:
+      - name: v4.3
+    - name: ibm-odlm
+      channels:
+      - name: v4.5
+    full: true
+  - catalog: icr.io/cpopen/ibm-iam-operator-catalog@sha256:bd7535ee4056f917eb1fc8a2dd4d4c6844bff7108e49617d012af17252e5247c
+    packages:
+    - name: ibm-commonui-operator-app
+      channels:
+      - name: v4.15
+    - name: ibm-iam-operator
+      channels:
+      - name: v4.18
+    full: true
+  - catalog: icr.io/cpopen/ibm-licensing-catalog@sha256:6c8e179fefe596de3d2e9b79638f498f97aaeec0eaa6865c07b5f635272218ad
+    packages:
+    - name: ibm-licensing-operator-app
+      channels:
+      - name: v4.2
+    full: true
+  - catalog: icr.io/cpopen/ibm-pg-operator-catalog@sha256:6c39f6b61521aac7642b4c7014519d7f6a31e930efeb5d1a9454ea3a67b7592a
+    packages:
+    - name: ibm-pg-operator
+      channels:
+      - name: v28
+    full: true
+  - catalog: icr.io/cpopen/ibm-rpa-operator-catalog@sha256:1d0e6c96e3dab8391f1188049d25ba4668b9c0efb137c2e7146a8a028db2ed63
+    packages:
+    - name: ibm-automation-rpa
+      channels:
+      - name: v3.0
+      - name: v3.1
+      - name: v3.2
+      - name: v3.3
+      - name: v3.4
+    full: true
+  additionalImages:
+  - name: cp.icr.io/cp/ibm-mqadvanced-server-integration:9.4.5.1-r1@sha256:b7cc492502f9a8072a47e794697094f8f3607ab745814befd881389a088d8045
+  - name: cp.icr.io/cp/ibm-mqadvanced-server:9.4.5.1-r1@sha256:7b69ef7c554ced9825b450209c304669626082282b9f5eb021b051acea49a1a0
+  - name: cp.icr.io/cp/ibm-redis-cp-haproxy:1.4.1@sha256:755a4c4216a905bd2e4f052610bb050842e90cd5b2350dac15532b1abebd8dc4
+  - name: cp.icr.io/cp/ibm-redis-cp-operand:1.4.1@sha256:4cc98b344ee696bb2191061c7015f152f56c6d0be150af67a36e573f6213868c
+  - name: icr.io/cpopen/common-service-operator:4.19.5@sha256:391999298450b392ccb936ae83c2408293a5f938b5a3fc36e74da77b7a561c3b
+  - name: icr.io/cpopen/cpfs/cpfs-oadp-plugins:latest@sha256:ad0dd980535c2164923df68d67b766409038b5b425236d7b31a67a30a70e423d
+  - name: icr.io/cpopen/cpfs/cpfs-utils:4.6.27@sha256:641c67b9de8bbb4a4d2e392dfb1e1687c3e22aca4f674c29277fca5090950f02
+  - name: icr.io/cpopen/cpfs/cpfs-utils:latest@sha256:55543a6863f166ab66fa3a9d14d5b5c9a64bf8dcca92f0df2806b1b1b7e59a80
+  - name: icr.io/cpopen/cpfs/ibm-im-db-migrator:4.18.4@sha256:9ea6e72d1cf04b8cf43ea67a80cf4906a1ca242cefa4f49b003e584502a10e2e
+  - name: icr.io/cpopen/cpfs/must-gather:latest@sha256:c1987a6bc42d3cb7b17aa83486ffdda31a37495b3d72185aa821dfd5f465c680
+  - name: icr.io/cpopen/ibm-cert-manager-operator-catalog:cd-20261105-1153@sha256:128e9c69a87c61eeccbd6d9c3c1d4a118417a522a97a7bb156a23c5bfcbce514
+  - name: icr.io/cpopen/ibm-common-service-catalog:v4.19.5@sha256:3138e6a0c9be1c8e83a5677332f70dcfbd5b87b0f4faa5b30c0a55f1737494de
+  - name: icr.io/cpopen/ibm-common-service-operator-bundle:4.19.5@sha256:2a31a8f22d9451240fe25263eeb62bd3c81f18d0034fd22870d4e176ab789230
+  - name: icr.io/cpopen/ibm-cs-install-catalog:cd-20261106-2001@sha256:7d66d6ebc1f8842f6b998a3967eabaff94f987a4994085ed75454b7bfde293cb
+  - name: icr.io/cpopen/ibm-iam-operator-catalog:cd-20261106-2001@sha256:bd7535ee4056f917eb1fc8a2dd4d4c6844bff7108e49617d012af17252e5247c
+  - name: icr.io/cpopen/ibm-licensing-catalog:cd-20261125-1740@sha256:6c8e179fefe596de3d2e9b79638f498f97aaeec0eaa6865c07b5f635272218ad
+  - name: icr.io/cpopen/ibm-mq-operator-bundle:v1.3.8@sha256:b51116f645859c2125b73f0ed6c81b5decc6f885d6827a0c0a43fea426c39365
+  - name: icr.io/cpopen/ibm-mq-operator-bundle:v1.8.2@sha256:185121d824e2df34ce7395dd0bfadb93e5506aa248885f5c21ee5de0e50ffc0c
+  - name: icr.io/cpopen/ibm-mq-operator-bundle:v2.0.29@sha256:fc81103fe6f85a685f083ffb48314fdc632e83376ca92986901f09cf312526ab
+  - name: icr.io/cpopen/ibm-mq-operator-bundle:v2.2.2@sha256:95f0f9eb7336ddb6da287ccb3d60a35cdc62938a4ccc916cc6fe1fe4fd14305e
+  - name: icr.io/cpopen/ibm-mq-operator-bundle:v2.3.3@sha256:4f5ff887ec99514c74c47edc21c17252aa17cc0e7cb0ce94cdc11884fd1769dc
+  - name: icr.io/cpopen/ibm-mq-operator-bundle:v2.4.8@sha256:a0c8474ab488fe54d1675c3d4580b640c344f7c24a4839a3de5a117deb2fc958
+  - name: icr.io/cpopen/ibm-mq-operator-bundle:v3.0.1@sha256:d2f672bc99188c01ff41626fdd4d976ac5b6c3bd0b3e53950a8a42e0db840e58
+  - name: icr.io/cpopen/ibm-mq-operator-bundle:v3.1.3@sha256:85e9a6560ee46860b06c2ad9ee55e99dd170d067b38f9789b1e05178918f27ae
+  - name: icr.io/cpopen/ibm-mq-operator-bundle:v3.2.23@sha256:36d98ecf04dc9de73217757141d059fb28b8302f965a59ae07947d97e6bb2851
+  - name: icr.io/cpopen/ibm-mq-operator-bundle:v3.3.0@sha256:df8616792892628148e7edeeb29b926f22a66372466b8c09feb25cae812193d7
+  - name: icr.io/cpopen/ibm-mq-operator-bundle:v3.4.1@sha256:43e59d7c1b2524ed8bb02ee169ae1de6dc79c41202d2bac7209c9012c1261b3d
+  - name: icr.io/cpopen/ibm-mq-operator-bundle:v3.5.3@sha256:09fa6626f65ef784f5c1dc843a59f5a0ad4cc435f69679f5524e3ea1dcc25057
+  - name: icr.io/cpopen/ibm-mq-operator-bundle:v3.6.4@sha256:6f8d8a10acf9f824add90847a23636267470154e7a3c088bab5eb9c548ca8e65
+  - name: icr.io/cpopen/ibm-mq-operator-bundle:v3.7.2@sha256:ab3dd3048e0168e1ea1c36b3fbd33f4f7089f1bc6fc83e7337a81c9e7da87602
+  - name: icr.io/cpopen/ibm-mq-operator-bundle:v3.8.1@sha256:312c671bfd7988c9fe99276b58f15d9afb9e613c1c1ac345fa3d6556548296ef
+  - name: icr.io/cpopen/ibm-mq-operator-bundle:v3.9.2@sha256:3ac8475832497e7a6fae8571988764f8c77e29dbfc40f45beda9e7b246e3b617
+  - name: icr.io/cpopen/ibm-mq-operator-catalog:v3.9.2@sha256:0a0bc44cde96ff5e855b2276c32e0abad79ec3c2fbbc95bdc9426d0ac046b5a6
+  - name: icr.io/cpopen/ibm-mq-operator:v1.3.8@sha256:a50e9a5006f0e44078a5de26c0d6f56bdea3e1489f362aae2106dc40cadbbec8
+  - name: icr.io/cpopen/ibm-mq-operator:v1.8.2@sha256:3cb8a3021a434a656eeff95e285d525158a8372c14ec04c1a234d9b639640e23
+  - name: icr.io/cpopen/ibm-mq-operator:v2.0.29@sha256:806027108fd0051d93e93c11a3d273a76a435daeb24141d490ad82ed96a08360
+  - name: icr.io/cpopen/ibm-mq-operator:v2.2.2@sha256:a6b37eedc436cf8673e82fd670722f61b375d281d26f38f8539f377a6d5d4abf
+  - name: icr.io/cpopen/ibm-mq-operator:v2.3.3@sha256:f93a56a993ca6e1cd78b19b16031ee88594863c566521da732a885b64277d069
+  - name: icr.io/cpopen/ibm-mq-operator:v2.4.8@sha256:1aa75c6dc6ce29f10e088073e1c1d7f4dcd511e601096493378478dbbfbe417b
+  - name: icr.io/cpopen/ibm-mq-operator:v3.0.1@sha256:e471631d97a17ea6e0226a7a0f4406494784a600cdcd325c422bda80a7b8d916
+  - name: icr.io/cpopen/ibm-mq-operator:v3.1.3@sha256:510a63020762d4185fc3ef0fe413e0da0587e34dcac7f3a0d94d9f462cf41851
+  - name: icr.io/cpopen/ibm-mq-operator:v3.2.23@sha256:60ea862cb65cfc121db4fc00248516e6d9e7c46365b45d926cd6f3bec88d2d1b
+  - name: icr.io/cpopen/ibm-mq-operator:v3.3.0@sha256:15b6f3d9d05a0cf901ded12ccee41be531abb3b89f5e0e7df48f6618d63ec4b8
+  - name: icr.io/cpopen/ibm-mq-operator:v3.4.1@sha256:e4eceb4c8bdee9d16c9ef3c708af5e5e3622a20ba452cddacebf65b316565fa1
+  - name: icr.io/cpopen/ibm-mq-operator:v3.5.3@sha256:454dd71fd8b3b3dbd9b6ff26edabf12327dac7f821b77d7cba181bf3cc373de3
+  - name: icr.io/cpopen/ibm-mq-operator:v3.6.4@sha256:44d5373ce9258190f4c48383450fd76f8841c29915dd15dc461a7b86e6651e86
+  - name: icr.io/cpopen/ibm-mq-operator:v3.7.2@sha256:4d83ff2ac825793974fdd74c9302ab346f54f57eb4d5f5c731132228248c7cc3
+  - name: icr.io/cpopen/ibm-mq-operator:v3.8.1@sha256:148e594bfb39126aab932c1f0dfccfdb63fa989e99c597409ce0edabe77157dd
+  - name: icr.io/cpopen/ibm-mq-operator:v3.9.2@sha256:a62c6c91c4d0acccc8231e8639ecb5da9a49ba8475a2c38655446a2fc22e0fcf
+  - name: icr.io/cpopen/ibm-namespace-scope-operator-bundle:4.3.10@sha256:e76bfa1b5fad9363c4365d74e261eb24e173a47eee7b51f0a30796519295d423
+  - name: icr.io/cpopen/ibm-namespace-scope-operator:4.3.10@sha256:db3927f142c4306279758561cd0a429d71e170ae71d91ed9aa84b759c8945533
+  - name: icr.io/cpopen/ibm-pg-operator-catalog:v28.4.12@sha256:6c39f6b61521aac7642b4c7014519d7f6a31e930efeb5d1a9454ea3a67b7592a
+  - name: icr.io/cpopen/ibm-redis-cp-operator-bundle:1.4.1@sha256:16e40aa5038765e530ae95aad15f8974167275f9e75c7fcf1b89d7a7c727765d
+  - name: icr.io/cpopen/ibm-redis-cp-operator-catalog:1.4.1@sha256:3f1d4e3266d17942f485a44f3ba2cc4034926252f830eac80c0a14bad2e2fe72
+  - name: icr.io/cpopen/ibm-redis-cp-operator:1.4.1@sha256:8c17d4ac37677339248d209ff2e61ef5cb766bae51fa5b3a5403e9e837b49591
+  - name: icr.io/cpopen/ibm-rpa-operator-catalog:3.4.2@sha256:1d0e6c96e3dab8391f1188049d25ba4668b9c0efb137c2e7146a8a028db2ed63
+  - name: icr.io/cpopen/ibm-rpa-operator:3.0.0@sha256:80a840019fec24ac81e5151d0d8d7634f99684bd66b7ddb4243a7d2d5084d16e
+  - name: icr.io/cpopen/ibm-rpa-operator:3.0.1@sha256:9a3e839b25f8afd0f281179b82dfc18fbcd77f6ccb4377609f3a48355b81a060
+  - name: icr.io/cpopen/ibm-rpa-operator:3.4.0@sha256:6cfb4e0281305e543b9ebb81e5aacdcc2cbe51d7de0a2c9d7a7dada3d591dfd4
+  - name: icr.io/cpopen/ibm-rpa-operator:3.4.1@sha256:74c0321c8aa6d8db6f3b4544a2c43f813d4de32f186e81f4396f69273333500c
+  - name: icr.io/cpopen/odlm:4.5.13@sha256:47c219382c4f1855011ab32d2307c7e3d7200e3401adee69abd495aa24dc01d1
+  - name: icr.io/cpopen/operand-deployment-lifecycle-manager-bundle:4.5.13@sha256:5915bbda49d9134d47cb76f30ff74fc899f12d023bdc049b71bc4e857fd18e85
+  - name: icr.io/ibm-messaging/mq:9.4.5.1-r1@sha256:28cd7e9dc413eced83b21e02cd3683966f19ef22867bbc7ca8c1ed19d062f986
