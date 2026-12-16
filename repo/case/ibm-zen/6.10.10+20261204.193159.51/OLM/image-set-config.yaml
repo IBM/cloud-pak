@@ -1,0 +1,23 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: icr.io/cpopen/cpfs/icp4data-nginx-repo:6.10.10-51@sha256:c50c1b643811f8e8475401c8335495ee1a7f8085df5123b266c93c255a6101f5
+  - name: icr.io/cpopen/cpfs/icpd-requisite:6.10.10-51@sha256:049896de280e96f8c4662ec6fa0a677bf79ef065be1fa1ec2d62d5566031a7f1
+  - name: icr.io/cpopen/cpfs/platform-ai-agent:6.10.10-51@sha256:0c20d7b6e21094aac2b6b8210a2d55b3470ccb563babd87e5e5be8fd23020db5
+  - name: icr.io/cpopen/cpfs/platform-assistant-broker:6.10.10-51@sha256:8de5417de78b058227a2416e7ef8aa981f534b1548eff3c1f324ed9c79234dbb
+  - name: icr.io/cpopen/cpfs/privatecloud-usermgmt:6.10.10-51@sha256:dc994412d88eb27f5d030251990369975912b99f34ffa47ee4a1b07414bd6c0b
+  - name: icr.io/cpopen/cpfs/spoke-nginx:6.10.10-51@sha256:5a3e538ca960f6333499c1f508b0e9503012bf0f5424a82c72842e5dd9683f20
+  - name: icr.io/cpopen/cpfs/zen-audit:6.10.10-51@sha256:986dfea148a487913a1c5355755d7773e892aa8d1f7e04178d1d8ccb91c738f4
+  - name: icr.io/cpopen/cpfs/zen-core-api:6.10.10-51@sha256:ba794d6d7d28425d31e79783a2555072394aaae1724417b7ee9f6d939a03eeeb
+  - name: icr.io/cpopen/cpfs/zen-core:6.10.10-51@sha256:ed6b422aa490088bef97d6dbde43dcb45cf449e02c63af69e061d70d7cb591f1
+  - name: icr.io/cpopen/cpfs/zen-iam-config:6.10.10-51@sha256:98dc24db03d5ec1928f074569a5cb29ee050449e590f79eb8bdeb8d6ef9f80f5
+  - name: icr.io/cpopen/cpfs/zen-mcp-server:6.10.10-51@sha256:caf23013974e6f72fb67d8ab53dc6c4e13d1ad52a24a3b9406e41eda539df456
+  - name: icr.io/cpopen/cpfs/zen-minio:6.10.10-51@sha256:bbadf78bffc53f7419cdc9c0c58ce402612a7c1061e0354a51fc49904a208a6d
+  - name: icr.io/cpopen/cpfs/zen-openresty-base:6.10.10-51@sha256:d55d6f3f0aa3ffb4a261f50a28b6eeff12c991b5a95b50089bb3f0c9f0a27a4d
+  - name: icr.io/cpopen/cpfs/zen-rsi-adm-controller:6.10.10-51@sha256:cabcd8b30f55c2cacf09d72f81606c0b4d4df0e8258c7a5bb5d7304a65ca2495
+  - name: icr.io/cpopen/cpfs/zen-utils:6.10.10-51@sha256:6ea052ca1065f0b88a2b0d57877f14ab96616fe9c955118bd6557d81a60ee559
+  - name: icr.io/cpopen/cpfs/zen-watchdog:6.10.10-51@sha256:daaf3f9a1e1b25cd20b83b07b98464fc7b1da076eeef764773dc866c22556d63
+  - name: icr.io/cpopen/ibm-zen-operator-bundle:6.10.10-51@sha256:a713c267e282d7a0c4ee3c96304b2c801d5a3ac129a3e227d4428e80aa2dae2e
+  - name: icr.io/cpopen/ibm-zen-operator-catalog:6.10.10-51@sha256:93cb5e344f374f303f053b0e027dacc7994946c351655e001de40a5edb2b1c54
+  - name: icr.io/cpopen/ibm-zen-operator:6.10.10-51@sha256:4c3b660c7f2b9e9d75e9255e5d9de902aae2990e27b8275f893a563c6da0a9d3
