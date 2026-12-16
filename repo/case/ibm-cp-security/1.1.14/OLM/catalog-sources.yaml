@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-cp-security-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-cp-security-1.1.14
+  publisher: IBM
+  image: icr.io/cpopen/ibm-cp-security-catalog@sha256:c1356f860f49ea9cd7b1662ba62ae2b454b4341d8810eefe020506b980a3c910
+  sourceType: grpc
