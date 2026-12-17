@@ -1,0 +1,7 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/ibm-b2bi-sfg-agents/b2bi-mcp-server:1.0.0.1@sha256:d0e6a8c9bbad91e93d377bb95f7e7b94e36a8c28bdb2b96db29065f1c31a59e7
+  - name: cp.icr.io/cp/ibm-b2bi-sfg-agents/b2bi-sfg-agents:1.0.0.1@sha256:d75d50916411cbf31983181251477490d2db7e9e55847b26f1dead39b9b7409a
+  - name: cp.icr.io/cp/ibm-b2bi-sfg-agents/b2bi-valkey:8.1.10@sha256:0192776f946bef1c1d1f23d7941df364b8811db31f2433681cc90c471d2f7fbf
