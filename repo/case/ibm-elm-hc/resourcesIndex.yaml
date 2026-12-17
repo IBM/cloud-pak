@@ -27,6 +27,7 @@ containerImages:
   - 1.3.0
   - 1.4.0
   - 1.5.0
+  - 1.6.0
   - 2.0.0
   - 2.1.0
   - 2.2.0
@@ -42,6 +43,7 @@ containerImages:
   - 1.3.0
   - 1.4.0
   - 1.5.0
+  - 1.6.0
   - 2.0.0
   - 2.1.0
   - 2.2.0
@@ -56,6 +58,7 @@ containerImages:
 - caseVersions:
   - 1.4.0
   - 1.5.0
+  - 1.6.0
   - 2.0.0
   - 2.1.0
   - 2.2.0
@@ -70,6 +73,7 @@ containerImages:
 - caseVersions:
   - 1.4.0
   - 1.5.0
+  - 1.6.0
   - 2.1.0
   - 2.2.0
   category: catalog
@@ -82,6 +86,7 @@ containerImages:
   tag: latest
 - caseVersions:
   - 1.5.0
+  - 1.6.0
   - 2.1.0
   - 2.2.0
   category: catalog
@@ -94,6 +99,7 @@ containerImages:
   tag: latest
 - caseVersions:
   - 1.5.0
+  - 1.6.0
   - 2.2.0
   category: catalog
   digest: sha256:6bb242a854da3e6219dda18805577834b4298cab2cea5f4b00350f20f5ac3865
@@ -104,9 +110,20 @@ containerImages:
     os: linux
   tag: latest
 - caseVersions:
+  - 1.6.0
   - 2.2.0
   category: catalog
   digest: sha256:d47a5db3666ee56584e7066c7f9eb30db165cc40c8c711b611d7526345d68fdd
+  image: cpopen/ibm-elm-operator-catalog
+  platform:
+    architecture: amd64
+    imagetype: singleArch
+    os: linux
+  tag: latest
+- caseVersions:
+  - 1.6.0
+  category: catalog
+  digest: sha256:763bb4a3ee8b38170e2157b3dcc56da3e05347f3cc29ed7265f8e7f8c9f18f67
   image: cpopen/ibm-elm-operator-catalog
   platform:
     architecture: amd64
