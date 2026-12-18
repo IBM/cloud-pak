@@ -1,0 +1,7 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cp4a/fncm/guided-search-mcp-server:26.0.2@sha256:07af3b85a0aab21920368efa2a2675fac2101eba875c97a304cdd08378a8364c
+  - name: cp.icr.io/cp/cp4a/fncm/legal-mcp-server:26.0.2@sha256:553084850e8c2a7b5fe75ca2725bf86a311ab0cb0caa9dd14a4acebe73ba00db
+  - name: cp.icr.io/cp/cp4a/fncm/redact-mcp-server:26.0.2@sha256:4b8e0acb5402b7b191d8ae0662d265bac0131b285e2a0ad5837823381d0a0288

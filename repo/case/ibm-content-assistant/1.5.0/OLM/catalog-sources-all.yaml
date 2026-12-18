@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-content-assistant-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-content-assistant-1.5.0
+  publisher: IBM
+  image: icr.io/cpopen/ibm-content-assistant-catalog@sha256:c12ab61cc977eb237329c0b42015ad0f2ec7cd484a5ae7f68c4eeed9d6c0dbe4
+  sourceType: grpc
