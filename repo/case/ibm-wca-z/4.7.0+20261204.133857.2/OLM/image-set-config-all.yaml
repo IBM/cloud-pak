@@ -1,0 +1,33 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/ad-core-server:5.3.7-2@sha256:9ab4a40348fc464484423ab5ca6c0dc1f63c76057d097acf21dc5a7beb6577c3
+  - name: cp.icr.io/cp/cpd/ibm-granite-20b-code-cobol-v1-00000:5.3.7-2@sha256:2691fff339610bfbc03f2c0ac7eecef19155c0be7e41a9347976a2c867e802ef
+  - name: cp.icr.io/cp/cpd/ibm-granite-20b-code-cobol-v1-00001:5.3.7-2@sha256:422e4185cbca2c8ceb6aad59f6f389ed31eeffdf1e58d87c337ccfbda150f8f6
+  - name: cp.icr.io/cp/cpd/ibm-granite-20b-code-cobol-v1-00002:5.3.7-2@sha256:b340fe0b16f480e24dfdfebd5b05ed4bccb19c9714964cc39a6fbd1404749d4c
+  - name: cp.icr.io/cp/cpd/ibm-granite-20b-code-cobol-v1-00003:5.3.7-2@sha256:ddc111c1d389f539dc4f230a8bfadacc3b02de2b670704517b339a1c7d38544b
+  - name: cp.icr.io/cp/cpd/ibm-granite-20b-code-cobol-v1-00004:5.3.7-2@sha256:3d2a97e46579238fbac853109a01b3fbd07118b538ff219f0ae21eb6c420bf74
+  - name: cp.icr.io/cp/cpd/ibm-granite-20b-code-cobol-v1-00005:5.3.7-2@sha256:ac746105110724a584383833e11221a951e9d338a35f98378568dc40e09ab6d3
+  - name: cp.icr.io/cp/cpd/ibm-granite-20b-code-cobol-v1-00006:5.3.7-2@sha256:d24ceaf0143e899a187f05c6f58b9ecbe0d7ae8ca15b2da0c69ae26962de791b
+  - name: cp.icr.io/cp/cpd/ibm-granite-20b-code-cobol-v1-00007:5.3.7-2@sha256:b054d0ae5619129b0ea1945c9a7b2c0d5dbde426a1f179f836ed9da1ca697059
+  - name: cp.icr.io/cp/cpd/ibm-granite-20b-code-cobol-v1-00008:5.3.7-2@sha256:2c8514048c08ea5bdea9ae991e53cf3f19409d542b15c145e02b5869d748cc21
+  - name: cp.icr.io/cp/cpd/ibm-granite-20b-code-cobol-v1-00009:5.3.7-2@sha256:e69c79d7f6ad5cc96d5c43611f4929ce3cea97f5c52d4fdf029e17335bf50518
+  - name: cp.icr.io/cp/cpd/ibm-granite-20b-code-cobol-v1-00010:5.3.7-2@sha256:ef2e71b3cf0f54a651151999685352ebf54760b905165a6fbaa1b9ed8a0488d4
+  - name: cp.icr.io/cp/cpd/ibm-granite-20b-code-cobol-v1-00011:5.3.7-2@sha256:838bd2fe85da31b1f08cee63e16a72ea4aa1249aea7ab31b9a2f9bca58964201
+  - name: cp.icr.io/cp/cpd/ibm-granite-20b-code-cobol-v1-00012:5.3.7-2@sha256:bf653a1114f15dce1c8688575a9555a06dec3baf5fb57bf420ebaac07704ee33
+  - name: cp.icr.io/cp/cpd/ibm-granite-20b-code-cobol-v1-00013:5.3.7-2@sha256:e483befb3ea899ec371a0e2699182845d93a96bef2c311defba63e94d1312bc9
+  - name: cp.icr.io/cp/cpd/ibm-granite-20b-code-cobol-v1-00014:5.3.7-2@sha256:bb43575d863fbf9121a7080eabc6f696c97ae1172a5295f63a217c1057e24d28
+  - name: cp.icr.io/cp/cpd/ibm-granite-20b-code-cobol-v1-00015:5.3.7-2@sha256:6d4c84bd95a158a5df430433dd6751f44f8f2de40e45e03951cccdef1268770e
+  - name: cp.icr.io/cp/cpd/ibm-granite-20b-code-cobol-v1-00016:5.3.7-2@sha256:3a39e5818102507320481ef3e43ef8915dd2a86ebf57bbc774d444e4a89f40d3
+  - name: cp.icr.io/cp/cpd/ibm-granite-20b-code-cobol-v1-00017:5.3.7-2@sha256:97d5e23d44b60f89b46072bd75662c666156b89d434497a8b85716293b843e25
+  - name: cp.icr.io/cp/cpd/ibm-granite-20b-code-cobol-v1-00018:5.3.7-2@sha256:46dcec7b138601fc6505e75b3206dd841cefba4033e2f7bee9a3b597d786cec0
+  - name: cp.icr.io/cp/cpd/ibm-wca-z-model-gateway:5.3.7-2@sha256:ead5fb3457e4ebe2a458d4e1b273c03d2d76965fcde90111117e4d0a38c51ae6
+  - name: cp.icr.io/cp/cpd/wca-codegen-c2j-audit-log-sidecar:5.3.7-2@sha256:367637ced3166c528a46b136c4b981b7a2d019b4d6463fcf4ffb5d4ff8e6cd9b
+  - name: cp.icr.io/cp/cpd/wca-codegen-c2j:5.3.7-2@sha256:77ff22c5ad65ca8ef22d10465213dd6ea21d0416b138fee6507a02019a73a1a3
+  - name: cp.icr.io/cp/cpd/wca-config-ui:5.4.9-1@sha256:6889631682330a7b32f929778abe9e8ade5d7bcf87b3b73a4b15a038bf816086
+  - name: cp.icr.io/cp/cpd/wca-metering-job:5.4.9-1@sha256:b6956e2414d5a8ec191b8ffd1d85d7d2fc47337871c68b044fbd788c8c1b3c0e
+  - name: cp.icr.io/cp/cpd/wca-metering:5.4.9-1@sha256:d01b41d6856ea5700e3e157d57a0534d2fe0e6322cdb49d9aef6dcd4021c2471
+  - name: cp.icr.io/cp/cpd/wca4z-common-yq-docker:5.3.7-2@sha256:7313164b4f6391b6af83b5ca60fc972889dc7ad0a11f503790b760dcb81e5878
+  - name: icr.io/cpopen/ibm-wca-base-operator:5.4.9-1@sha256:6d5f5e941d8948c722900eb95edfb797b83a7e29c8ea99350f6cbd880c8317a3
+  - name: icr.io/cpopen/ibm-wca-z-operator:5.3.7-2@sha256:00d0cbe836684e1fd1cc1620cfe56dfa131cdbb89b77940ba10c671621e97ac3

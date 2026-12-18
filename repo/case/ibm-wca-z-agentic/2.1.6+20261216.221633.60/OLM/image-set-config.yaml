@@ -1,0 +1,9 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/ibm-wca-z-model-gateway:1.0.413@sha256:e11b570ea45f1551359de1d45575faf1831fe8c298c9d77feae9442b8cad578e
+  - name: cp.icr.io/cp/cpd/wca4z-agents-ide-gateway-image:1.1.310@sha256:7b61da6bc0c04feba362172a27aa34ddaa4424224ed795bc395bcf9fd9974ca3
+  - name: icr.io/cpopen/ibm-wca-z-agentic-operator-bundle:0.13.67@sha256:b71f51ac3148d81629dcfae19235ee32704ab4f39e14426383d0e6aea6ff3379
+  - name: icr.io/cpopen/ibm-wca-z-agentic-operator-catalog:0.13.67@sha256:7725ea1e650e21ce8b0679c72b615114fdcfad981ff40612477892842b48e229
+  - name: icr.io/cpopen/ibm-wca-z-agentic-operator:0.13.67@sha256:a141d807755d4e7f71b0df08bb1c3febd2ba9a84e24bbdff23c1bb7f3c7bb9cc

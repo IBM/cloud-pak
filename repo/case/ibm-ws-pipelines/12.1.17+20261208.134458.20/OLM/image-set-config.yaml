@@ -1,0 +1,23 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/artifact-store:5.3.1.6429@sha256:272247b09153a16cc2d694bc6766b24e6da196ffe0c0594231171b658b526f05
+  - name: cp.icr.io/cp/cpd/cpdctl:1.10.59-5.3.1.6406@sha256:0a3266567ceb9fec355b4faa43215edef1bd7c7e8606d99997af73bd8e0efa98
+  - name: cp.icr.io/cp/cpd/opa:5.3.1.6427@sha256:2d068ef6327cd99c42f88c33b330ccfb683728c66672cbc6821bd999ad60b53a
+  - name: cp.icr.io/cp/cpd/portal-pipelines:5.3.1.17_from_5.3.1.5838.6471@sha256:89acc412af3eaf10b4863df77bf089d61ca76d10011c9f3fb658dc49f3d4b75f
+  - name: cp.icr.io/cp/cpd/rbs-ext:1.10.59-5.3.1.6406@sha256:cd289ee2d14d0d31cb0e035ac3e0885727b0bf622fa4d837dbe76f85bf9ec7fd
+  - name: cp.icr.io/cp/cpd/run-bash-script:1.10.59-5.3.1.6406@sha256:92ff642cc54a86a556a58ec4e1aaecd50af36d4f33bc53accd568e4e3ec2687e
+  - name: cp.icr.io/cp/cpd/send-email:1.10.59-5.3.1.6406@sha256:03b6db42af58de557a08f42670599091c13d73fb7d433ebd80d425d2dbf4d0f7
+  - name: cp.icr.io/cp/cpd/tekton-extensions-controller:5.3.1.6430@sha256:e3ebfd45d05c0ff969b423a6cbf83bb8db5af2e26c071c66b628dedce3dbf28d
+  - name: cp.icr.io/cp/cpd/tekton-extensions-webhook:5.3.1.6430@sha256:39c1e18f577a4f61e49126e9a38756c317e753800400d1c9f4c3176b4baed1f9
+  - name: cp.icr.io/cp/cpd/tekton-pipelines-controller:5.3.1.6428@sha256:fa00bb590f946be51bf5e95c2292821fa9584cb96c15dea54698c856f16c1b40
+  - name: cp.icr.io/cp/cpd/tekton-pipelines-entrypoint:5.3.1.6428@sha256:d31c87f6c1d24fb8f9923ac5125a14acf6d1374c6b54af91fae9f79908af6975
+  - name: cp.icr.io/cp/cpd/tekton-pipelines-nop:5.3.1.6428@sha256:01fef0d367d23c4158ddac76c90f45bc5126c1fdf0ee7e3ca50e0a5bdd061a13
+  - name: cp.icr.io/cp/cpd/tekton-runtime-controller:5.3.1.6426@sha256:12bac303dcd89a5eb632e245a3b055b26b8bf49ee90e55a308de5a04c56855d4
+  - name: cp.icr.io/cp/cpd/tekton-runtime-worker:5.3.1.6426@sha256:436f05a78106e7e4c9fa019744a5eb5c91b4fdfa74301a733f5785b56a5a5ac6
+  - name: cp.icr.io/cp/cpd/ubi-minimal-cpd:1.0.949@sha256:3ff45ff6638ba2ee83e788c813301038338517175bcda89b52f3ccf712fb08b2
+  - name: cp.icr.io/cp/cpd/wsp-ts:5.3.1.6433@sha256:fa429010c97f6ad55ea481562613770f520286d616b92d46ab7a10228945968b
+  - name: icr.io/cpopen/ibm-cpd-wspipelines-operator-bundle:5.3.17-20@sha256:cd7ec046daa6ab65a8706be28ce11c007a86bed1771cd5c5152d4c6ca3e9ddcc
+  - name: icr.io/cpopen/ibm-cpd-wspipelines-operator-catalog:5.3.17-20@sha256:188cb10946b1ffd49727f92882ac3a33b789d98bc3183bb219342687b81def2c
+  - name: icr.io/cpopen/ibm-cpd-wspipelines-operator:5.3.17-20@sha256:2d544207397e5671284195185e54fc9f7820e23248435730614bf6f0290d31fc
