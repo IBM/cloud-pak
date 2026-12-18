@@ -1,0 +1,7 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/flow-session-unreal:5.3.3045@sha256:81179f20a8f6e3140c55e87f94b3bfc685e2f54e4da40854af89cc5c3fc13fc3
+  - name: cp.icr.io/cp/cpd/sdg-unstructured-runtime:5.3.914@sha256:def22ced77bd28bcb45e11a6fa3a5f004fbeb012ba4b2a17464890f47fce8e67
+  - name: icr.io/cpopen/ibm-cpd-syntheticdata-operator:12.1.17-995@sha256:87be3ef3aba7d47629f3f7cc1be18b4a1ce6274cdaada2677107b5c77eccc5c2

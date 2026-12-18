@@ -1,0 +1,8 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/olm-utils-premium-v4:5.3.1@sha256:5e6aa32fa5ccb2fb0ced4ca22569f2bbf2f4d2c46881acacfe78cbdb13ce772a
+  - name: icr.io/cpopen/ibm-software-hub-control-center-operator-bundle:5.4.17-6@sha256:732fc9805bf7bd2f3158e0ae99a23eb55ae04b1b0a8e88da8f629e7303bf3e4c
+  - name: icr.io/cpopen/ibm-software-hub-control-center-operator-catalog:5.4.17-6@sha256:adc87d61925021537ccc7e6099a79e71930650aa80016f1a93395a3612a75e71
+  - name: icr.io/cpopen/ibm-software-hub-control-center-operator:5.4.17-6@sha256:f53c9c426b0a28b6ffa383752b0d0d43a07fb870310837a24f71ae8b9e0a672a

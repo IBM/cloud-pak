@@ -1,0 +1,31 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/cos-logger-sidecar:231-patch11-adobe-patch-hf3@sha256:bbb530f6ba1812c244d1d548a4aeb09e69f6d2410e6e3e8a2fff6f48c50b27b7
+  - name: cp.icr.io/cp/cpd/spark-hb-control-plane:231-patch11-adobe-patch-hf6@sha256:e26aba0ca8c459c82a8eb603c6c98e499fb84c6f4ed521db4107e72f899595e7
+  - name: cp.icr.io/cp/cpd/spark-hb-cpd-miniconda-runtimes:3.4.4-v623-onprem-2.3.1-patch11@sha256:d295db26ac896390ab2783286de1e3641a2e71344c71e795e49d04d3e1dcfa51
+  - name: cp.icr.io/cp/cpd/spark-hb-cpd-miniconda-runtimes:3.5.4-v623-onprem-2.3.1-patch11@sha256:b3fae8e46074b6ded60afc2ca36b60e8ec5e2387d124f07bb5bc6ef9bb44dcc5
+  - name: cp.icr.io/cp/cpd/spark-hb-cpd-miniconda-runtimes:4.0.0-v623-onprem-2.3.1-patch11@sha256:fed4f8da6b2b6ffed4acc740fe079c362ff4936002915a9fe949ced2862f62f8
+  - name: cp.icr.io/cp/cpd/spark-hb-cpd-miniforge-runtimes:3.4.4-v623-onprem-2.3.1-patch11@sha256:bbf6bf7f268d5eecc2be616b2a7e7806bf6906d5140d349d0b3c505683564e67
+  - name: cp.icr.io/cp/cpd/spark-hb-cpd-miniforge-runtimes:3.5.4-v623-onprem-2.3.1-patch11@sha256:afecbd9608077aae8e5d3c648b55019e45756d55ec93a096e50b42ec5982df2f
+  - name: cp.icr.io/cp/cpd/spark-hb-cpd-miniforge-runtimes:4.0.0-v623-onprem-2.3.1-patch11@sha256:e3a0830faf27d809951275d91f0c122b32372f8f199ccfa1152e3773515403db
+  - name: cp.icr.io/cp/cpd/spark-hb-dataplane-service:231-patch11-adobe-patch@sha256:de3fa4b4a56a8dcfd6d3e7a87b21c76997a9cc1d63088b9749e5326b259cb6ff
+  - name: cp.icr.io/cp/cpd/spark-hb-deployer-agent:231-patch11-adobe-patch-hf5@sha256:63627fb828b0e3ea3ffe635858fdcfdd06b0a39017b56ba1a0c897309bd6da72
+  - name: cp.icr.io/cp/cpd/spark-hb-graphite-exporter:5.3.10adobe-patch11-hf1@sha256:2bfe913b996d7788847bfd92f5ab0b7f6f5263f350f248029de972896267c2e6
+  - name: cp.icr.io/cp/cpd/spark-hb-helm-repo:231-patch11-adobe-patch-hf6@sha256:9d28f0d75edcd8cdf7d65f323ba5662248fb2ddd635c4551d7682c926a3cba8b
+  - name: cp.icr.io/cp/cpd/spark-hb-instance-operator:5.3.10adobe-patch11-hf1@sha256:685c627b9006f3fc6a6404c84bf077b8484e64b7163d35e5bf5c837967a55272
+  - name: cp.icr.io/cp/cpd/spark-hb-kube-informer:231-patch11-adobe-patch@sha256:ef5d42183582fd5538e86cf7ed2a86441898851f9bb7f9e183f3414eed4669ac
+  - name: cp.icr.io/cp/cpd/spark-hb-nginx:5.3.10adobe-patch11-hf1@sha256:d7815332bf913e03e7016f03bd82044a496aabc7aabc6ff182a584e0d102e4b3
+  - name: cp.icr.io/cp/cpd/spark-hb-python:5.3.10adobe-patch11-hf1@sha256:43c9e66cf5176d0938419044e48910ff1deb1e8c258edb8f97425081afbf532d
+  - name: cp.icr.io/cp/cpd/spark-hb-rsyslog-sidecar:5.3.10adobe-patch11-hf1@sha256:b65a7bdf228efa49cfa125905364a22033a8911c8210862da5df752ea425bc98
+  - name: cp.icr.io/cp/cpd/spark-hb-truststore-util:5.3.10adobe-patch11-hf1@sha256:823d7823e83f58a272c413d7f1395062ba2641c9089d2e37b33b837fc8f740ba
+  - name: cp.icr.io/cp/cpd/spark-hb-ui:5.3.10adobe-patch11-hf1@sha256:512209ca0e11344dc088a85a2b59a07a60e45b03060fd351b8dcf02e70433ed5
+  - name: cp.icr.io/cp/cpd/spark-hb-workload-manager:231-patch11-adobe-patch-hf3@sha256:942d9454ed4873a8ee2e41e31025d35f6ded534eade328bbaa7640a00e7ce667
+  - name: cp.icr.io/cp/cpd/spark-hb-wxd-cpd-miniforge-runtimes:3.4-latest-231-patch11-adobe-patch@sha256:0c6c3a7bfc87897d5cf638b8111f1bb9c54e34e2bbfadac7e66d9089843c0d5a
+  - name: cp.icr.io/cp/cpd/spark-hb-wxd-cpd-miniforge-runtimes:3.5-latest-231-patch11-adobe-patch@sha256:2acf44d88a67a8d66530afa2f330affd50961771566049930408b35315393b4d
+  - name: cp.icr.io/cp/cpd/spark-hb-wxd-cpd-miniforge-runtimes:4.0-latest-231-patch11-adobe-patch@sha256:7dcdd57d5ed403a56676894fc6f2e4f93c9a34beef3b0cc0d48d08e179f37699
+  - name: icr.io/cpopen/ibm-cpd-analyticsengine-dataplane-operator:5.3.3437-amd64@sha256:ac11d51e0bd2f972150e3a686a56c05ba1485d77eb3e87495dcba59345f1389e
+  - name: icr.io/cpopen/ibm-cpd-analyticsengine-operator-bundle:5.3.3437@sha256:afb15396b0a6f4f724ad57db43698dbdbca1a91c7d56ec9cfe7eeece7cc443f8
+  - name: icr.io/cpopen/ibm-cpd-analyticsengine-operator-catalog:5.3.3437@sha256:39c65edba5f7e273db94ebe8f1f126c3e0abae5ef20f1967f3b5e1de621a8fc8
+  - name: icr.io/cpopen/ibm-cpd-analyticsengine-operator:5.3.3437@sha256:2f620282fda28ee280415facebaa5d9c971a1ca745a60220c97493a608c6daef

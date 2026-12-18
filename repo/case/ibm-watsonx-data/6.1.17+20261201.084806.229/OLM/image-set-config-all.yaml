@@ -1,0 +1,34 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/watsonx-data/ibm-lh-acl-manager:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:799acdc99922aaf78e32c87ff393883f1d4040cac9659691b763e1992eb3591b
+  - name: cp.icr.io/cp/watsonx-data/ibm-lh-advance-retrieval-service:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:2a13fb0169692668c36ca5b4317c498ab0095994318b0e7d3f168630fa5c680b
+  - name: cp.icr.io/cp/watsonx-data/ibm-lh-cas:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:21c2054a877ced412b51d7f0f0c801d742e403c9756413bf7ccf9276eb2456b2
+  - name: cp.icr.io/cp/watsonx-data/ibm-lh-ces:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:3e61315cee3aac826afeb1ca2d7ab398e72f75e4e2342c1bb085fde6430af0cd
+  - name: cp.icr.io/cp/watsonx-data/ibm-lh-control-plane-prereq:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:ce28455e96b8bc92e960271b00fc0502f29d1bb330ca7e6dd63c5d6ad32a8259
+  - name: cp.icr.io/cp/watsonx-data/ibm-lh-cpg:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:695753e9397546c4ec354c12413c628adabfa873a932d71b1941cc8ee228f9bd
+  - name: cp.icr.io/cp/watsonx-data/ibm-lh-etcd:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:bc3f2ef2a1253c594d9339e2414724886d2a1c480ad501cd747f977ef5685bee
+  - name: cp.icr.io/cp/watsonx-data/ibm-lh-kafka:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:8864b4306b002fb0495adcb854b4467b87254dc22e8fa5fc70cb622fdcc7f2a1
+  - name: cp.icr.io/cp/watsonx-data/ibm-lh-mcp-remote-server:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:7016f2c7d6950b2ddd6685290a8ce24fa3ae8db64a2fe03f7d42c058c9dc5c2c
+  - name: cp.icr.io/cp/watsonx-data/ibm-lh-mds-rest:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:94448b0edfba2efcb32353085b51bcf2992c3adfe5b495132849d8afb814c3d3
+  - name: cp.icr.io/cp/watsonx-data/ibm-lh-mds-thrift:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:470325e634cdddaea9cd6191b0c498ea519cd2ea9a02a5a0424fd03321a4a894
+  - name: cp.icr.io/cp/watsonx-data/ibm-lh-milvus:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:02faaca60c1b1bb0ccb6fa3aacbe915c40bcf9e7bf899d3eb2a16ac037b62a3a
+  - name: cp.icr.io/cp/watsonx-data/ibm-lh-minio:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:917fb7e2c26e075c078e10d287737280de905b4d4b5828d3d526251c3d9309d3
+  - name: cp.icr.io/cp/watsonx-data/ibm-lh-otelcollector:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:85165d76d56f14aa6f29c6a44bc6fcb5abc6d7601c934d58faa82ba99aeafbdb
+  - name: cp.icr.io/cp/watsonx-data/ibm-lh-prestissimo:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:5ac544829815139f69dee2e6b0772cfbb07c8f57aa51d38251749e15958a2cc7
+  - name: cp.icr.io/cp/watsonx-data/ibm-lh-presto:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:518c93a1e3554dcd5e298d17edf602b95a9ab78366cebfc514b6625aa03dbd46
+  - name: cp.icr.io/cp/watsonx-data/ibm-lh-qhmm:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:6defd6d9a711ce2b60c16f7b0c6ee2303f02d752d96d373860378e5d6aadf39f
+  - name: cp.icr.io/cp/watsonx-data/ibm-lh-validator:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:4eac2a7d23ce6ee6be9b2b6081870eb8d86ffb7646498999fbcd2a5bdc1ca72f
+  - name: cp.icr.io/cp/watsonx-data/lhams-api:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:95ce24ed99c8a6d450b50d80486e3bb05cbd430410c67163bc6b5256564cf8b1
+  - name: cp.icr.io/cp/watsonx-data/lhconsole-api:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:4219dfe2ef91ed0dffbda1f942a8bd9ca6df28956f18f49479123d5f0e192578
+  - name: cp.icr.io/cp/watsonx-data/lhconsole-nodeclient:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:1ad2ab362c8e9dba726eea998c95e20cb222ee5c5f8c388b6beb0abb98361f67
+  - name: cp.icr.io/cp/watsonx-data/lhconsole-rmq-listener:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:2f7b00c95780fc72b753dd9f06ee8b7fbf51a85017243c39e0e17ecaa7422e64
+  - name: cp.icr.io/cp/watsonx-data/lhconsole-ui:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:fb653b9c9c30365ff3ef68f7d247399e37f741da4060779660eac3c80a35f397
+  - name: cp.icr.io/cp/watsonx-data/lhingestion-api:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:8c9c7dba91192742bad83d726c554da2a5cd8395f5a29bfbd49bc356f9b21089
+  - name: cp.icr.io/cp/watsonx-data/lhplatform-api:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:83291e44f4608252ed2949a21884f251fd19c34d92e42c403ae0c1254a65ae25
+  - name: cp.icr.io/cp/watsonx-data/lhplatform-ui:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:9c5531af13658e24a0ac61c0848d3d880a8e0b488e9cdbc3e9328258f70b9fdd
+  - name: cp.icr.io/cp/watsonx-data/table-analyzer-service:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:dc28aa10f94ba6f57d82e9b0a8188db00ef3209483a40f106faf395708126a3a
+  - name: icr.io/cpopen/ibm-lakehouse-operator-bundle:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:94484ff360971c3b5efc1486a542f7856639f0445a3bbb2e4ee9aec8b38ef1bc
+  - name: icr.io/cpopen/ibm-lakehouse-operator-catalog:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:585ae64b75b9cd8eb6eeef77d12be0ad050123532174e83f5c42e5d75a322d53
+  - name: icr.io/cpopen/ibm-lakehouse-operator:2.3.17-229-20261201-084806-onprem-v2.3.1-patch17@sha256:5736ae3fb07919c6f758d7cac002bbc28d31ceade734b0912a5aa3f6be742a12
