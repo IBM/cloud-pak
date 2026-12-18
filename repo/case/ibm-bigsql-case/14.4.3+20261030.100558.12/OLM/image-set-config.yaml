@@ -1,0 +1,10 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/dv-addon:v3.3.7-12@sha256:78d165556249c8c9b97737bf3c22053fa3d76c04cfc35a88b61f37e7f0251027
+  - name: cp.icr.io/cp/cpd/dv-alert-monitor:v3.3.7-12@sha256:27d9892c7f7b9e12eb83113640921f904aef4fae6fa186fcb1c4673407fb1107
+  - name: cp.icr.io/cp/cpd/dv-service-provider:v3.3.7-12@sha256:022e582724f02527de6f6397198fe486545f763e3d995ecb9e6b80d0ea7bfb27
+  - name: icr.io/cpopen/ibm-cpd-bigsql-operator-bundle:v3.3.7-12@sha256:320668af9421c2b8eb96bd8d74a64b1a65d7ef3adfee79920d868e301c19a1c3
+  - name: icr.io/cpopen/ibm-cpd-bigsql-operator-catalog:v3.3.7-12@sha256:7f1d6136329e5381945dde2fe8d5da8b9ce8a2e470342d5c1ca5caea1de02cef
+  - name: icr.io/cpopen/ibm-cpd-dv-operator:v3.3.7-12@sha256:57d7de743888f2daa083edea4e9dd6486bec43c292d502ee19111ebc21fd7d91

@@ -1,0 +1,18 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/ds-assets:531.0.32@sha256:647d4376c244a7bde6571a9e90aaa653984897150502eb80847494aa59212170
+  - name: cp.icr.io/cp/cpd/ds-canvas:531.0.132@sha256:b22981c6255a3d320c11ae3d93b58f33a2286b69e378e667065bb86e85c80e58
+  - name: cp.icr.io/cp/cpd/ds-cas-lite:531.0.25@sha256:f62587af6ee738d4f6d1f641379c31a320e026467bb73aa2831e825cae462b1e
+  - name: cp.icr.io/cp/cpd/ds-dataservice:531.0.34@sha256:a93a49f00200d4feb5e7abd3a727726dd16e136050ba845160530cf6844fbfe0
+  - name: cp.icr.io/cp/cpd/ds-flows:531.0.94@sha256:97d9b5dabe70a8d151fbc2cecc95bd511d462916547c70cc296c4731188f6591
+  - name: cp.icr.io/cp/cpd/ds-metrics:531.0.25@sha256:56d43ed197830fef34882b181a167c63b5cbd4f2b961fd1bd745ebdd1ee0b0c9
+  - name: cp.icr.io/cp/cpd/ds-migration:531.0.56@sha256:61bbaad1d74f13baa2c6f7c03bebd95ae2eb2ce32736ec686cb46fdc5b4feef6
+  - name: cp.icr.io/cp/cpd/ds-nginx-proxy:5.3.1g@sha256:1f434eac1a2dc5d25118afb70e3ab0faea80c05399cc555ce1fd27e8f9f9d659
+  - name: cp.icr.io/cp/cpd/ds-px-compute:531.0.105@sha256:1bf91f90cdb7db83b6fb2fdebade4103e12295d1bbdbc2e9811b85f25f061804
+  - name: cp.icr.io/cp/cpd/ds-px-runtime:531.0.105@sha256:edc5454c77f8583bb06b7abf21ed8c6fb705468980fd7d89c15dd6b2918cbb30
+  - name: cp.icr.io/cp/cpd/ds-runtime:531.0.35@sha256:32c459a5fb21712e244c68a5e1f4376388e2f530e1b2d94ecf128f03fd068fcd
+  - name: icr.io/cpopen/ds-operator-bundle:5.3.16-12@sha256:c621c34190f1b049e85bbac8f755ad7cc310d359958bfdbb19f3c39fdf9516fa
+  - name: icr.io/cpopen/ds-operator-catalog:5.3.16-12@sha256:8d1f412771bb7246587a4ffb34192bc3abb178377232ccde509d781829749d43
+  - name: icr.io/cpopen/ds-operator:5.3.16-12@sha256:b49f40c6ae2b4246f9d7ae4138e46afa716684c3aa92361dd5e4d51f388224ad

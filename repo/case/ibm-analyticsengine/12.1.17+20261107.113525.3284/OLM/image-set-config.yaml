@@ -1,0 +1,28 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/cos-logger-sidecar:5.3.102710@sha256:6b6f2b28d1f60f1ba1900798d04a7ab337d9c5f0c15332f90ccf5bfd4c81df2e
+  - name: cp.icr.io/cp/cpd/spark-hb-control-plane:5.3.102710@sha256:ca2f8cc3e560790e3ac1207bad92dd0380e320bdde13ca4dd20396a5d25f459f
+  - name: cp.icr.io/cp/cpd/spark-hb-cpd-miniconda-runtimes:3.4.4-v1182-onprem-2.3.x@sha256:9606f1d79d89d00a2dad072869abddc4b99b95fc2e38a423d49b2c5dd6d9599a
+  - name: cp.icr.io/cp/cpd/spark-hb-cpd-miniconda-runtimes:3.5.4-v1182-onprem-2.3.x@sha256:46ae21c43e458b1b4e5edd670738de9a9c7af8d7d3ad5fa3a90ff74b98237261
+  - name: cp.icr.io/cp/cpd/spark-hb-cpd-miniconda-runtimes:4.0.0-v1182-onprem-2.3.x@sha256:a714d016ef2bd80df706adce3ec068473d37c8642023918f65304df7c4bdb2f3
+  - name: cp.icr.io/cp/cpd/spark-hb-cpd-miniforge-runtimes:3.4.4-v1182-onprem-2.3.x@sha256:6f9c30dd9b3a66140ff8132a5cd2d0c14a8b166bd27d2679b564ccb7b2959336
+  - name: cp.icr.io/cp/cpd/spark-hb-cpd-miniforge-runtimes:3.5.4-v1182-onprem-2.3.x@sha256:cf6a11c8f710f9792f4291ab518a43ad8946475fe85f42fb216b8b696250cc9b
+  - name: cp.icr.io/cp/cpd/spark-hb-cpd-miniforge-runtimes:4.0.0-v1182-onprem-2.3.x@sha256:c42f23b26d2662e2e9ed3ad1a279b15d62c910c77e7f7230c96838f3e48d75a0
+  - name: cp.icr.io/cp/cpd/spark-hb-deployer-agent:5.3.102710@sha256:3522a81b3c04071e8891b0cf2ac7995010f6e799b19484bfa13cf36c38b68801
+  - name: cp.icr.io/cp/cpd/spark-hb-graphite-exporter:5.3.102710@sha256:b22cc0d4806c4b989a80dab844c16b7167681edbf903acee3810a38612a7e5ca
+  - name: cp.icr.io/cp/cpd/spark-hb-helm-repo:5.3.102710@sha256:2c207406b1efb8bf77e2e4da7e0430ab947c88408b12756c6e2b9e722b95199e
+  - name: cp.icr.io/cp/cpd/spark-hb-instance-operator:5.3.102710@sha256:b61bff0db635307f1c01af41319a22f74e9e7396d847e73f201fe7a027feeae7
+  - name: cp.icr.io/cp/cpd/spark-hb-nginx:5.3.102710@sha256:b810144bea0f70883233990027804d45a17a2974601cae8eac999b74cfd6bbb1
+  - name: cp.icr.io/cp/cpd/spark-hb-python:5.3.102710@sha256:e3585a5b5336a0135ab316615900efe469aaa8fcc8180bff827e9b3c573f7032
+  - name: cp.icr.io/cp/cpd/spark-hb-rsyslog-sidecar:5.3.102710@sha256:5ed731716cec47d58b1d09d18fc5416ef69c5e20a49c47908337e255233af18f
+  - name: cp.icr.io/cp/cpd/spark-hb-truststore-util:5.3.102710@sha256:4182c6352d94d9c37fc6d3619a48cb0ef1415e95d98ecdf00b21f009202333b5
+  - name: cp.icr.io/cp/cpd/spark-hb-ui:5.3.102710@sha256:248c15d57bf9fd7f1502de86e9c869489eb607b005bcb8d620ad9151f8ae0e7e
+  - name: cp.icr.io/cp/cpd/spark-hb-wxd-cpd-miniforge-runtimes:3.4.4-v1182-onprem-2.3.x@sha256:d1fba9757d4332af542c631c1d6b86a075ee7f4608e330113cecac53263c85f3
+  - name: cp.icr.io/cp/cpd/spark-hb-wxd-cpd-miniforge-runtimes:3.5.4-v1182-onprem-2.3.x@sha256:503c70db7489ad68cd394e4fd13ac11b43a0596d60a276ac035d8524bd34d370
+  - name: cp.icr.io/cp/cpd/spark-hb-wxd-cpd-miniforge-runtimes:4.0.0-v1182-onprem-2.3.x@sha256:11598178545462d5659f0f9c19d7fdc07376997b199a3c7e7d0d6bc593cff286
+  - name: icr.io/cpopen/ibm-cpd-analyticsengine-dataplane-operator:5.3.3284-amd64@sha256:82f59767827cc9e12f7a60f886a92bd8955fd4b600747331c2e88bb00b48a714
+  - name: icr.io/cpopen/ibm-cpd-analyticsengine-operator-bundle:5.3.3284@sha256:802706c04496184a20b63479fd03314407ac9010c140c02df8b7e9498d2b0b50
+  - name: icr.io/cpopen/ibm-cpd-analyticsengine-operator-catalog:5.3.3284@sha256:e3e8de12c8220b1afabe0e828d5164e433981d9760b5e690f722255569dfc511
+  - name: icr.io/cpopen/ibm-cpd-analyticsengine-operator:5.3.3284@sha256:260aec3e4cbd02a400a77799a46825879142db6075ac54fbbd3b0982dd615fac

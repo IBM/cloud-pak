@@ -1,0 +1,47 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/asset-files-api:5.3.1.10215@sha256:5aef809067abb068aa0fea33775c41c9b5aa7742945a0f578bb47a15badc3cac
+  - name: cp.icr.io/cp/cpd/catalog-api-aux_master:2.0.0-20261205055247-f81e83dbcd@sha256:f65ce6bf427fca4ec4a57d1b652df77085565556623136cb5bea7ad037d5c189
+  - name: cp.icr.io/cp/cpd/catalog-api-jobs:1.0.0-20261204062319-cfb17cee@sha256:b1eb2f78501881962f8f41eacbcd3a4f39fc08231139300ab57d6febd6d15915
+  - name: cp.icr.io/cp/cpd/catalog_master:2.0.0-20261205055247-f81e83dbcd@sha256:f49ebfa65ee36a385a37c08f5a46167d455661e7e90830532f8b442e19e94012
+  - name: cp.icr.io/cp/cpd/couchdb3:3.4.1-ubi9-756@sha256:cf62c9b136e0c7abdf3b22154edb02a8a4e8d9032db6598f2b333ba92bc5290d
+  - name: cp.icr.io/cp/cpd/dap-base-job:5.3.1.10336@sha256:3122c56b35e0c81c3a4420e36680c69854638619337634058e6047ac5eb68361
+  - name: cp.icr.io/cp/cpd/dataview-api-service:5.3.1.1528@sha256:4aecc7b510622f12d91833311e807fb052bd6aa30392fd25fd410781799c3bbb
+  - name: cp.icr.io/cp/cpd/dc-main:3.0.199@sha256:c3cc05ef934fb5c1b63525cba03708f3cead3af50482eb065f57f7c0c7138c32
+  - name: cp.icr.io/cp/cpd/dsx-requisite:v5.3.8.47@sha256:d076f912da7beeebbd28bbc8ac93775629fe70e629a6bd25f841db999d60c6bd
+  - name: cp.icr.io/cp/cpd/environment-specifications-sync:12.1.079@sha256:2b2ef306685df679a3f1d291b9574d867ba27bb02d9b8115dfde27bc5e12bee6
+  - name: cp.icr.io/cp/cpd/environments-api:12.1.079@sha256:011fd4cbcab9a5c0fdc425fbd61979536d79ee9fe02a633244b5460ade43370b
+  - name: cp.icr.io/cp/cpd/environments-init-job:12.1.079@sha256:625ab87c398cebff1f1293bafac6ae82eed90f0ed88ae2d08010a59b034b4728
+  - name: cp.icr.io/cp/cpd/environments-ui:12.1.079@sha256:e31b40db84e146898a335dab2687cf7c789e20c60e4fe3c25f62a4f097a24cad
+  - name: cp.icr.io/cp/cpd/event-logger-api:5.3.1.10337@sha256:8f10fc17def01c4d2601cd89647d6c5fb5121f203bff6cea33a4e57d509fcc7f
+  - name: cp.icr.io/cp/cpd/haproxy:3.2.4-ubi9-571@sha256:726b007f89615d4cad56472e738ac6e47ad03ac6d30235c463e4016f998c7da3
+  - name: cp.icr.io/cp/cpd/job-trigger:5.3.1.10340@sha256:7783373f2e17b3dbd0dbbb7c1971efd8f5cc7c32734bd85da808d1851e49a72b
+  - name: cp.icr.io/cp/cpd/jobs-api:5.3.1.10386@sha256:fa68856dea5daa592ae0ae9d5c5b93a76b7f18c719de0c8d1ea7acc19a57b1b0
+  - name: cp.icr.io/cp/cpd/jobs-ui:5.3.1.10339@sha256:8dc7f700a486b3dd9b0fd5c3aa57427565587d3c9c3345bd551632db10052678
+  - name: cp.icr.io/cp/cpd/ngp-projects-api:5.3.1.10341@sha256:f9841bb6535dce51b2a32c9e261f24355b6d3324f642220ade2471a55d599d84
+  - name: cp.icr.io/cp/cpd/portal-catalog:3.0.220@sha256:4650f9c064a9469c5a084683faaa330abf8741ec1f72e268d1c14d6277767b7d
+  - name: cp.icr.io/cp/cpd/portal-common-api:5.3.1.10342@sha256:f7dd069283613368c1c009c49c31f58fb685ce100caeed0d25a973ca841cc4c1
+  - name: cp.icr.io/cp/cpd/portal-job-manager:5.3.1.10343@sha256:2766d02fb2793dbe1d8a30a158de009bf30d449640030d9877438166f7607620
+  - name: cp.icr.io/cp/cpd/portal-main:5.3.1.10346@sha256:a11cd4c0de47661947e7134ce918ba09ffd1daf1814e46257ba819a9b0b0ae8d
+  - name: cp.icr.io/cp/cpd/portal-notifications:5.3.1.10348@sha256:1b9197ff4220bf094ef805ec13b490243481149cf5c374b3e933707fa1fdb2e2
+  - name: cp.icr.io/cp/cpd/portal-projects:5.3.1.10347@sha256:b5528e3e1215bdc6d46803e058f8d04a1cd6ce4ac68277bee07294aa83417b25
+  - name: cp.icr.io/cp/cpd/rabbitmq:3.13.7-ubi9-953@sha256:c08e690e93118450d715e4310345d4bcccc145dbd812521980e1b3c3acb46a31
+  - name: cp.icr.io/cp/cpd/redis:8.6.3-ubi9-716@sha256:2c12c390d624a8236a72724b4dd727b2fb00603903a6fd305df6d8acca7cc4a1
+  - name: cp.icr.io/cp/cpd/runtime-assemblies-operator:5.3.1-3609@sha256:aa551a170df76cdacc5dc1a5eac3476559b91a7e4a57737b4ac9413ef7487127
+  - name: cp.icr.io/cp/cpd/runtime-manager-api:5.3.1-4123@sha256:008d28f57b87d1b5909e8818147d1b4e7881cd1e74420248317dceddc86e85aa
+  - name: cp.icr.io/cp/cpd/spaces-ui-job:5.3.1.10393@sha256:f978f02afdd43022b14396b17764744baa16d54f4cec31e0f485e675b128fd3b
+  - name: cp.icr.io/cp/cpd/spaces:5.3.1.10349@sha256:7c07961de2f8a6fbb4804fcceaf3aea81830e7d284f1e21a6114b26a47629b43
+  - name: cp.icr.io/cp/cpd/task-credentials:5.3.1.10351@sha256:568108350e1c742e68e05ceac206f5e107649a717a44f4d85e46175ec1e68dfd
+  - name: cp.icr.io/cp/cpd/wdp-connect-connection:12.3.393@sha256:c42a104915adccd93b9d5d50a6ea6fcb4ea7e4e9270cc5c114793a010ba3bcb7
+  - name: cp.icr.io/cp/cpd/wdp-connect-connector:12.3.393@sha256:9ac8f710ccff4dc6860ab4c75094b3da79db16c3e1cc597f12be8aa9e7c5ed92
+  - name: cp.icr.io/cp/cpd/wdp-connect-flight-svc:12.3.393@sha256:22645cf27f02ba78b9854fc6de0b6ef2e37dee44d46e5b08bec6cc541a4b30ff
+  - name: cp.icr.io/cp/cpd/wdp-dataview:5.3.1.2695@sha256:e050a2798f35509bd4777e8daf1b673c6b83468df824ac9cbe6a59be861f520c
+  - name: cp.icr.io/cp/cpd/wkc-init-container-ccs:2.0.791-ubi9@sha256:4c67f5669741e23c47c7f22106304be4ed7e28d6ee317fed1727c5b078a91fa8
+  - name: cp.icr.io/cp/cpd/wkc-search:5.3.117010-1@sha256:efe39f05562054225f8ea09ee1f4b73ff99a3c2522f5dc6b42ff0163d4ea5346
+  - name: cp.icr.io/cp/cpd/wml-asset-registration:0.1.293@sha256:1268c16b37ec102182d41e415afc45816f34d5166ace87bbc27b7eae36a00201
+  - name: cp.icr.io/cp/cpd/wml-main:5.3.1.10350@sha256:3d4dbf08033beb8002b5c6b3e6df023cba18ae936d203b83d6d8af703b0e0681
+  - name: icr.io/cpopen/ibm-cpd-ccs-operator-bundle:12.1.17-20261211.031049@sha256:d7b450241bdd854c229c6234c261d99c7c7c8662b9138ee96f121d46bb01c4f1
+  - name: icr.io/cpopen/ibm-cpd-ccs-operator-catalog:12.1-20261211.031049@sha256:b0bc95f755afaae336852dc5de9fa53a7358d8c680cb199562fbfd290e930400
+  - name: icr.io/cpopen/ibm-cpd-ccs-operator:12.1.17-20261211.031049@sha256:bc6ec5b7da89e80ff0602ca0bd31d3316ad139462054ef4c35bc0f99f1f1d34a

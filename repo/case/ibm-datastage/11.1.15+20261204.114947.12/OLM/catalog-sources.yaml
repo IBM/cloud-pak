@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-cpd-datastage-operator-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-datastage-11.1.15+20261204.114947.12
+  publisher: IBM
+  image: icr.io/cpopen/ds-operator-catalog@sha256:8d1f412771bb7246587a4ffb34192bc3abb178377232ccde509d781829749d43
+  sourceType: grpc

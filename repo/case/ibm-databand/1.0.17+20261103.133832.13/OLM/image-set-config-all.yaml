@@ -1,0 +1,7 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: icr.io/cpopen/ibm-databand-operator-bundle:v1.0.17@sha256:84627656a808ff0437d9a32675c1700dae5d2c1d6cb357dce52eb614a60ee2a3
+  - name: icr.io/cpopen/ibm-databand-operator-catalog:v1.0.17@sha256:02c12ffb02770894d28b71cd6af2c5d9995b2108e4e4ba84bef04fad77680069
+  - name: icr.io/cpopen/ibm-databand-operator:v1.0.17@sha256:885588262412db8dd74203b3683a0c394a445b0331eaa244fb7dd2c1c584af65

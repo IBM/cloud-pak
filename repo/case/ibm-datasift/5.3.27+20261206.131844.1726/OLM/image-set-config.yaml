@@ -1,0 +1,11 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/action-connectors:1.10.3-2@sha256:d40a0aa7f9f94d9794da1a50daa6eac8afa1d759106528acda5a179302d022a1
+  - name: cp.icr.io/cp/cpd/datasift-api:5.3.183@sha256:67b57e56dc7dce5009a91bfede145a582a837268eeb82d8631ca5bd315f7691a
+  - name: cp.icr.io/cp/cpd/datasift-ui:5.3.160@sha256:539f2c67bbd7483f4cbbe7c87ff18a04771d9b3ef2510d21a7799ef4e9a44519
+  - name: cp.icr.io/cp/cpd/wdp-connect-adapter-appconnect-flight:0.4.68@sha256:a3291de0d62f8498d060395ea4ff96a1a26347ca803fa5a0b252d6ecef5ade79
+  - name: icr.io/cpopen/ibm-cpd-datasift-operator-bundle:v5.3.1726@sha256:b7ec3f336833c754bbc72f0d0c548b9cabcb20976c8f4bc48434ca1c63dd408c
+  - name: icr.io/cpopen/ibm-cpd-datasift-operator-catalog:v5.3.1726@sha256:4dc0be7e21a16cfbbcefcf1d3be0e695914085464d9fe1832eee34ed2ebd5b57
+  - name: icr.io/cpopen/ibm-cpd-datasift-operator:v5.3.1726@sha256:45dd4553a921ca384076eb0cd601030879b0b83f0c85345ad4bbec5d09913b6a

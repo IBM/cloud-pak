@@ -1,0 +1,9 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/data-product-api:1.1.1696@sha256:72a40f96d6784bcf4e2002ff90ace22d02a6f956fd07158e7a4bd3f28faa7482
+  - name: cp.icr.io/cp/cpd/data-product-ui:1.1.2485@sha256:105f158b27c999e38b7cc9f2d7b01242592b3b84a61c563fd2164d6ce3f737a4
+  - name: icr.io/cpopen/ibm-cpd-data-product-operator-bundle:v5.3.2767@sha256:9415c7a30f5c6052003cf2f0c2edb0dbaf5975599c28d338538dc8cec13a0331
+  - name: icr.io/cpopen/ibm-cpd-data-product-operator-catalog:v5.3.2767@sha256:55404a506cd4614ee6d39c408f83cb743f9c42d3478e9e3f9f5afa4c6846eeac
+  - name: icr.io/cpopen/ibm-cpd-data-product-operator:v5.3.2767@sha256:b91bca4d5a570fa99f392988355a442efc6480b316cc81f6e5f2c4aeb4b6ff35

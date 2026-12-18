@@ -1,0 +1,7 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/flow-api:5.3.1709@sha256:d3cf668444e598db301f0d27a26b80f7085cd1a09d26a157b44078de83d18d42
+  - name: cp.icr.io/cp/cpd/flow-ui:5.3.5199@sha256:d6727cbfb5f1dc1687e759a2f86e0e678cbc560b56ae08df6453cac07172733e
+  - name: icr.io/cpopen/ibm-cpd-canvasbase-operator:12.1.17-901@sha256:a0df7bc3d528c9228216e7eeb692911a4e1ccbc45266c79acc41c57fabf86d0f

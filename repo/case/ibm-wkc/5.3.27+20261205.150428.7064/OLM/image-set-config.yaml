@@ -1,0 +1,35 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/data-privacy:5.3.1127-4@sha256:522ed515faaab42a02c2ee7608cf9def9911d8bf91856d7294d8e8b6888eff19
+  - name: cp.icr.io/cp/cpd/dp-transform:5.3.1128-3@sha256:14be8647e7509c5da2676828eacab24b42626b436331d3d9c01e0b9c1230a582
+  - name: cp.icr.io/cp/cpd/finley-public:12.1.67-1@sha256:aac5f89432994effa6ffa3a4b473ed8f61f420a30ea6afd77ac6d2aa0501c456
+  - name: cp.icr.io/cp/cpd/knowledge-accelerators:2.0.1756-3@sha256:a1622bda617e6c8bcae98a1e720fd301f516509039fe12eb098cfbacf03cef47
+  - name: cp.icr.io/cp/cpd/metadata-discovery:5.3.1030@sha256:3831fe8ac8106a5d7a4b5bd28e8c1655dd8e05476fe76992bd01301d42a651c6
+  - name: cp.icr.io/cp/cpd/profiling-template:531.0.90063@sha256:317b7bf04896e556b154ef9e1e73aa0206eac93686ef8267c646eb7782ffa3ec
+  - name: cp.icr.io/cp/cpd/semantic-search-service:5.3.117006-amd64@sha256:a4f4d8ed10ee1496f25552915e5cab0c4d43c56f83e2aa81fc606aeb32af8cd9
+  - name: cp.icr.io/cp/cpd/term-assignment-service:12.1.163-1@sha256:bba8eaaa368d8d2668eae71fa311544a5c9ae60bbdb4c9fd01cd7a7d8ee9650e
+  - name: cp.icr.io/cp/cpd/wdp-kg-ingestion-rest-fdb:3.18.41-1@sha256:e39a1fc7b895e44ab9f8ab483ee1a5267818c4907394b806eac081705604c515
+  - name: cp.icr.io/cp/cpd/wdp-kg-ingestion-rest:5.7.224-1@sha256:4b6ebc63d4514def48927c80cc6c98d816e0381c2d690e203b0d2d88d71057ff
+  - name: cp.icr.io/cp/cpd/wdp-lineage:5.3.1027-1@sha256:094bc3f05bd5a63b4451f9e7d882e9380fbf1eef910f25492c1cd614722a2622
+  - name: cp.icr.io/cp/cpd/wdp-policy-service-cldpgmig:5.2.3527.935-amd64@sha256:6a56d2fa56bc455c7493d1087d10a527408ec51d91ed22da7b27470cb83b1b0c
+  - name: cp.icr.io/cp/cpd/wdp-policy-service:5.3.3707-3@sha256:707c6fae179893fccbb555fb76b476a9de71d08fc972931048e51638b2d61691
+  - name: cp.icr.io/cp/cpd/wdp-profiling-ui:5.3.1116@sha256:8ae4a256eaac0c83e86c175f230a47a4db18d9f718f8883d978301d4df13919c
+  - name: cp.icr.io/cp/cpd/wdp-profiling:531.0.73@sha256:3538c915b28f6af2bc8f281a93f6e19ec9ea1bf044a057c0734b8c64ca84e5a8
+  - name: cp.icr.io/cp/cpd/wkc-bi-data-service:5.3.9261-3@sha256:8648eb3075d7eb7f2892b24c572571fc9e8bf9a04bd74b7e667d3403467e28d1
+  - name: cp.icr.io/cp/cpd/wkc-data-lineage-rest-fdb:3.18.46-1@sha256:f5fcd32cec0498955ebc22f4679a9cbea74572ca685816d4728cdb231eab710d
+  - name: cp.icr.io/cp/cpd/wkc-data-lineage-rest:5.7.160@sha256:4d478b7b644c28b974f30886680044219fbbdba19e7143ab47093174af3875f7
+  - name: cp.icr.io/cp/cpd/wkc-data-quality-ui:5.3.1380-1@sha256:64a820efea4bc1d98e408a9c785cae608de96349294e4baaab25b79ab13ef03b
+  - name: cp.icr.io/cp/cpd/wkc-data-rules:531.0.169-1@sha256:078652d57eaba5376397925506887ce88b1d7ed05aa7ff9d264eec17eefe978c
+  - name: cp.icr.io/cp/cpd/wkc-db2-postgres-data-migration:5.2.444-amd64@sha256:cfd6ef88a547bb1bf7cf4dd9ef4d4e5f0775ebd172add2e9587f3e28a675f09a
+  - name: cp.icr.io/cp/cpd/wkc-glossary-service:5.3.1083-1@sha256:b706371ccf2bb3150a906d1b50335ae60215c2c7126034ba1a8e557b731f45b8
+  - name: cp.icr.io/cp/cpd/wkc-gov-ui:5.3.1578-1@sha256:56dd58386d5feeb1419ee6ac8cb69ecfb5f856b645e646d92118b5c7ee09059e
+  - name: cp.icr.io/cp/cpd/wkc-init-container-wkc:2.0.789-ubi9@sha256:80d97ecaf9013519c16fc889017dd3e1ea8b65c5ac34f71acbeb65887f506b48
+  - name: cp.icr.io/cp/cpd/wkc-mde-service-manager:2.24.78-1@sha256:e2c47b4dc9df72897ebf8aeff5e75d45a0c19f4f1da41c233d12b61d883e7cfa
+  - name: cp.icr.io/cp/cpd/wkc-metadata-imports-ui:5.3.1572@sha256:cf2c2b18fc14a130a977277edb1334ac9a81500399252d71c462715688f0f53f
+  - name: cp.icr.io/cp/cpd/wkc-results-migration:1.0.2026120108@sha256:60007bcc0740a7b72088df5614072bc60939b5bbf9e900dcd6edf7e126a3c5a1
+  - name: cp.icr.io/cp/cpd/wkc-workflow-service:5.3.2015-1@sha256:5d13d20da5f29aa71349badd8bcc30f3e5773e4469db55f73aa38604d5c9fcc7
+  - name: icr.io/cpopen/ibm-cpd-wkc-operator-bundle:v5.3.7064@sha256:707d46caf99c0d1c30cfeb2d70f51786beeaa7a538e094c1188c6e089161e680
+  - name: icr.io/cpopen/ibm-cpd-wkc-operator-catalog:v5.3.7064@sha256:ce46324ca3cd12bb6de6e3ca3ac33a85577ec05a7477f3929a56b687258bc5c3
+  - name: icr.io/cpopen/ibm-cpd-wkc-operator:v5.3.7064@sha256:2dabbd7e3eed5302e6808ad614cb0a59ba9be5bdf4d75a34fdfa79de911b5cc4

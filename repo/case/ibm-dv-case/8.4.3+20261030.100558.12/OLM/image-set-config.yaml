@@ -1,0 +1,12 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/dv-addon:v3.3.7-12@sha256:78d165556249c8c9b97737bf3c22053fa3d76c04cfc35a88b61f37e7f0251027
+  - name: cp.icr.io/cp/cpd/dv-alert-monitor:v3.3.7-12@sha256:27d9892c7f7b9e12eb83113640921f904aef4fae6fa186fcb1c4673407fb1107
+  - name: cp.icr.io/cp/cpd/dv-exportimport:v3.3.7-12@sha256:cd549bd2bee7d0b1f6cd3d2e4cfbfa49125c9ebf0cc05540ce737d348cd33818
+  - name: cp.icr.io/cp/cpd/dv-extension-translations:v3.3.7-12@sha256:0171a5a0fb78a873f066e74507e3ba95b6ffac4e27d60300a73d593263c5b60e
+  - name: cp.icr.io/cp/cpd/dv-service-provider:v3.3.7-12@sha256:022e582724f02527de6f6397198fe486545f763e3d995ecb9e6b80d0ea7bfb27
+  - name: icr.io/cpopen/ibm-cpd-dv-operator-bundle:v3.3.7-12@sha256:d0102a692ece4ee3f01f70aaff93084f548090cc41166aad2d3d3abf1833b2d3
+  - name: icr.io/cpopen/ibm-cpd-dv-operator-catalog:v3.3.7-12@sha256:4df62b99ccde2f1e5d27a67e71a11fb8532e48e46bf3a7324788cea858573297
+  - name: icr.io/cpopen/ibm-cpd-dv-operator:v3.3.7-12@sha256:57d7de743888f2daa083edea4e9dd6486bec43c292d502ee19111ebc21fd7d91

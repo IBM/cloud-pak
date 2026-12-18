@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-databand-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-databand-1.0.17+20261103.133832.13
+  publisher: IBM
+  image: icr.io/cpopen/ibm-databand-operator-catalog@sha256:02c12ffb02770894d28b71cd6af2c5d9995b2108e4e4ba84bef04fad77680069
+  sourceType: grpc

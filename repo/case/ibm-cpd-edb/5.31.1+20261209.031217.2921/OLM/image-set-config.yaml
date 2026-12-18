@@ -1,0 +1,12 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/edb-postgres-advanced:14.25-5.31.1@sha256:a0e6bb80fa3bc12dac56332d6ef0b00c6ff6360b11d5ee89ec109e749cdc4263
+  - name: cp.icr.io/cp/cpd/edb-postgres-advanced:15.20-5.31.1@sha256:f39b5a0962d2a7638019882e3c142a0f773d5abc6fefd26708956b602911ee45
+  - name: cp.icr.io/cp/cpd/edb-postgres-advanced:16.16-5.31.1@sha256:e9792e427f0135e1c3ed07e5dcb725ad423e394b6b884c78b4ce4bf950781c33
+  - name: cp.icr.io/cp/cpd/edb-postgres-advanced:17.12-5.31.1@sha256:4d4203723213508ff022f146eb04ddec0cd95a55d333d16ae0fe94bf7223c7c8
+  - name: cp.icr.io/cp/cpd/edb-postgres-advanced:18.7-5.31.1@sha256:ca23a0a36f6adc32453ded231131c65585b6ce7a3fdb9531c9eaf8caf4518888
+  - name: icr.io/cpopen/ibm-cpd-edb-operator-bundle:2921@sha256:5a18f8d81ebe408a93b34f8d63d4fc271d44b5782ab584720bfbcd87a4e83d2b
+  - name: icr.io/cpopen/ibm-cpd-edb-operator-catalog:2921@sha256:c3bc2658f177385cfa6557929b6e8b848ef1c8d44727babaa29278e0e91edf6a
+  - name: icr.io/cpopen/ibm-cpd-edb-operator:2921@sha256:571b4f77deb6a20eb7b0beb7e6cca1ab8cc0e30c7ddea299895b3675a3757ed0
