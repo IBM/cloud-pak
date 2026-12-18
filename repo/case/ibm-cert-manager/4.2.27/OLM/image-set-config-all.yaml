@@ -1,0 +1,13 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-cert-manager-operator-catalog@sha256:44d78fe67e77f2b0aaa81ae2fe6ea63d71049d67b693e47c86c0970e2d8329cc
+    packages:
+    - name: ibm-cert-manager-operator
+      channels:
+      - name: v4.2
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/cpfs/cpfs-utils:4.6.28@sha256:66f7a271d542b42a20103337bf21516fdea576e53e05db3c102c1bafbcd682ac
+  - name: icr.io/cpopen/ibm-cert-manager-operator-catalog:cd-20261215-1414@sha256:44d78fe67e77f2b0aaa81ae2fe6ea63d71049d67b693e47c86c0970e2d8329cc

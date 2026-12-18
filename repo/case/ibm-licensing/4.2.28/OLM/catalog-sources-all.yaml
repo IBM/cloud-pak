@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-licensing-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-licensing-4.2.28
+  publisher: IBM
+  image: icr.io/cpopen/ibm-licensing-catalog@sha256:eea79e0e5797448391e282d4e850a887417dbeacc2a486739b9043f9b34b3300
+  sourceType: grpc

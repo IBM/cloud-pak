@@ -1,0 +1,12 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-events-operator-catalog@sha256:f1db4fb998618b8cdcf1b96e12fcecc7c75b18e04e789a0ff2a88f309cde6e8b
+    packages:
+    - name: ibm-events-operator
+      channels:
+      - name: v7.3
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/ibm-events-operator-catalog:cd-20261208-2347@sha256:f1db4fb998618b8cdcf1b96e12fcecc7c75b18e04e789a0ff2a88f309cde6e8b

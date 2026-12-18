@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-license-service-reporter-bundle-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-license-service-reporter-bundle-4.2.28
+  publisher: IBM
+  image: icr.io/cpopen/ibm-license-service-reporter-operator-catalog@sha256:f440334b669821b2ae8940a9fb1f911d336ac87024591b5aac373afc08c61126
+  sourceType: grpc

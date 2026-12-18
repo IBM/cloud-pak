@@ -1,0 +1,12 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-license-service-scanner-operator-catalog@sha256:fe6f906ef4abbd18b8cc1e2aaeb59937f7a7efe9889ab59c214c8d004f36b62e
+    packages:
+    - name: ibm-license-service-scanner-operator
+      channels:
+      - name: v4.2
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/ibm-license-service-scanner-operator-catalog:cd-20261215-1414@sha256:fe6f906ef4abbd18b8cc1e2aaeb59937f7a7efe9889ab59c214c8d004f36b62e

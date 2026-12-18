@@ -1,0 +1,16 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-iam-operator-catalog@sha256:22f87ed19a3ef4b9867fc70bb2d795f6fa2d3656b5b20865855ad9d28f4a9821
+    packages:
+    - name: ibm-commonui-operator-app
+      channels:
+      - name: v4.15
+    - name: ibm-iam-operator
+      channels:
+      - name: v4.18
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/cpfs/ibm-im-db-migrator:4.18.5@sha256:85ba6b5b50f01294295152d944304e5e01fcb37012d1f7d232e6bb42e7ad4d92
+  - name: icr.io/cpopen/ibm-iam-operator-catalog:cd-20261215-1209@sha256:22f87ed19a3ef4b9867fc70bb2d795f6fa2d3656b5b20865855ad9d28f4a9821
