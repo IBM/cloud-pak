@@ -1,0 +1,21 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-spectrum-discover-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-spectrum-discover-258.0.0
+  publisher: IBM
+  image: icr.io/cpopen/ibm-spectrum-discover-operator-catalog@sha256:3895ef08f325d7e7ba76a06305ff384364b975427b7b8ea3ec4d7ab44ec29876
+  sourceType: grpc
+---
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-spectrum-discover-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-spectrum-discover-258.0.0
+  publisher: IBM
+  image: icr.io/cpopen/ibm-isf-nexus-operator-catalog@sha256:828a6b1c5c013f48258a651f1ce3e42c5bfdf48339552cf5de7da7bb9393be3a
+  sourceType: grpc
