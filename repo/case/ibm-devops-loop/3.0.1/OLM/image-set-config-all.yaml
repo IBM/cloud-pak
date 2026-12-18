@@ -1,0 +1,29 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/ibm-devops-automation-analyticsai:bd7ff872@sha256:0e11e7150822fd28ccf1f3ec90449a910fb6aabfa78da99e34352762e9f3dc09
+  - name: cp.icr.io/cp/ibm-devops-automation-code-as360:3.0.1@sha256:fb5527fe65a998b4987ce359bddc1968fa2f95fb9c5e4dc2fb3f34e6fa1be4b3
+  - name: cp.icr.io/cp/ibm-devops-automation-code-bob:3.0.1@sha256:ef37ce7f86e1b748c1df6d42bb144e1226fea39727f1809a467bc1fc44af9419
+  - name: cp.icr.io/cp/ibm-devops-automation-code-client:3.0.1@sha256:530163327644ad805b9599f56ae11c44f551f833b94622127ee860f1edc2ebdc
+  - name: cp.icr.io/cp/ibm-devops-automation-code-container-mgr:3.0.1@sha256:5840bd172fce49ec2048dbec4845c9f2b801b6883316d719c88be7b3978a50b8
+  - name: cp.icr.io/cp/ibm-devops-automation-code-copilot:3.0.1@sha256:776cb1dddc7719eda221e0de8411e12df44c50e939706dfff671b4064ee97b3f
+  - name: cp.icr.io/cp/ibm-devops-automation-code-extension-registry:3.0.1@sha256:108511026980d590cd0701fdd159c229934f18b21974de90be3d811fab04dec6
+  - name: cp.icr.io/cp/ibm-devops-automation-code-minimal:3.0.1@sha256:b8c38b104af0b9c84d56bd98e3605fead84ffce6dc1b8c5433586d698fbd425a
+  - name: cp.icr.io/cp/ibm-devops-automation-frontend:5fce414c@sha256:ff07692b25851e6faf79b1b69ead1de55fd9eb78baeda6789cec28149e15b36d
+  - name: cp.icr.io/cp/ibm-devops-automation-jdk25:55d0181@sha256:b31fd56ce82cd9a72064eff964a607a99a0d9631d2580e79e68ff685a675697b
+  - name: cp.icr.io/cp/ibm-devops-automation-licensing:10fc6ec@sha256:978ef121b6669c50d2fa97716f9712dbb5a6452348acd50e8eb8ff50038399fa
+  - name: cp.icr.io/cp/ibm-devops-automation-loop:29c9d6c@sha256:18ddce1b621b10ab8a4a098d8e6e0e7d7c5b7bbd53347a710b38c05dec44c050
+  - name: cp.icr.io/cp/ibm-devops-automation-mcploop:f717a8c@sha256:5adfd9561846526cf23706e405705948ac27fdfeafa0cb2f810997800e1d949e
+  - name: cp.icr.io/cp/ibm-devops-automation-nginx:0d59171@sha256:7ed7a1d6cf8e553cefbdf938c0419ae24cb6992641220c4f2c2f3a36ed8bd9db
+  - name: cp.icr.io/cp/ibm-devops-automation-tenant:812acce@sha256:ca69b96c96387c533be18076b8ebe9c3de7e400bfcf253a2bc68d89beb8451b5
+  - name: cp.icr.io/cp/ibm-devops-automation-trivy:1.0.10@sha256:1a0363494a5b9f16e2bc63927cb6ece1e509d94cdebcad618ab30bcef6836c67
+  - name: cp.icr.io/cp/ibm-devops-loop-analytics-data:1.0.0.216@sha256:332611ecac1a680fbc4e02baa6dbd4a09736f451f385f3b54acacf7981566cf1
+  - name: cp.icr.io/cp/ibm-devops-loop-analytics-server:1.0.0.216@sha256:595eba0dbe773d05b3d34f4fc227f7ae3e39d221d57851c81753eb68cc7ebfa2
+  - name: cp.icr.io/cp/ibm-devops-loop-analytics-ui:1.0.0.216@sha256:c3b2d94a0dab77b551f6402603c3cfb4d61a8d6c6f59233c723b5eb5716739ab
+  - name: cp.icr.io/cp/ibm-devops-loop-data-prepper:3.4.0@sha256:5e3dcd0346f491aaab040e4f15108f6fc640f0c8ca1d7cc334a164332f87da70
+  - name: cp.icr.io/cp/ibm-devops-loop-learning-app-backend:dbacce3@sha256:9ff2b6e45ac479aadbdcd880d0762de4616645eb64d031b2b70addab8311b5cd
+  - name: cp.icr.io/cp/ibm-devops-loop-opensearch-dashboards:3.4.0@sha256:bf7cce93a8041d388fe8a0ca00530814339978d70e81e447a1c8758a6520476f
+  - name: cp.icr.io/cp/ibm-devops-loop-opensearch:3.4.0@sha256:0b607b9ff53db636b0e5102fe4f8ef283d271f801b6fe9cb4834c4176576f1c3
+  - name: cp.icr.io/cp/ibm-devops-loop-opentelemetry-collector-contrib:0.93.0@sha256:d363392dce1d865faf462e5505d13975c693da36446bece8dbaf4cad2b8d7e12
+  - name: cp.icr.io/cp/ibm-devops-loop-seaweedfs:4.48@sha256:aba492e2a4e4c90bff795745e8e660affa1f09e7650f5981bd7bccd1a06cd931
