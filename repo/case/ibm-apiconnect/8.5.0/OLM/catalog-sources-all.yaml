@@ -1,0 +1,21 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-apiconnect-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-apiconnect-8.5.0
+  publisher: IBM
+  image: icr.io/cpopen/ibm-apiconnect-catalog@sha256:9f9018c5e1718e437827e9d5f803271393cfa311b7cc07d639be627ccf2c129f
+  sourceType: grpc
+---
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-datapower-operator-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-datapower-operator-1.18.9
+  publisher: IBM
+  image: icr.io/cpopen/datapower-operator-catalog@sha256:22cae905766d8db2751e75c3a9ae6b3db91c7fd16f20b917837e69c03100f9b7
+  sourceType: grpc
