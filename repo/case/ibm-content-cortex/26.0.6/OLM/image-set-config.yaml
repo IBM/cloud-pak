@@ -1,0 +1,17 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-content-cortex-catalog@sha256:7dcafcefce273da033dc44a700dada170dc08a76cbbce8c7918991c2df3cb785
+    packages:
+    - name: ibm-ccx-ai-services-operator
+      channels:
+      - name: v26.0
+    - name: ibm-content-operator
+      channels:
+      - name: v26.0
+    full: true
+  additionalImages:
+  - name: cp.icr.io/cp/cp4a/iadp/wdu_models:26.0.0-IF006@sha256:c5268048e71fe5685fb41e7794232eea72fd9a7e65ddc9efac90ba94613a415d
+  - name: cp.icr.io/cp/cp4a/iadp/wdu_runtime:26.0.0-IF006@sha256:3f462c31c6ae044552b8e96e95ead0bd92220837ded7bffea4e982c69e6b0198
+  - name: icr.io/cpopen/ibm-content-cortex-catalog:v26.0.0-fbc-20261216.232826-14E5E1741@sha256:7dcafcefce273da033dc44a700dada170dc08a76cbbce8c7918991c2df3cb785
