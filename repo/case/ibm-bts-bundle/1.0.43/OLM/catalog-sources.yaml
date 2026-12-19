@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: bts-operator
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-bts-bundle-1.0.43
+  publisher: IBM
+  image: icr.io/cpopen/ibm-bts-operator-catalog@sha256:9b8c00105ebccd51d83c4c40e29a4024b23d3aacb1176b05b6eb23f4965d2cf3
+  sourceType: grpc
