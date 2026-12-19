@@ -1,0 +1,10 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/replication-apiserver:2.0.1790-release.5.3.6.3@sha256:e4fdf9da0b365ddcaff3ec073f028b4abbfbdf3eccd20070c568e74ee7700086
+  - name: cp.icr.io/cp/cpd/replication-engine:2.0.1790-release.5.3.6.3@sha256:0708ed8a1ef9222cb1e773aae3fc92b1270c8bfd621f4c6316cb4439b580e83e
+  - name: cp.icr.io/cp/cpd/replication-ui:2.0.2288-release.5.3.6.7@sha256:4c6d260b4664178baa33526fbc5d880a0406e898d1667654e42c27b11ac77000
+  - name: icr.io/cpopen/ibm-replication-catalog:5.3.6-release.5.3.6.2534@sha256:2ece1f28ce5b511170b7afb3893de2e10fcdfb1b6e989ef742f32f95befcc88f
+  - name: icr.io/cpopen/ibm-replication-operator-bundle:5.3.6-release.5.3.6.2534@sha256:598309dd8d80e8fa65df0f2a1b1b95023c2ce6ca70647f8c2653777381482074
+  - name: icr.io/cpopen/ibm-replication-operator:5.3.6-release.5.3.6.2534@sha256:67f4ad6ddc2ee36435eed7dea9551fc253813ee32712af6f7ff1b03b1e5c55ae

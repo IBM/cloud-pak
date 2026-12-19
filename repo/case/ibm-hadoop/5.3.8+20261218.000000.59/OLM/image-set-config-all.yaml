@@ -1,0 +1,20 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/dsx-hi-proxy:v5.3.8.49@sha256:9921b4e09b7ceffca66aa4b8aec7248f8de6e1b7e1e47a43b312f11af63ebc7d
+  - name: cp.icr.io/cp/cpd/hadoop-kubectl:v5.3.8.50@sha256:f9938a6ea0544ec84f7afb46cf1bec49438d2c522434c39afe0a7b6f7ca1488b
+  - name: cp.icr.io/cp/cpd/haproxy:v5.3.8.48@sha256:e9aebf3cf4351acb6de618126a08957f7db76ccf9932f23077c873123638d545
+  - name: cp.icr.io/cp/cpd/jupyter-notebooks-converter:12.1.079@sha256:36b3993e9ef09b036105658767ad4d0584af2c2f027334f872ad5a9bc11125b0
+  - name: cp.icr.io/cp/cpd/model_viewer:5.3.909@sha256:6ef3abe6a979f85013114b367f7ed2d62a99b4e782992ea91a64a28c856454b1
+  - name: cp.icr.io/cp/cpd/notebooks-init-job:12.1.079@sha256:8c0c277a8b080f28f8687d87feac05c52d3356976d47fea8f2977e39ffb37d9a
+  - name: cp.icr.io/cp/cpd/notebooks-job-manager:12.1.079@sha256:17695672f33c8be0ba4914f9384e55b08edcc3557f2bd7c39d2220d696824bb5
+  - name: cp.icr.io/cp/cpd/portal-hadoop:v5.3.8.52@sha256:7ac05c19e17e04bd5cabe74334b4a10ab3d4e9cca4e149bcef3fcba193822018
+  - name: cp.icr.io/cp/cpd/portal-ml-dl:5.3.1.7727@sha256:357cfeab04a112de941257bb8f6f63ce71dfa7045dccd20425376d4b955f59eb
+  - name: cp.icr.io/cp/cpd/utils-api:v5.3.8.51@sha256:827c1a7a6d193d833f90d980359899e42ae64480b3fe2b3f60b5dbea34e99603
+  - name: cp.icr.io/cp/cpd/wdp-notebooks-api:12.1.079@sha256:5a3a3c11b5b54355b70555fa13ca3cd04de6530208a201a5d74277583bc64d7c
+  - name: cp.icr.io/cp/cpd/ws-notebooks-ui:12.1.079@sha256:7db3b9e814ebcd47ba5c126a0f2030e2755ab87ef7cbef1a6a1f17c91bb28372
+  - name: icr.io/cpopen/ibm-cpd-hadoop-operator-bundle:5.3.8-20261218.000000-59@sha256:3d418f22d2e6ce268657a7b5dfc766ff8ac36366b6522a234a8b53a841a92954
+  - name: icr.io/cpopen/ibm-cpd-hadoop-operator-catalog:5.3-20261218.000000-59@sha256:e34cd9e35a347f2fedc7baa94ecfb29843bce18c16d09dae69e140930ebeff94
+  - name: icr.io/cpopen/ibm-cpd-hadoop-operator:5.3.8-20261218.000000-59@sha256:7a2cf82c9f838e4fe85c4121df793e79a1cd937731f6cce5705ec6b167ee8e67
+  - name: icr.io/cpopen/ibm-cpd-ws-operator:12.1.17-20261204.173948@sha256:3c469b0f8491a5dff370d6c7d86e5c71214ce2f237511cb439c8110074614408
