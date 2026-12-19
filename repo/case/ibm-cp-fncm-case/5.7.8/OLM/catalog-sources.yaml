@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-cp-fncm-case-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-cp-fncm-case-5.7.8
+  publisher: IBM
+  image: icr.io/cpopen/ibm-fncm-catalog@sha256:73fa2de687988c2d82197248a0fb22bb1e8eeb6f28c349fe3ba360d55b4e9ea5
+  sourceType: grpc

@@ -1,0 +1,17 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-bai-catalog@sha256:6a2577d330ddc29a6fcf1c892865ab22a90f91c8364cc163c0c94d44bfcbc4cf
+    packages:
+    - name: ibm-bai-foundation-operator
+      channels:
+      - name: v24.0
+      - name: v25.0
+    - name: ibm-bai-insights-engine-operator
+      channels:
+      - name: v24.0
+      - name: v25.0
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/ibm-bai-catalog:v25.0.0-IF009-fbc-20261217.215310-350FE9947@sha256:6a2577d330ddc29a6fcf1c892865ab22a90f91c8364cc163c0c94d44bfcbc4cf
