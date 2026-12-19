@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-cp4a-operator-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-cp-automation-26.0.6
+  publisher: IBM
+  image: icr.io/cpopen/ibm-cp-automation-catalog@sha256:5a29beba7a7c73821d6e93d934e178c23a9158b55efc443d7d9e16707c432755
+  sourceType: grpc

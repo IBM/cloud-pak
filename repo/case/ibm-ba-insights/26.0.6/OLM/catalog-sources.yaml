@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-ba-insights-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-ba-insights-26.0.6
+  publisher: IBM
+  image: icr.io/cpopen/ibm-bai-catalog@sha256:3d160082e782bd31c8d4d160dfdae9d02828b1c9044fed862484d09a555a590c
+  sourceType: grpc

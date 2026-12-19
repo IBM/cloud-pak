@@ -1,0 +1,42 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-cp-automation-catalog@sha256:5a29beba7a7c73821d6e93d934e178c23a9158b55efc443d7d9e16707c432755
+    packages:
+    - name: ibm-ads-operator
+      channels:
+      - name: v26.0
+    - name: ibm-ccx-ai-services-operator
+      channels:
+      - name: v26.0
+    - name: ibm-content-operator
+      channels:
+      - name: v26.0
+    - name: ibm-cp4a-operator
+      channels:
+      - name: v26.0
+    - name: ibm-cp4a-wfps-operator
+      channels:
+      - name: v26.0
+    - name: ibm-insights-engine-operator
+      channels:
+      - name: v26.0
+    - name: ibm-odm-operator
+      channels:
+      - name: v26.0
+    - name: ibm-pfs-operator
+      channels:
+      - name: v26.0
+    - name: ibm-workflow-operator
+      channels:
+      - name: v26.0
+    - name: icp4a-foundation-operator
+      channels:
+      - name: v26.0
+    full: true
+  additionalImages:
+  - name: cp.icr.io/cp/cp4a/ibm-connectivity-pack/action-connectors:1.10.4@sha256:908e389180b296e94ee25604e43458c424ce737a7e299b36087599358119215e
+  - name: cp.icr.io/cp/cp4a/ibm-connectivity-pack/connectivity-pack-prehook:1.10.4@sha256:60f0452be242a730cc14ceecc58deaafde51c732c9c3abf7c27cc6731fea9481
+  - name: icr.io/cpopen/cp4ba-install-upgrade:26.0.0-IF006@sha256:b08747d1a8492c4ab72aa294b64c45700d18ed75d0e72b72c1ca169beb6ab181
+  - name: icr.io/cpopen/ibm-cp-automation-catalog:v26.0.0-IF006-fbc-20261217.190424-46AC148E2@sha256:5a29beba7a7c73821d6e93d934e178c23a9158b55efc443d7d9e16707c432755
