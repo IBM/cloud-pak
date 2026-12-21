@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-websphere-automation-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-websphere-automation-1.13.1
+  publisher: IBM
+  image: icr.io/cpopen/websphere-automation-operator-catalog@sha256:b26339770fe8e31c15b526915c7ab305ec0f4b9989285b2c908703ca4d2035f9
+  sourceType: grpc

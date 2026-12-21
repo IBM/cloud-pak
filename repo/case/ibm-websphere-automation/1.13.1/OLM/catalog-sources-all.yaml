@@ -1,0 +1,131 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-cert-manager-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-cert-manager-4.2.27
+  publisher: IBM
+  image: icr.io/cpopen/ibm-cert-manager-operator-catalog@sha256:44d78fe67e77f2b0aaa81ae2fe6ea63d71049d67b693e47c86c0970e2d8329cc
+  sourceType: grpc
+---
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-cs-iam-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-cs-iam-4.18.1+20260812.100000
+  publisher: IBM
+  image: icr.io/cpopen/ibm-iam-operator-catalog@sha256:cfbdd179d39d03fd360ae117a30fca07ab3bd8053fe42dac3f1bcd9766cb78f1
+  sourceType: grpc
+---
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-cs-install-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-cs-install-4.19.2+20260819.100000
+  publisher: IBM
+  image: icr.io/cpopen/ibm-cs-install-catalog@sha256:7e04eb94c33ca06ce1144a5b2ef5cd6bb53ed24b15e68c9414d284826468f9a4
+  sourceType: grpc
+---
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-events-operator-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-events-operator-6.0.0
+  publisher: IBM
+  image: icr.io/cpopen/ibm-events-operator-catalog@sha256:8f57a45f228c8f197299d616a73040e8231fe95ec963027cd17dd476908ec3a6
+  sourceType: grpc
+---
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-events-operator-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-events-operator-5.2.1
+  publisher: IBM
+  image: icr.io/cpopen/ibm-events-operator-catalog@sha256:228ea92d69daa2350e151d1fe6b14e6fb56eadd0d3b5b5872178180747297687
+  sourceType: grpc
+---
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-license-service-reporter-bundle-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-license-service-reporter-bundle-4.2.28
+  publisher: IBM
+  image: icr.io/cpopen/ibm-license-service-reporter-operator-catalog@sha256:f440334b669821b2ae8940a9fb1f911d336ac87024591b5aac373afc08c61126
+  sourceType: grpc
+---
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-licensing-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-licensing-4.2.28
+  publisher: IBM
+  image: icr.io/cpopen/ibm-licensing-catalog@sha256:eea79e0e5797448391e282d4e850a887417dbeacc2a486739b9043f9b34b3300
+  sourceType: grpc
+---
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-pg-operator-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-pg-operator-28.3.3
+  publisher: IBM
+  image: icr.io/cpopen/ibm-pg-operator-catalog@sha256:35d601a0d5af74add516984f4f16aa5f631e8d0dbc4fa65403ac0c73ea0e3ae2
+  sourceType: grpc
+---
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-pg-operator-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-pg-operator-28.4.13
+  publisher: IBM
+  image: icr.io/cpopen/ibm-pg-operator-catalog@sha256:2b5ecb9513b75afa690f9a079ba4eca21fb22e72f0f2fef7ff0db10f2617a2c9
+  sourceType: grpc
+---
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-websphere-automation-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-websphere-automation-1.13.1
+  publisher: IBM
+  image: icr.io/cpopen/websphere-automation-operator-catalog@sha256:b26339770fe8e31c15b526915c7ab305ec0f4b9989285b2c908703ca4d2035f9
+  sourceType: grpc
+---
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-zen-operator-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-zen-6.10.10+20261204.193159.51
+  publisher: IBM
+  image: icr.io/cpopen/ibm-zen-operator-catalog@sha256:93cb5e344f374f303f053b0e027dacc7994946c351655e001de40a5edb2b1c54
+  sourceType: grpc
+---
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: opencloud-operators
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-cp-common-services-4.19.2+20260819.100000
+  publisher: IBM
+  image: icr.io/cpopen/ibm-common-service-catalog@sha256:ffe326c9cb0782d6300b317b1ba780283be240adb7be62c6b66c070b303690c8
+  sourceType: grpc
