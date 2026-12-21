@@ -1,0 +1,26 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/idig/analytics-ui:12.1.1.4@sha256:42d7f72c75499e8c95da277d8ccb7de2800b3b4da9d3fb3f91c837024f51b21a
+  - name: cp.icr.io/cp/idig/analytics-v2-proxy:12.1.1.4@sha256:76ac7a070d461bd8290b3cd4eb06c1ab6cd3527ee3eabbee86ab1ba1023acb87
+  - name: cp.icr.io/cp/idig/api-assist-genai-service:12.1.1.4@sha256:c8b818fa2c45a9708436de1dd88a23b4ecae1bd5ea3519e0170f113e6b7fcc76
+  - name: cp.icr.io/cp/idig/api-studio-apic:12.1.1.4@sha256:82c34b3325f8a4a4fad2c4a017720be8ee174c1c734dfd6e92c61277ae172e03
+  - name: cp.icr.io/cp/idig/envoyproxy-envoy:12.1.1.4@sha256:4acf2cfd4dde3f786128154f842b27982a4910b0cbb66624ac8ed4af3d2b86c8
+  - name: cp.icr.io/cp/idig/ibm-apiconnect-analytics-director:12.1.1.4@sha256:0d45f7d656539e1a66d0ef250581c4e414eae6cdf5bfd703e7dc3d11f7e9a7bf
+  - name: cp.icr.io/cp/idig/ibm-apiconnect-analytics-osinit:12.1.1.4@sha256:911d9d49f42d40b3c0fbd7216f89d063756a7bb7cfa169b4dfd796eca2bfe4a2
+  - name: cp.icr.io/cp/idig/ibm-apiconnect-analytics-storage:12.1.1.4@sha256:c5dc803cf619ec4c1b9c663e0840f27f743da7111e7b926b691bdd1828e735b7
+  - name: cp.icr.io/cp/idig/ibm-apiconnect-devportal-devportal:12.1.1.4@sha256:8257dd264ace3c05236fe538003da2dcf723df07a80713c307c3c8c02609e16e
+  - name: cp.icr.io/cp/idig/ibm-apiconnect-idig-idig-gw-management:12.1.1.4@sha256:3e7f54a15d33da4e1f8dbe6dfa3590752996b12a889499a6ca252ebbfa315ac6
+  - name: cp.icr.io/cp/idig/ibm-apiconnect-idig-idig-gw-runtime:12.1.1.4@sha256:fbfe91ce119164eb749f258b541d1c79e492f6d857dbc22035d7eb1a9564f94e
+  - name: cp.icr.io/cp/idig/ibm-apiconnect-nanogateway-nanogw-analytics-collector:12.1.1.4@sha256:a4ea71b4b7546d5ac57e7de463b842b0c5d97d0eab7d4eb99bdf3fd4f0cc8fbe
+  - name: cp.icr.io/cp/idig/ibm-apiconnect-nanogateway-system-check:12.1.1.4@sha256:ee7a191e81f87471f0459069fe6f7ff860fe4936482b54183506e216d7819f6a
+  - name: cp.icr.io/cp/idig/idig-broker:12.1.1.4@sha256:c432f9b07e6fa4c668e4d35569e3207e25d5f3ef6e36342962d030e599c16cbd
+  - name: cp.icr.io/cp/idig/idig-embedding-service:12.1.1.4@sha256:fb7f003637c83364306dc528b1694750a19b9cda4e06e3c010d47361a0ef73ae
+  - name: cp.icr.io/cp/idig/idig-standalone:12.1.1.4@sha256:92869f1d3f2a4f533bcf7223083b69da0661ca5952fbe1e708823e4a2198d3c9
+  - name: cp.icr.io/cp/idig/idig-valkey-index-manager:12.1.1.4@sha256:772e1a6e50ba62769b95ab82ebb2f35cc4dafeaa1bd0b7ff533d2919811daa3e
+  - name: cp.icr.io/cp/idig/mcp-registry:12.1.1.4@sha256:4a85a0e43f08734a8402dd771e6cee3206f0b2702c6c11740f9c1e615a0b1f22
+  - name: cp.icr.io/cp/idig/valkey-bundle:12.1.1.4@sha256:c9108bbd504c5f5e2431056ebd9c1cce7e1511a55cd2de6c125304521029d28e
+  - name: cp.icr.io/cp/idig/valkey-operator:12.1.1.4@sha256:636072a81651038c77a4138c2e92339ae59613af84ebbbefe9cafa75df56de61
+  - name: icr.io/cpopen/idig-gw-operator:12.1.1.4@sha256:7dfb9200d60c36203ab65f2bc8f5c6b640864575273c61ee5ada31d17fb0488c
+  - name: icr.io/cpopen/idig-operator:12.1.1.4@sha256:74fa64e4ec367c81c1c6770724474336738b369888fe33ed8574447a7b132392
