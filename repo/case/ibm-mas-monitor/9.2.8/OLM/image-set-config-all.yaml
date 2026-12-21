@@ -1,0 +1,32 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/monitor/as-library:9.2.38@sha256:ad0d8c35d168d484a13ec9f1994c6d20521448404a914dd505e4063f47e9e0ab
+  - name: cp.icr.io/cp/monitor/as-ui:9.2.170@sha256:58a5c685175b9234a018a0e3b8a218d7ce13e8a5440ecb00c9ae064498eae1ed
+  - name: cp.icr.io/cp/monitor/db2-dataingest-ciscodnaspaceinputprocessor:9.2.67@sha256:07c720099bae280bbcd1a3bc78ad362e5446cdc0b7a01d427f07dc0a05abedec
+  - name: cp.icr.io/cp/monitor/db2-dataingest-ciscodnaspacereceiver:9.2.67@sha256:d9b293e85a3e44e0989fc13133b6d66ae6d867778cd2fd1fe62e6e59bc2d1d58
+  - name: cp.icr.io/cp/monitor/db2-dataingest-datameter:9.2.67@sha256:1af03eb27d62596fe2eb9c44729775ff01bd5b680a1fb2f4416ad5962c4669d3
+  - name: cp.icr.io/cp/monitor/db2-dataingest-fileingest:9.2.67@sha256:0955ffdc5df398d0e2f3007745ab0df8242d3a2ac2d9803940d46ed0d7485f19
+  - name: cp.icr.io/cp/monitor/db2-dataingest-inputerrorprocessor:9.2.67@sha256:4d017a5e4a26e73f0c1861751ab185cef53aa71ef527843d6abe4a5e677b6c2f
+  - name: cp.icr.io/cp/monitor/db2-dataingest-inputprocessor:9.2.67@sha256:5b9948247771fa989f3b589e95387f16a5ef0bc00e2e7852aabe015a42dae035
+  - name: cp.icr.io/cp/monitor/db2-dataingest-mistbuoccupancyaggregator:9.2.67@sha256:3663554ffeaa6ba9592f51474a8b9797c316c3b1d3b83bea69ddd823a5523d42
+  - name: cp.icr.io/cp/monitor/db2-dataingest-mistbupresenceaggregator:9.2.67@sha256:3018b866a662b4a65c1014cf2fba6a382b69083eabba9a677dac0f9db6759945
+  - name: cp.icr.io/cp/monitor/db2-dataingest-mistwebsocketconnector:9.2.67@sha256:712c5f26afc20c89273de218eb569dd84c9cd40ad6748050b29d0f6d2a3a3786
+  - name: cp.icr.io/cp/monitor/db2-dataingest-usagereport:9.2.67@sha256:1fb3bdc1fd4727ce4fa8de404456b3bd93f3200c07c1eb9a56059f77c748a1a3
+  - name: cp.icr.io/cp/monitor/hook-db-monitor:9.2.73@sha256:fbc798b1908b769070594595736eade7dafcf7c573fda76bece91714d7735709
+  - name: cp.icr.io/cp/monitor/ibm-mas-monitor-ws:9.2.8@sha256:e502067ff3f703ab9d229759917dfe5a753a61f035884341520753bad9e412ef
+  - name: cp.icr.io/cp/monitor/migration-manager:9.2.167@sha256:f30dd5d3748560bfd8034b3b48f372d1b9c8899b862eaefc0cb695e098972d4d
+  - name: cp.icr.io/cp/monitor/pipeline-engine:9.2.58@sha256:b52b3f5784910eb6c864c74fb8010bb689c07ba5ef0e93788d3ec77bfdd6251f
+  - name: cp.icr.io/cp/monitor/v2-core-api:9.2.167@sha256:a131e7b0e17b82ec1a9d729a63d05c0e0fd75db7809b13c1224d3b3341559d12
+  - name: cp.icr.io/cp/monitor/v2-core-scheduler:9.2.167@sha256:beb11d1a6bf3f3cb371103d5a439d983e704dfdb98f7a7880435becec7d5e27c
+  - name: cp.icr.io/cp/monitor/v2-datalake-api:9.2.167@sha256:bc56e9937c25d9c4469a294d0d8739cda1aeedef9902feb1061acca618089f60
+  - name: cp.icr.io/cp/monitor/v2-hierarchy-management:9.2.167@sha256:03c4eab3b19cfe88ae2ae499b57da93ea6de2ef817b7982e34b6a1d2f2f18fcc
+  - name: cp.icr.io/cp/monitor/v2-sync-scheduler:9.2.167@sha256:5c22bd6ecceeb919edcd0bacb0ba8e734f643370ceef7896fe08dcfaa72bda32
+  - name: cp.icr.io/cp/omnio/djangomodel-edgeconfig:9.2.49@sha256:fc9eaa3d26d733134281159a9642a23aa92978346899f5e5ac65bd9bc517bb0b
+  - name: cp.icr.io/cp/omnio/omnio-server:9.2.49@sha256:fc85ca3bfcd1865299116c2c4cd36e360e56d940d38e9032b5ef27aa1ba610e7
+  - name: cp.icr.io/cp/omnio/sqlmodel-edgeconfig:9.2.49@sha256:83b1b62e4bbc8752c5d129dac8021a070d3477728de2e056633bd56d8c2853f5
+  - name: icr.io/cpopen/ibm-mas-monitor-operator-bundle:9.2.8@sha256:ea8f84ff91b3c91e69c90b4230c8ed9c5ddb076dd71a9d0d6567352b8f4167cb
+  - name: icr.io/cpopen/ibm-mas-monitor:9.2.8@sha256:0272950e6102bdcec5095bfa8cf4c44e41117884a00ec02c5cd101cb48c0be81
+  - name: icr.io/cpopen/ibm-mas/edgedatacollector:9.2.19@sha256:432b4d6aed3bcfeea0620013aeaa4967637b2683cc86bc613f28a846d911ec30
+  - name: icr.io/cpopen/ibm-mas/scadaconnector:9.1.47@sha256:e6b7d3d17b425573219df98eb945deccd3c69dc404b145817b0dc3b66540bd73
