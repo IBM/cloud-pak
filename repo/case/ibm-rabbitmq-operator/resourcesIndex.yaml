@@ -650,3 +650,31 @@ containerImages:
   platform:
     imagetype: manifestList
   tag: 1.4.3
+- caseVersions:
+  - 1.7.2+20261208.191018
+  category: catalog
+  digest: sha256:73cfcf4e12fa7bdf3d4a374ddccfbcf384ccb65af4c8e4a4b0260b876303a19b
+  image: cpopen/opencontent-rabbitmq-operator-catalog
+  platform:
+    architecture: amd64
+    imagetype: manifestList
+    os: linux
+  tag: 1.7.2-amd64
+- caseVersions:
+  - 1.7.2+20261208.191018
+  category: catalog
+  digest: sha256:e55a4b0b9d4ebe54e73715e7188db1af1de3be53ad9cebff18c54c641cf9085b
+  image: cpopen/opencontent-rabbitmq-operator-catalog
+  platform:
+    architecture: s390x
+    imagetype: manifestList
+    os: linux
+  tag: 1.7.2-s390x
+- caseVersions:
+  - 1.7.2+20261208.191018
+  category: catalog
+  digest: sha256:3971adc3a9bf85b48f308ac767b34188217d94b12c32591a029f54cb4489e47b
+  image: cpopen/opencontent-rabbitmq-operator-catalog
+  platform:
+    imagetype: manifestList
+  tag: 1.7.2

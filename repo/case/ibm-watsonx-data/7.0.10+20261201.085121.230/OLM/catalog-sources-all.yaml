@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-watsonx-data-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-watsonx-data-7.0.10+20261201.085121.230
+  publisher: IBM
+  image: icr.io/cpopen/ibm-lakehouse-operator-catalog@sha256:bd6c0d2a1cac3a1c82c8e3da0b7ae572e66c12a0f65e81bc86408df28a5273a5
+  sourceType: grpc

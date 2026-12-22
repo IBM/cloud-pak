@@ -1,0 +1,13 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-voice-gateway-operator-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-voice-gateway-1.14.10+20261206.154544.4056-linux-amd64
+  publisher: IBM
+  image: icr.io/cpopen/ibm-voice-gateway-operator-catalog@sha256:3bc53cc7ccf6b00a59b4051c55d3b76ab99b0a28afd6741f641aad49a59e336c
+  sourceType: grpc
+  grpcPodConfig:
+    nodeSelector:
+      kubernetes.io/arch: amd64

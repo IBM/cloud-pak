@@ -1,0 +1,18 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/appc/ace-embedding-service-prod:13.0.10.0-r1-20261215-042023@sha256:68ab43ecea054eef5a0e928cbdf224f52bd317a360284cd4658ecb942f43d676
+  - name: cp.icr.io/cp/appc/ace-langgraph-agents-prod:13.0.10.0-r1-20261218-061148@sha256:661e6ad6cec564c6673d684ae891244488213416186971d4ef623d7b5f302bb3
+  - name: cp.icr.io/cp/appc/ace-mcp-prod:13.0.10.0-r1-20261214-040738@sha256:0cdf415bb629f829aea7d9140c7baa55865ef71e7a3715245f80a12a182dab58
+  - name: cp.icr.io/cp/appc/ace-server-prod:13.0.10.0-r1-20261216-001852@sha256:81a4f832cc10fed605d1048aac680e6c87af768605acdbf276ad05018b777d01
+  - name: cp.icr.io/cp/appc/acecc-binaries-prod:13.0.10.0-r1-20261215-002356@sha256:43463f37cdf70a0a01f677cf368b5e6cd80b15fe0054318003d167ac868974b7
+  - name: cp.icr.io/cp/appc/acecc-couchdb3-prod:13.0.10.0-r1-20261214-001007@sha256:1f94083db2ff998f101b6ca579ecf58cf798d3c98f6c800682ccf248dfbaa552
+  - name: cp.icr.io/cp/appc/acecc-dashboard-prod:13.0.10.0-r1-20261218-103526@sha256:0a5896782e41880b6ad03a9ed2c9f8f5da53ab6c8ac8126a73b4c8fd9bf3fe63
+  - name: cp.icr.io/cp/appc/acecc-designer-ui-prod:13.0.10.0-r1-20261216-022413@sha256:70210a2edd60de0ba0868b74419ed7e728e1027ab3e08f80074e012bad8c422e
+  - name: cp.icr.io/cp/appc/acecc-mapping-assist-prod:13.0.10.0-r1-20261215-041826@sha256:e5dec53530bb6e4a88312c220cd1498d0fbed3515094d7cf39036dec36f67b67
+  - name: cp.icr.io/cp/appc/acecc-proxy-prod:13.0.10.0-r1-20261214-031542@sha256:43a56ed0a2d8cdf78869472c4eb927360c000e08591b9afc7f21c0b91333b67f
+  - name: cp.icr.io/cp/appc/acecc-velero-plugin-prod:13.0.10.0-r1-20261215-000346@sha256:34908b0716264abe356fa70c7acb9493c741c520bcf2656299bb9d2908ae21c9
+  - name: icr.io/cpopen/appconnect-operator-bundle:13.8.0-20261218-164548@sha256:d3f3fe5f124830485f1070d42f2edf1aa0d5926110fc9d88106ddfa837766001
+  - name: icr.io/cpopen/appconnect-operator-catalog:13.8.0-20261218-164548@sha256:d8d2d6fa5494fcc4ed70c84402ce653a679ffd25e144e7558236230847089cf0
+  - name: icr.io/cpopen/appconnect-operator:13.8.0-20261218-164548@sha256:0fdb8c9f50b1ce2e94c140708049128ada85d2dd27ce1030e7c951d2baa7622c

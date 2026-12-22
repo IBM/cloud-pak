@@ -1,0 +1,13 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/docling-serve-cpu:btc_component_update--20261201175206@sha256:b5452e7667b7a784ef3e027a2d20b90638e45d091b176ebda46de902a79af1f5
+  - name: cp.icr.io/cp/cpd/openrag-authserver:wxd_main--20261130122617@sha256:3abe45cbb314db4f646440f6b7df400ec8bd36ce11ca40964cf95e7a7015cb54
+  - name: cp.icr.io/cp/cpd/openrag-backend:release-cpd-0.8.0-patch10--20261130185259@sha256:ab3c3e804986d344f1a9892b3ea4acf04ecaa6796e1e039c89e96bc122503d34
+  - name: cp.icr.io/cp/cpd/openrag-frontend:release-cpd-0.8.0-patch10--20261130185259@sha256:63bee8f7de5e8bfa2fdc09cb4e7c7630a1d06a76c9810e801a9bd7a5cca6a4f3
+  - name: cp.icr.io/cp/cpd/openrag-langflow:release-cpd-0.8.0-patch10--20261130185259@sha256:93ed39fb41b17300d55838f2bf9fe9df6ebefc3494444a22379f1b331df290b2
+  - name: cp.icr.io/cp/cpd/openrag-traefik:wxd_main--20261130142340@sha256:2e0c1f3c07d8b7dcccc62abfbbb311b3c2b4d9150e04dd079c143e2fec5aee45
+  - name: cp.icr.io/cp/cpd/valkey:btc_component_update--20261201175206@sha256:44919a40b9c67239921c57787f4288cc2232f1d24b20674e0f60b74c8a38632f
+  - name: icr.io/cpopen/openrag-cpd-operator:wxd_main--20261201193400@sha256:fe70c715af2829914cad0fb00e22af7a07bd424eebae0f2d8864750b4642af24
+  - name: icr.io/cpopen/openrag-oss-operator:main--20261130132043@sha256:506ce8f7eae719113a5effd029c82c0a3545817c89ec588d1cedb3e5c298adac

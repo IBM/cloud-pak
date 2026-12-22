@@ -1,0 +1,12 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/jupyter-notebooks-converter:13.0.079@sha256:50de16b10b7e54f4ae967f17402ff00959f61978519dfb2725c918a03a837858
+  - name: cp.icr.io/cp/cpd/model_viewer:5.4.908@sha256:8fbc14a613ce3ceea58ab7982bf10bf50698d0a4d5bb14421a70fa603f181795
+  - name: cp.icr.io/cp/cpd/notebooks-init-job:13.0.079@sha256:0e2ad9c4859f7e65a37101e2708a54e6a780e6e54cd3b715e11db8d6a8e05311
+  - name: cp.icr.io/cp/cpd/notebooks-job-manager:13.0.079@sha256:3aff9b4b817b60ddd8c77a559da853ac592e52bd915f58ab518cf00d9d17db6c
+  - name: cp.icr.io/cp/cpd/portal-ml-dl:5.4.0.7726@sha256:ebcae9b7201e1cc5ed800b537a38e44c2ced6ed2b9945ed0752f241a7d18f5bc
+  - name: cp.icr.io/cp/cpd/wdp-notebooks-api:13.0.079@sha256:142d4c2f8752883b899cafeaf82e686bd3d24d05a3d1c5a62d3f8bc182962481
+  - name: cp.icr.io/cp/cpd/ws-notebooks-ui:13.0.079@sha256:b4c0e740a5b27fb1ffeb9531719874231bb1595b096dc89279ea4f386cc766ec
+  - name: icr.io/cpopen/ibm-cpd-ws-operator:13.0.10-20261204.173953@sha256:e3a5722cbf15ae8628fa4274733df0f96bdeb3182a2431835f58cd68e13799c4

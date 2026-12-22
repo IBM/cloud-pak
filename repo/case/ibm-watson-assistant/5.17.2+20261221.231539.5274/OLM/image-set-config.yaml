@@ -1,0 +1,34 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/watson-assistant/analytics:20261210-master-379-de6b51d@sha256:bbb24b87c90d61e71f40c87174889d20a59716b1f7613ccec9afb87901d6d971
+  - name: cp.icr.io/cp/watson-assistant/clu-controller:20261209-master-898-8d1ef62@sha256:16d6d9d09da7342d2ae6abf8fe914ec2408ae8d8496c6977b1659d8596ea528e
+  - name: cp.icr.io/cp/watson-assistant/clu-embedding-service:20261209-master-523-d09438c@sha256:116f58b7bf2ca2eed9ece291d4ebb5e6d4c06aadcea21b77baa05531dd8204be
+  - name: cp.icr.io/cp/watson-assistant/clu-serving:20261208-master-1168-211f5e9@sha256:f02fda3acf3f1eca46c7ecf180fe0733da2063ecec3665461f08957986ed555e
+  - name: cp.icr.io/cp/watson-assistant/clu-training:20261208-master-1168-211f5e9@sha256:6bbeeaf7ba749c0bc6956610b5c9c34fd805ee7a54e67094089a3dd4ea5836cb
+  - name: cp.icr.io/cp/watson-assistant/conan-tools:20261210-master-129-fcf66fa@sha256:23234b76aea94ffdfa0abfe5a80ca96a9c0e15a0b66025ecf7db54b31d3ec88b
+  - name: cp.icr.io/cp/watson-assistant/cra-migration:20261208-main-69-0669075@sha256:407ad09d36e25193597042bfa478f4b4147e4f6e901f8d3f38a6a80f4c57fe86
+  - name: cp.icr.io/cp/watson-assistant/dead-letter-sink:20261209-main-392-ba02849@sha256:d7f4874033c86a53acf5b04b58cbdcd7aac8b5a3b01bf572e174bc74653f3a72
+  - name: cp.icr.io/cp/watson-assistant/dialog:20261214-wa-icp-5.4.0-623-50b7459@sha256:280c8782a126f9367c8d22016dc24bd425267a6c47194acfdf8643c8a1fc4f68
+  - name: cp.icr.io/cp/watson-assistant/dms-controller:20261208-main-405-8de5f7b@sha256:49d52b9c0ac11100f8a0d3eb0d6b974d0972eb5c65312ac20db171684a651dd0
+  - name: cp.icr.io/cp/watson-assistant/dvt-bdd-ubi:20261210-150707_b3484e-signed@sha256:bc51bf7bf6c86e5ccbcc87ef2ce7d77daf77db60c9d6d7f1d0b989dd8ac9fc64
+  - name: cp.icr.io/cp/watson-assistant/improve-recommendations-engine-x86_64:20261209-master-343-6df1759@sha256:bd4722e875617bad4d106328f5a9263b9247be0921dc48563868e88096cdb594
+  - name: cp.icr.io/cp/watson-assistant/incoming-webhooks:20261207-wa-icp-5.4.0-346-9ee052f@sha256:5223bf6eada3a5b6446f9f99d96f91ce85ee71a54649eea346e26b766232d247
+  - name: cp.icr.io/cp/watson-assistant/model-mesh-intent-classifier:20261209-master-498-58c7a58@sha256:b6faf1a70e443e4992f7f983989ab426dbf060161ca57d88039c6d1617fa3eed
+  - name: cp.icr.io/cp/watson-assistant/model-mesh-tfsa:master-20261208-master-383-ca5e91c@sha256:4a71d8abe7ab3d7599b1a1aa58c5991b44727248603167a2e4d820275d9afb98
+  - name: cp.icr.io/cp/watson-assistant/openentities-serving:20261209-master-494-31bbce7@sha256:9c6688cbd68355c4d102a5cd205550f185ca0edf54018001c8cf222693926c8c
+  - name: cp.icr.io/cp/watson-assistant/recommends-rest-x86_64:20261209-master-321-5f3da8d@sha256:19c6f24433e3362b4da4ef0e083efe0fac38ff5e14ead7d495c4098c499ffe9d
+  - name: cp.icr.io/cp/watson-assistant/servicedesk-integration:20261221-wa-icp-5.4.0-528-ed14ceb@sha256:05a77e223e32c05a64ccc113513ff0164a8302781d10dc0fe846ff9faecc4410
+  - name: cp.icr.io/cp/watson-assistant/spellcheck-server-image:20261209-master-438-3b12979@sha256:c2777c3c9090e9d07b9db81cf2d871a132bcb3b9590cff62ef25a8b5d72c1444
+  - name: cp.icr.io/cp/watson-assistant/store-admin:20261206-wa-icp-5.4.0-438-9532d6b@sha256:ec5ab5f91d087a09db08ecb1a799607cbbd0019cacd938dfb67bc55823053064
+  - name: cp.icr.io/cp/watson-assistant/store:wa-icp-5.4.0-1159-cd910ad97@sha256:ec53d0ac51af1b80df360b60f3825ad623fe7eb9e4cb9538b7d4e360fc965c75
+  - name: cp.icr.io/cp/watson-assistant/system-entities:20261208-master-453-580c031@sha256:116d5dd2c8c1918c3bbe1530cd1048010314312b6f9e6d7cabef16ff00c67b71
+  - name: cp.icr.io/cp/watson-assistant/tensorflow-model-upload:20261208-master-329-7848d5f@sha256:43564f2277ede2c332e063ca7f9bfc31fe802623ee21ccfa18d93142af45007c
+  - name: cp.icr.io/cp/watson-assistant/tensorflow-serving:2.4.0-add-reconfig-poll-patch-ubi-20261208-183524-332-1927441@sha256:6b306a483af6e402f92abb712cb41b3bdf116be7400d5be452302e1d61b68f69
+  - name: cp.icr.io/cp/watson-assistant/triton-serving:20261209-main-417-f33ddce@sha256:47b056d5149890659075ebe3b26a1d23dca95eca80da0907e7cde097d36bcd80
+  - name: cp.icr.io/cp/watson-assistant/ui:20261218-wa-icp-5.4.5-2014-49933ac@sha256:3aef3fbcc45fa10d3d2b357ecbc15dc1618a92f157bf56dddf0abfe42c7a84e2
+  - name: icr.io/cpopen/ibm-pg/ibm-pg-16:16.16-v28.4.11@sha256:b997cf29c77c5e8600beb42945dcdbe87cb929c6c6cde94fb9b25e0fc9027f0d
+  - name: icr.io/cpopen/ibm-watson-assistant-operator-bundle:5.17.2@sha256:b7b43149edc90bc93707562f7bfaab7c9263fd6ab7e57ed28b6071c05f0e5a0d
+  - name: icr.io/cpopen/ibm-watson-assistant-operator-catalog:5.17.2@sha256:0e474aa437c8047e250e24b64d197be2a0504a241f26053d1f5e1641f4e6d0b2
+  - name: icr.io/cpopen/ibm-watson-assistant-operator:5.17.2@sha256:c9bf66ac5f6a5029e305b26b0e51649f3c1a03254b0b4eea8bc4aaff8eb73add

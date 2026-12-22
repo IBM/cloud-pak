@@ -1,0 +1,10 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/opencontent-rabbitmq-3:v3.13-1.6.2@sha256:51694694e4a2f474cf3e5c01b34037c0d6d5252d4c14012b77103033d2039249
+  - name: cp.icr.io/cp/opencontent-rabbitmq-4:v4.2-1.6.2@sha256:d9644840228cf9e9a8620e07bfe24b776c8b286f34baa192ef6e37df698c1f4c
+  - name: cp.icr.io/cp/opencontent-rabbitmq-config-copy:1.6.1@sha256:e717e209ad99db2c1a84eeb29081e00b6b24dee87384191f84478455ca9fba08
+  - name: icr.io/cpopen/opencontent-rabbitmq-operator-bundle:1.7.2@sha256:7f1ac6d8039fc9a94ebcffca63e23a121ea8e57fb8fdd7fb7b9ad251c3813eee
+  - name: icr.io/cpopen/opencontent-rabbitmq-operator-catalog:1.7.2@sha256:3971adc3a9bf85b48f308ac767b34188217d94b12c32591a029f54cb4489e47b
+  - name: icr.io/cpopen/opencontent-rabbitmq-operator:1.7.2@sha256:ce7a2de87b4e1b8ca6acf9365bf111569b78147ef15b0a4d0d1df206766c7e43

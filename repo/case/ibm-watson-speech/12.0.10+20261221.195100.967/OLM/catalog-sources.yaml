@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-watson-speech-operator-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-watson-speech-12.0.10+20261221.195100.967
+  publisher: IBM
+  image: icr.io/cpopen/ibm-watson-speech-catalog@sha256:ab72c8ccebc873029e38539aae14fd7ef8e59844e1e69ffc1510ca673800a202
+  sourceType: grpc

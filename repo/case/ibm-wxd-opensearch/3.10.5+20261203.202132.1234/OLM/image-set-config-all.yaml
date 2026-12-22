@@ -1,0 +1,9 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/opensearch-cpd-traefik:multiarch-20261201105122@sha256:2e5cd02558f6d009f886fdbc118d4b281157eed190048c6d88aec7e940bf2d65
+  - name: cp.icr.io/cp/cpd/opensearch-dashboards:multiarch-20261126110955@sha256:287330c5158e584b9ca44d71ec0a3715f45a52fc18ea4e6ea29c57be67bb0581
+  - name: cp.icr.io/cp/cpd/opensearch-role-exporter:multiarch-20261201105515@sha256:b280327aac7e2d4d0e6783634ebccd633b68202cdb762c60144f855eb9989bf9
+  - name: cp.icr.io/cp/cpd/opensearch:multiarch-20261130215314@sha256:7d0a777bd7702774e0093e5a1432131a15967742bb52014ab37e01f3943e1d7a
+  - name: icr.io/cpopen/opensearch-k8s-operator:multiarch-20261201110303@sha256:e3dad1dda0b8ad8031b7840f12fd12127dd40d0778e52374b53db4d3c75b932a
