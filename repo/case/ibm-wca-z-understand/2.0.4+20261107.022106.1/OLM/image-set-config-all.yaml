@@ -1,0 +1,24 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/ad-core-server:2.8.312-s390x@sha256:2f3cba53d94bb8b6c3a2e30da0048062581b2af536ab4373d65d5d0cd537e26d
+  - name: cp.icr.io/cp/cpd/ad-core-server:2.8.312@sha256:456209120f7f1a9c26e41657d9e9c892fd267146378e0b8bdcc67504ad03b9aa
+  - name: cp.icr.io/cp/cpd/ibm-wca-z-model-gateway:1.0.406@sha256:c127dd432c4ead2cb051f903a00b6c7815b7247b42cdf5bdbfa18f8fde0f157f
+  - name: cp.icr.io/cp/cpd/orientdb:3.2.57-s390x@sha256:0a149ff5e1fe3871bea65b6a7935c58739868f183811eb1d527f60c489ca7f8f
+  - name: cp.icr.io/cp/cpd/orientdb:3.2.57@sha256:2d4c8ece9350f43931c0f1fb7e216092590741953e9da7da5dfb4319db51f145
+  - name: cp.icr.io/cp/cpd/refactoring-assistant-ui:2.8.312-s390x@sha256:a5f4c0bbf5b9700b116ea44e2eb8e9874572fa8c21125f8603c8abd10779c033
+  - name: cp.icr.io/cp/cpd/refactoring-assistant-ui:2.8.312@sha256:e3db07a24d119792a2810914ba7be9148eba20b32d7dcce83316f7d01d8d6ea3
+  - name: cp.icr.io/cp/cpd/refactoring-assistant:2.8.312-s390x@sha256:b19964a4ad8f2c85b9343c8111066fc427a3fa1cab86950dc5654f939a5a06a9
+  - name: cp.icr.io/cp/cpd/refactoring-assistant:2.8.312@sha256:24b20e0e300ecdae3fd7a5192939c7ace1f8e879a1d0be53a08e8167ba36cb15
+  - name: cp.icr.io/cp/cpd/wca-config-ui:5.4.9-1@sha256:6889631682330a7b32f929778abe9e8ade5d7bcf87b3b73a4b15a038bf816086
+  - name: cp.icr.io/cp/cpd/wca-metering-job:5.4.9-1@sha256:b6956e2414d5a8ec191b8ffd1d85d7d2fc47337871c68b044fbd788c8c1b3c0e
+  - name: cp.icr.io/cp/cpd/wca-metering:5.4.9-1@sha256:d01b41d6856ea5700e3e157d57a0534d2fe0e6322cdb49d9aef6dcd4021c2471
+  - name: cp.icr.io/cp/cpd/wca4z-agents-orchestrator-understand:1.1.414@sha256:217f833d50bca3bd34c958ee008060c2f91509d25b249f77e2082366518d4d3e
+  - name: cp.icr.io/cp/cpd/wca4z-semantic-insights:1.9.299@sha256:86686b6b181361b6e3a8f254bacb4d364245cde90011ea8a8ab6173b5004dad4
+  - name: cp.icr.io/cp/cpd/wca4z-understand:2.8.312-s390x@sha256:d3fd692a4b8266541cfab8a2a0c7686876ff9399c7a0e7ef5d5481d7ac1426b8
+  - name: cp.icr.io/cp/cpd/wca4z-understand:2.8.312@sha256:b8d450efa9183bf9c734082ef8f39f10ae179c5906ba47b910866a46c59d8973
+  - name: icr.io/cpopen/ibm-wca-base-operator:5.4.9-1@sha256:6d5f5e941d8948c722900eb95edfb797b83a7e29c8ea99350f6cbd880c8317a3
+  - name: icr.io/cpopen/ibm-wca-z-understand-operator-bundle:1.1.54@sha256:3391460b3d010cbb6fed48b0ddb2490ec7fe4b67eb9f5c8aecc05de97f085158
+  - name: icr.io/cpopen/ibm-wca-z-understand-operator-catalog:1.1.54@sha256:d17543f55a1e2de9cb5ddc3fff8dc530685957d37bc09d4c9248e7c3273b975d
+  - name: icr.io/cpopen/ibm-wca-z-understand-operator:1.1.54@sha256:2d7cef72f4f72415b8114b50e02c232f1fd7b262e9136c009cbddbdaebec7467

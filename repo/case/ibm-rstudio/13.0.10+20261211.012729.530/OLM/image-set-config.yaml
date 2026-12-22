@@ -1,0 +1,8 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/wslocal-rstudio-init:13.0.1012906@sha256:c3d9788b08456f3510b3bb28246294924d0cafac3dcac4f9ae34af0dd5fa1085
+  - name: cp.icr.io/cp/cpd/wslocal-runtime-rstudio-251:13.0.1012902@sha256:1d7028fc563875ef4740fe53b7adf597e10c5066bf42023d2813b436f5031163
+  - name: cp.icr.io/cp/cpd/wslocal-runtime-shiny-251:13.0.1012904@sha256:b9d96e316a6fe2efbb362a419e9b30ee442530a77d4d3fd9853fa63e41c881d2
+  - name: icr.io/cpopen/ibm-cpd-rstudio-operator:13.0.10-20261211.012729@sha256:ae91e04047c9971cfc1614b2bab6205be04f6fac2690a49eb141d28d7e1160ee

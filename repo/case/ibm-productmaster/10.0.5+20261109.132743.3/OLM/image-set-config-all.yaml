@@ -1,0 +1,17 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/ipm-cpd-admin:14.0.3-3@sha256:29bfed6292e2fc28036974e25f81215cf3887eccb3a78cef56213818cfc7e54f
+  - name: cp.icr.io/cp/cpd/ipm-cpd-fts-indexer:14.0.3-3@sha256:66763b70ebf2cdb9b3bf2a05c4bba344016bd4bdeeb91010962a755fbc25568a
+  - name: cp.icr.io/cp/cpd/ipm-cpd-fts-pim:14.0.3-3@sha256:ef3d1bc0815cebaa702b1b49d057807530215923078718b1e33aa26f9ac2c826
+  - name: cp.icr.io/cp/cpd/ipm-cpd-gds:14.0.3-3@sha256:aa70e2a2042da5bd6ed49ecf8ed4ad99ea344516c739695c85751063a5104424
+  - name: cp.icr.io/cp/cpd/ipm-cpd-hazelcast:5.3.6@sha256:e6eceea2ed267e234d2e9e69f7a62f4bcbf91fad2982a97abec0d0d7987cca99
+  - name: cp.icr.io/cp/cpd/ipm-cpd-ml:14.0.3-3@sha256:b55a0a3921b6e895e00a03fbb8db1634e11e2833ced2c3588d8a17c50766af9b
+  - name: cp.icr.io/cp/cpd/ipm-cpd-personaui:14.0.3-3@sha256:e51d89e9ccf4c11957f179d1c4609b862237b274ff285750e919aeaf19e5d0da
+  - name: cp.icr.io/cp/cpd/ipm-cpd-restapi:14.0.3-3@sha256:406dbee5f6a4cfe082599a48212045339af79d70fc0b8a35d2021de48336b2b8
+  - name: cp.icr.io/cp/cpd/ipm-cpd-sch:14.0.3-3@sha256:1fc6f49527d073f9eac0135a8cc36ed94b1cfda2e7eb42ea05637ca3f8917848
+  - name: cp.icr.io/cp/cpd/ipm-cpd-wfl:14.0.3-3@sha256:1087071527179d0da52af910e8a7bb5853c7934422c2b95c5fe32684171094d0
+  - name: icr.io/cpopen/ibm-cpd-productmaster-operator-bundle:10.0.5-amd64-4@sha256:54d70271e8fbeb928036c19a9413885a75fda3d28e3c24927dd84fa7eb9054e7
+  - name: icr.io/cpopen/ibm-cpd-productmaster-operator-catalog:10.0.5-amd64-4@sha256:d77fb7f457de07b5bce177f336b0e34e41c9657bf2c450f2348ea17f7def2440
+  - name: icr.io/cpopen/ibm-cpd-productmaster-operator:10.0.5-amd64-4@sha256:851dfe42b80e1429455f1ee855d538264c1ade1aea3254a69349d1aa188d27df

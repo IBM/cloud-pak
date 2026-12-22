@@ -1,0 +1,8 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/wca-config-ui:5.4.10-2@sha256:fd54258a4edefbe203acdbe73ac1102cc7a138f1eb4d36d1fe95fa1c0ca85208
+  - name: cp.icr.io/cp/cpd/wca-metering-job:5.4.10-2@sha256:a73a3d54bb7bda9d58e9ca0ff321763005f109853c8b841e56358c310395fa7e
+  - name: cp.icr.io/cp/cpd/wca-metering:5.4.10-2@sha256:9a51f0e2b6349cca85f8ebcbb7937637bd417250a1408a522ec5cf01260eea07
+  - name: icr.io/cpopen/ibm-wca-base-operator:5.4.10-2@sha256:0bbe9a7113b8cd1e4ed098304d05eee72d214e78e3f955e667452ff51107bf09

@@ -1,0 +1,31 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/aios-bias-service:5.4.4.2470@sha256:e5152da55c506f1f63eef1e1b125a21b2bcd49d87ea525f7036a97f35edaeac6
+  - name: cp.icr.io/cp/cpd/aios-bkpi-combined-services:5.4.4.184@sha256:d75c7f7ccf862817f4ac5191d5f5150ec78abec0f9c65ce40ce8a48c3f444d63
+  - name: cp.icr.io/cp/cpd/aios-common-api:5.4.4.135@sha256:37d615507af79b9e8206973caa766f9f13eb3caf293a32efb3339b9f9f433e81
+  - name: cp.icr.io/cp/cpd/aios-configuration-service:5.4.4.175@sha256:956146256f87b00734924b5e5db5e49b8767930d9306b32f6125d85b441c2edb
+  - name: cp.icr.io/cp/cpd/aios-dashboard:5.4.4.142@sha256:ce6ed88f4415404e4b429c445292b40f9b0e43454d79b7251514d0daa34d76b1
+  - name: cp.icr.io/cp/cpd/aios-datamart-service-api:5.4.4.144@sha256:d962a2ba2625f1cc592470ff934da239ed660766bf5b466d269452d3213e1b5f
+  - name: cp.icr.io/cp/cpd/aios-etcd:3.7.4-ubi9-r4@sha256:a8727e1145fea22b4e1a1212dee7b7ecd0a513ad752be80afdccfcb415ea7f91
+  - name: cp.icr.io/cp/cpd/aios-fast-path:5.4.4.981@sha256:1825920fcc2fa98ace979202d568c17f0884458335bdfc178f68692840b198ab
+  - name: cp.icr.io/cp/cpd/aios-feedback-service:5.4.4.1038@sha256:9f11e9932f600670f92be7bb775fed3f462357d2f5b19360237f612d9a9a7ea8
+  - name: cp.icr.io/cp/cpd/aios-kafka:0.0.333@sha256:54523a36054a9639185a0840cf0350b2849d1a87393dd125bd2ccf837f93454c
+  - name: cp.icr.io/cp/cpd/aios-kubectl:1.0.329@sha256:01262cd0f11cdf80aaf70a73fed073a9cab0913260393798690fb755ae73c417
+  - name: cp.icr.io/cp/cpd/aios-ml-gateway-discovery:5.4.4.1381@sha256:6427d9ad8a76fac2f7fbb87cf70b7e0a4f10fc19defaf6871f2492cc32c2e597
+  - name: cp.icr.io/cp/cpd/aios-ml-gateway-service:5.4.4.1381@sha256:4d54136899d36b1587b768e4d88dec4ad374af12e89a76eb1f4e825f9cb6c8ea
+  - name: cp.icr.io/cp/cpd/aios-nginx-local:1.15.5-ubi9-r144@sha256:165c19d8b9b93c550e26098e2057a71974e94bd797601de2e4bf5ad5d31919d1
+  - name: cp.icr.io/cp/cpd/aios-orch-notifications-service:5.4.4.487@sha256:d94a8167c8a72337c26ce4beaed1635d25287fb1880b7bfe05384c6d03647fa1
+  - name: cp.icr.io/cp/cpd/aios-payload-logging-service-api:5.4.4.1077@sha256:d780eeabdba35fe932a8f729e8ad9bcc3d735f056015941d617a5187323c3068
+  - name: cp.icr.io/cp/cpd/aios-payload-logging-service:5.4.4.1307@sha256:92e9aa3cb83347a1573cc2280107ed0d3060631c7bc4a6a3240aa8aab4c87f7c
+  - name: cp.icr.io/cp/cpd/aios-redis:5.5.0-ubi9-r152@sha256:ccab9affbf9525c70397e237756f77854d566fddf38ff38e2d6f1e10cb9aba2c
+  - name: cp.icr.io/cp/cpd/drift:5.4.4.2166@sha256:79c6ced4a855962a234b5500d76f6f50044b9157c2e3a3ff1931a8ca64e60371
+  - name: cp.icr.io/cp/cpd/explainability:5.4.4.2773@sha256:7e812dfc590f7b32eb46c3b9f054ea2c646692a6f65e99d6f551a22098c5f225
+  - name: cp.icr.io/cp/cpd/metrics-compute-manager:5.4.4.669@sha256:ad8d4fa2aba95b3ea957552a4c0c7750b88e2cf5d3c5d9e3aee486c5883a2b3a
+  - name: cp.icr.io/cp/cpd/model-operation-service-scheduling:5.4.4.570@sha256:1f893e81dcf8b8ce3e5cce45ff15a2124a6ae1870b1e3f3076aca45fe7faa00f
+  - name: cp.icr.io/cp/cpd/model-risk-management:5.4.4.2275@sha256:0274784f48be4931281a1603e1777fce1c854a8eedbf96c9bc92f75cf120ce00
+  - name: cp.icr.io/cp/cpd/wxgov-guardrails-manager:5.4.4.239@sha256:55f5a9bc57e34b8eb824148a39e86bd3202ac477d4c9e622f8335189c53d8096
+  - name: icr.io/cpopen/ibm-watson-openscale-operator-bundle:10.0.4-41@sha256:0ab5e4757104168b212a424d3e57798d311d4edb6c02e3f3b0fda4dcf4ad67b1
+  - name: icr.io/cpopen/ibm-watson-openscale-operator-catalog:10.0.4-41@sha256:adf05bf57d2adfaa80c02e3ae7cce6c121aac8e776fd26a4ea5781af3bf2de73
+  - name: icr.io/cpopen/ibm-watson-openscale-operator:10.0.4-41@sha256:673b6da7076ee5174fa59ba44fb277e6a8f65cc6e95269de3f9412476ad82535

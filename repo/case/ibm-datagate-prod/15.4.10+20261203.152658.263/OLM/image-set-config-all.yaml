@@ -1,0 +1,21 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/container-stunnel-init:v1.3.1-36-g7743fc89ab-datagate_15.4.x_stabilization-20261201161723@sha256:e88318e41bd0779f64da330b07ba702c29be2a2ada5a42af86dd5668462aa1aa
+  - name: cp.icr.io/cp/cpd/container-stunnel:v1.2.51-58-gee81bd2219-datagate_15.4.x_stabilization-20261201163337@sha256:8dd8d519dc9c82b18c8813cdf85decd60ffd55fd43a3c25812c59c3c94ef11f0
+  - name: cp.icr.io/cp/cpd/datagate-api:v5.0.5-80-gbee86a4b63-datagate_15.4.x_stabilization-20261202121747@sha256:8f6321bf5bc21a5e12a0fa82f2dea875e9e9920834e967583b97af3ee53adb01
+  - name: cp.icr.io/cp/cpd/datagate-apply:v5.1.1-54-g902cff0deb-datagate_15.4.x_stabilization-20261202133323@sha256:ed73553ff12f7fbaf9db2405b8d826481705bdb71aa0e860b07b67bf74d6950d
+  - name: cp.icr.io/cp/cpd/datagate-catalog:v3.30.7-57-g6a36e12f21-datagate_15.4.x_stabilization-20261203141009@sha256:1eef0b5cee940d99a81242b82aebf9789566d9624a4fbc0cc1b8f1762c324ba1
+  - name: cp.icr.io/cp/cpd/datagate-cdc-accessserver:v1.1.31-40-gfd8d485e3b-datagate_15.4.x_stabilization-20261201161039@sha256:8d2e3e16323e449d63195735d15360518afb84143c676e8f899d6299d0f5dc01
+  - name: cp.icr.io/cp/cpd/datagate-cdc-agent-watsonx:v3.0.19-43-g751bb9d073-datagate_15.4.x_stabilization-20261201161017@sha256:42ad2867f85de98a4f99a43bb5c014fec406b960f1b24b45230a406d9cb6c37b
+  - name: cp.icr.io/cp/cpd/datagate-cdc-api:v3.4.10-68-gcdafa9ad3c-datagate_15.4.x_stabilization-20261202133044@sha256:5fb8c89fa35e16c5437897e472cd3fa41db272dc213f8ac2d7a3a246f161165f
+  - name: cp.icr.io/cp/cpd/datagate-data-catalog-integration:v3.1.56-59-gafd054f75d-datagate_15.4.x_stabilization-20261202134301@sha256:b11df2787761cee377bc325f258aecb1991983d3a218f041b62bb4c6c127f072
+  - name: cp.icr.io/cp/cpd/datagate-db2z-api:v3.1.2-71-g2c529b26a7-datagate_15.4.x_stabilization-20261202133238@sha256:20959af9d43f6b5e3e041b001b7e27a60a8bfbb47f0d11d13719df809bf646bf
+  - name: cp.icr.io/cp/cpd/datagate-init:v1.4.17-36-g361969f758-datagate_15.4.x_stabilization-20261202143418@sha256:18fc7fc7f90d1c744958e7279aac5f4e3180f86ad1a62af2bb2ac79379c3b3dd
+  - name: cp.icr.io/cp/cpd/datagate-server:v6.0.3-57-gc373d411a8-datagate_15.4.x_stabilization-20261202132049@sha256:26e931f3e96b463bec21a4f0fb08e683cffa64859e016b7f62db97c8736f8013
+  - name: cp.icr.io/cp/cpd/datagate-tundra-lt-iceberg:v2.1.67-65-g060f59e996-datagate_15.4.x_stabilization-20261202102955@sha256:506f63bd95e61cb137db36558e1b4272bfcdb08ba0fe7cbd2480a2b8f47e16d7
+  - name: cp.icr.io/cp/cpd/datagate-ui:v2.8.4-40-gcb9bfbbdea-datagate_15.4.x_stabilization-20261202104611@sha256:08a64db3c885e6d4946e3e378d953485d1bca3443b86410e192f4b5034022aa7
+  - name: icr.io/cpopen/ibm-datagate-operator-bundle:v4.12.5-125-g95d52960f1-datagate_15.4.x_stabilization-20261203152658@sha256:141b0e61a01a2cb1e1583038f6caf3233c7f00d7e356770dfaefe156eb50f577
+  - name: icr.io/cpopen/ibm-datagate-operator-catalog:v4.12.5-125-g95d52960f1-datagate_15.4.x_stabilization-20261203152658@sha256:bfd40f49d6fbdfc2cc0c744d5b763294c4be4bcd7ec242132331114267c7b358
+  - name: icr.io/cpopen/ibm-datagate-operator:v4.12.5-125-g95d52960f1-datagate_15.4.x_stabilization-20261203152658@sha256:968a9ef982205ba54e4a6a8cd63e155ee33481c43f72c0467f2c1df13e429dbb

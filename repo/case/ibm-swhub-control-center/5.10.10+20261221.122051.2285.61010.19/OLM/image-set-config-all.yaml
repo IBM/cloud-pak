@@ -1,0 +1,50 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-cs-install-catalog@sha256:303924f9eaa2fc70415da86ba149857b2f6b84d277f69bc77a903961ace1d599
+    packages:
+    - name: ibm-common-service-operator
+      channels:
+      - name: v4.19
+    - name: ibm-namespace-scope-operator
+      channels:
+      - name: v4.3
+    - name: ibm-odlm
+      channels:
+      - name: v4.5
+    full: true
+  - catalog: icr.io/cpopen/ibm-iam-operator-catalog@sha256:22f87ed19a3ef4b9867fc70bb2d795f6fa2d3656b5b20865855ad9d28f4a9821
+    packages:
+    - name: ibm-commonui-operator-app
+      channels:
+      - name: v4.15
+    - name: ibm-iam-operator
+      channels:
+      - name: v4.18
+    full: true
+  - catalog: icr.io/cpopen/ibm-pg-operator-catalog@sha256:2b5ecb9513b75afa690f9a079ba4eca21fb22e72f0f2fef7ff0db10f2617a2c9
+    packages:
+    - name: ibm-pg-operator
+      channels:
+      - name: v28
+    full: true
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/olm-utils-premium-v4:5.4.0@sha256:1bb578ea4a387e80875352ab5e9ec3899e10cef3aefd0e0c3e0a84b07cbf4a7a
+  - name: icr.io/cpopen/common-service-operator:4.19.6@sha256:d78350306e76ef9a02f5b3d9c38f20648b392651b002a102b0e87b41e351057d
+  - name: icr.io/cpopen/cpfs/cpfs-oadp-plugins:latest@sha256:8b97f9456620a7ab9780a38be5c076c41748c970bc9972420c53f734bfe161a0
+  - name: icr.io/cpopen/cpfs/cpfs-utils:latest@sha256:66f7a271d542b42a20103337bf21516fdea576e53e05db3c102c1bafbcd682ac
+  - name: icr.io/cpopen/cpfs/ibm-im-db-migrator:4.18.5@sha256:85ba6b5b50f01294295152d944304e5e01fcb37012d1f7d232e6bb42e7ad4d92
+  - name: icr.io/cpopen/cpfs/must-gather:latest@sha256:50774c995f4dd490f59dd4e6b3b01082617bf99a70eee2d3a491a9ee392bfffa
+  - name: icr.io/cpopen/ibm-common-service-catalog:v4.19.6@sha256:e93928a3ae8f2dbb008df9aecd74b93ab9580300305dd73d15e48cb0bdd09c3d
+  - name: icr.io/cpopen/ibm-common-service-operator-bundle:4.19.6@sha256:e77f327f17ed04a6746d369c62c3364c58bf3f4e908af650cc78fa0f0462b4d1
+  - name: icr.io/cpopen/ibm-cs-install-catalog:cd-20261215-2339@sha256:303924f9eaa2fc70415da86ba149857b2f6b84d277f69bc77a903961ace1d599
+  - name: icr.io/cpopen/ibm-iam-operator-catalog:cd-20261215-1209@sha256:22f87ed19a3ef4b9867fc70bb2d795f6fa2d3656b5b20865855ad9d28f4a9821
+  - name: icr.io/cpopen/ibm-namespace-scope-operator-bundle:4.3.11@sha256:781c4acc3242a62c6eccb18f5a86bd21c826b1aa6c3ab18a7fba318f70fed112
+  - name: icr.io/cpopen/ibm-namespace-scope-operator:4.3.11@sha256:1a2c5bfcb47070dab2f9fc562d33a0e3aefd46b4c60dc2fab80e85bbe9491c3a
+  - name: icr.io/cpopen/ibm-pg-operator-catalog:v28.4.13@sha256:2b5ecb9513b75afa690f9a079ba4eca21fb22e72f0f2fef7ff0db10f2617a2c9
+  - name: icr.io/cpopen/ibm-software-hub-control-center-operator-bundle:6.10.10-19@sha256:1edc40cd696bc77943347ae6b6d2a82ee8d4cb74f057e582e8d1355d4e3ace8b
+  - name: icr.io/cpopen/ibm-software-hub-control-center-operator-catalog:6.10.10-19@sha256:c3c95cea96352045fd2f8a26f3fccbc22c564e06d9efe65db701b298be85a4b1
+  - name: icr.io/cpopen/ibm-software-hub-control-center-operator:6.10.10-19@sha256:acdb5de7f672e6688b07fd152d677bf2424b7d0d375be84ea84dc22c7fe7a2dd
+  - name: icr.io/cpopen/odlm:4.5.14@sha256:648450408e8ba08923112538a94e9ef3efc2958bbd2d7c4bdab1d171b9af92e9
+  - name: icr.io/cpopen/operand-deployment-lifecycle-manager-bundle:4.5.14@sha256:9238dfb31c297c27983ef73400f3a3cb05dc4d01fd2f690562e7a6a7f5324d48

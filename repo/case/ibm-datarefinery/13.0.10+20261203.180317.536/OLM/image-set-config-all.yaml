@@ -1,0 +1,8 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/shaper-server:5.4.0.714@sha256:0dc17e90c86a949e9bebfca340ddf132f2653b7d8b486179e8ec365ad2c9709d
+  - name: cp.icr.io/cp/cpd/wdp-dataprep:5.4.0.564@sha256:928d54ea8afc37952b32f8b50c08f91c3379d3951267135edfa2b0225e14cdf6
+  - name: cp.icr.io/cp/cpd/wdp-shaper:5.4.0.1023@sha256:e552771e351285bf4802bd55b510682fcc51fe848996255ae73c77ab6f59e549
+  - name: icr.io/cpopen/ibm-cpd-datarefinery-operator:13.0.10-536@sha256:5de7c4912e137b55734c483bd2b6431f16a42e23aced081765c1447a1fdd1b54

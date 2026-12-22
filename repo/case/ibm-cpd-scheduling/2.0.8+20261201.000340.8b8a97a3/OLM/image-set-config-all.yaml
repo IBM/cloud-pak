@@ -1,0 +1,16 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/ibm-cpd-scheduler-metrics:2.0.8-20261201.000100.bef19527@sha256:450f3f40308040f921cb82fecfc8363442403ece94d6dea71a98900f3b54c428
+  - name: cp.icr.io/cp/cpd/ibm-cpd-scheduler-mutate-webhook:2.0.8-20261201.000100.bef19527@sha256:d83f55f169e3ae434d30be8870fc8897ab853200949555ddc8bd8e562a84ad5f
+  - name: cp.icr.io/cp/cpd/ibm-cpd-scheduler-pjc:2.0.8-20261201.000125.8b3cce6@sha256:6c1306a23cb07352e697b478449ad285154709b5983bba6c9d734495741fd6c1
+  - name: cp.icr.io/cp/cpd/ibm-cpd-scheduler-spoke-resource-collector:2.0.8-20261201.000145.922f49c7@sha256:4f6e77084790c70b7f820eb5c9a580ebc62ddcae531486032127c86f76a279ac
+  - name: cp.icr.io/cp/cpd/ibm-cpd-scheduler-webhook:2.0.8-20261201.000100.bef19527@sha256:5e728e6c1a8df6891241fe1da43b24e2d6482dcb056f1a6e6fd49a8bae441fe7
+  - name: cp.icr.io/cp/cpd/ibm-cpd-scheduler:2.0.8-20261201.000125.8b3cce6@sha256:c3c3f4c3ed504735e502f087480a73f173ebe11938a681930e1236bcba50ea46
+  - name: cp.icr.io/cp/cpd/ibm-mcs-placement:2.0.8-20261201.000145.922f49c7-amd64@sha256:eeac000083cc13e07f0feb72b12faebf59c40f80f79c7dbddeeaf6a5b7bd64fe
+  - name: cp.icr.io/cp/cpd/ibm-mcs-storage:2.0.8-20261201.000145.922f49c7-amd64@sha256:aab1e31a34469268b6a1191b6eacb25ec2c85644570e5cc37d1d1ba828e8f075
+  - name: cp.icr.io/cp/cpd/ibm-mcs-work:2.0.8-20261201.000145.922f49c7-amd64@sha256:cbae31b8d69f1ffcae81a4600ad594af3078856fdb61c4bcae6d9a71598b33b3
+  - name: icr.io/cpopen/ibm-cpd-scheduler-operator-catalog:2.0.8-20261201.000340.8b8a97a3@sha256:0d03855c1f466ad1106c013bd0dacafd921b1d08a887e8b02b0b4ccce1f86635
+  - name: icr.io/cpopen/ibm-cpd-scheduling-operator-bundle:2.0.8-20261201.000340.8b8a97a3@sha256:0afec9684218c807f7d220c15f61407334d010797cee8db5d5e21fcf3bbacc42
+  - name: icr.io/cpopen/ibm-cpd-scheduling-operator:2.0.8-20261201.000340.8b8a97a3@sha256:f3311d5f8f79a435e2f4e69cdc06a1f72bd625c8f599e1cb84ea3dbad718b76d

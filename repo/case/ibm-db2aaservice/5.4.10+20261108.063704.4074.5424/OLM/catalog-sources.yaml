@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-db2aaservice-cp4d-operator-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-db2aaservice-5.4.10+20261108.063704.4074.5424
+  publisher: IBM
+  image: icr.io/cpopen/ibm-db2aaservice-cp4d-operator-catalog@sha256:4db411faeb6b92fc199926f8e81d8dd7ba4bf743dc6a7aff5ab4a8381009f7cc
+  sourceType: grpc

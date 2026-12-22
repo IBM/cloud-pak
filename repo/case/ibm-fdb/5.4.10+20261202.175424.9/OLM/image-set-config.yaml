@@ -1,0 +1,13 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/fdb-apple-foundationdb-sidecar:0.33.4@sha256:d87f7d3e419ad3d888558f09487dab0d9f029255bff53ac11ca726577cf62b4d
+  - name: cp.icr.io/cp/cpd/fdb-apple-foundationdb:0.33.4@sha256:be91b0b272306b26f4dd14ed39393a255673eab89f71c3cde48c00eaa71bce0a
+  - name: cp.icr.io/cp/cpd/fdb-ibm-backup-agent:0.33.4@sha256:12028fe9dae753d082a5887c8220fd94e590a4a87a53617a4e540b944bd94201
+  - name: cp.icr.io/cp/cpd/fdb-ibm-restore-agent:0.33.4@sha256:e516a86989146d49f345f5dc4207d62183585c0e1b2cf193b60db19e5bdd1042
+  - name: icr.io/cpopen/fdb-apple-operator-bundle:3.37.10@sha256:06048fe500cb20f3528434a01590a89b956d16358b519208c25fe38d30bbd6ad
+  - name: icr.io/cpopen/fdb-apple-operator:3.37.10@sha256:bef5f4a2c42f0ef5a5a99cf6735e9e9480966baa6f3e03300f5840f3e731371c
+  - name: icr.io/cpopen/fdb-ibm-operator-bundle:3.37.10@sha256:4c17bd83be3864fb7fdda8b61e7e2fb1013fcfeed4c37e0586321d993e7fa2b9
+  - name: icr.io/cpopen/fdb-ibm-operator:3.37.10@sha256:74bc5ae4e7f1e7e3498c2fc6c18db2f4a0bd63fb8dc107bc8493c251ce8a41c9
+  - name: icr.io/cpopen/fdb-operator-catalog:3.37.10@sha256:09311e2295c7be12dcff729cac1954276387d24fa3b9983670cf8e0f00aa7b8d

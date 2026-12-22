@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-cpd-ae-operator-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-analyticsengine-5.4.10+20261217.060903.3446
+  publisher: IBM
+  image: icr.io/cpopen/ibm-cpd-lh-spark-operator-catalog@sha256:9127a90eec879237e4b022f7a155c527e12ed3a31d5acda8faf575137b42b103
+  sourceType: grpc

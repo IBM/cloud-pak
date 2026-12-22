@@ -1,0 +1,16 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/manta-admin-gui:42.18.9@sha256:19ab33fc83c20239bdc882552c2af4b1bab7f51bccfabe642a549bbf56170660
+  - name: cp.icr.io/cp/cpd/manta-artemis:46.19.22@sha256:5a63d92a9dc9097ea40c7c90ae92f969f0ed66c5c3c0c6d4ae499c4fc8ed194b
+  - name: cp.icr.io/cp/cpd/manta-base-jre:43.3.92@sha256:06922c6f9687725b55712c29fd842ea05ab762f7963f7dcb0903a2f99ed9bdd7
+  - name: cp.icr.io/cp/cpd/manta-configuration-service:42.18.9@sha256:e16daaf2ec224aaa4793253b16906cb551c02377af2039817f40056e90ec7798
+  - name: cp.icr.io/cp/cpd/manta-dataflow:42.18.9@sha256:47cb4292379638b5ce20b6403a10ae2e2673a0b6a0961e2b21ab33fc6dc3ef47
+  - name: cp.icr.io/cp/cpd/manta-flow-agent:42.18.9@sha256:923c2f22293907e370cb39aa7f0f38c083814e4d6effb310d27946140311dc3e
+  - name: cp.icr.io/cp/cpd/manta-init-migrate-neo4j-5:42.18.9@sha256:c40a563d11569422c65b4616d724ad9ef62d28c17e18a3e08d44b385836c5a0c
+  - name: cp.icr.io/cp/cpd/manta-init-volumes-merge:42.18.9@sha256:d4167d6b6d6f29a3e3f4ef16cf3e0f319a0a7a1f18f30c83c42a8278c37c0bec
+  - name: cp.icr.io/cp/cpd/manta-open-manta-designer:44.30.4@sha256:9343bf6eb08e663c4c9ec0f1403a19389586bf8cc59e7bcc635317de590597de
+  - name: icr.io/cpopen/manta-adl-operator-bundle:v2.5.10304@sha256:857c378ca9517585f174ede09d4f8a8853cff81889d73e3306ed3764ede05d30
+  - name: icr.io/cpopen/manta-adl-operator-catalog:v2.5.10304@sha256:ee0ac4aa26e051e19b5a9e1e1b7ecff679bf240f1e97a7b1a1f9ef1a02790ae2
+  - name: icr.io/cpopen/manta-adl-operator:2.5.10304@sha256:4c3cbff74b4b1f3f16c51be0bf5868b22dc1b3d9adf984c4ead3dd7552d2b6d3

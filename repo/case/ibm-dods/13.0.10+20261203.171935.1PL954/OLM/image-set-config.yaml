@@ -1,0 +1,9 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/dd-cognitive:1.0-cp4d-v5.4-b1PL1488@sha256:89d887b7cc35a5ca0681ef8180cdd2c0cffb2c87f84f0a18885d1c0f7da0f497
+  - name: cp.icr.io/cp/cpd/dd-init:1.0-cp4d-v5.4-b1PL874@sha256:557fd05b80d631fde41b4936cd1a01ff12b7ac58d6e997c2a80a33fc694058f0
+  - name: cp.icr.io/cp/cpd/dd-scenario-api:1.0-cp4d-v5.4-b1PL2184@sha256:e7b5d789d26ae3d4e17eaa6a84bc6a7dda67a2edc361f2d6a1fba35ea1bcdb61
+  - name: cp.icr.io/cp/cpd/dd-scenario-ui:1.0-cp4d-v5.4-b1PL2810@sha256:bb0e52526ae592247831e2263b658c45fa3e8f70ae75568c6863204f6d750c68
+  - name: icr.io/cpopen/ibm-cpd-dods-operator:v13.0.10-20261203.171935-1PL954@sha256:95f724a9c4e225bca3eccf2c032d70ee9b5862ca52147782df856d744c2a1f34

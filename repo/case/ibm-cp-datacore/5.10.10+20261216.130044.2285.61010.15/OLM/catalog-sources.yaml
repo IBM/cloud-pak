@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: cpd-platform
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-cp-datacore-5.10.10+20261216.130044.2285.61010.15
+  publisher: IBM
+  image: icr.io/cpopen/ibm-cpd-platform-operator-catalog@sha256:2882781801c87d3e1eaa00d72ede0d4db5e4ace78c542a8473298547b3536c46
+  sourceType: grpc

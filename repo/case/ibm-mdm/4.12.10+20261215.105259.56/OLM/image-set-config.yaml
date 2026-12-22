@@ -1,0 +1,28 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/mdm-audit-rsyslog:2.0.112@sha256:f0cc745727bc8bb35fa211be91c5cb69c82e55b4cab31726b92b3e610924dbf9
+  - name: cp.icr.io/cp/cpd/mdm-boarding:0.34.51@sha256:8d794b6f87282ae06a8ae5e10fad5f051e1368612685a6964491481311bca731
+  - name: cp.icr.io/cp/cpd/mdm-config-ui:1.35.205@sha256:b568ed9d8fd598df02b45f16d582874c420820946c41b842e5065801402452bb
+  - name: cp.icr.io/cp/cpd/mdm-configuration:1.34.123@sha256:c3bb64d311517e6a63d6f08ab0653ffc25483cc345dfdedef34de009741a70b5
+  - name: cp.icr.io/cp/cpd/mdm-data-quality-maintenance-job:0.25.34@sha256:2b46a9cfef0763a42cea9ba95c6e83494c2d8481901088277f9d06a69ceed022
+  - name: cp.icr.io/cp/cpd/mdm-data-sample-data:0.5.119@sha256:83aa27d3f274e2384e8894621b0a2eed7f13e0709d92e4581948ff1d98926ce6
+  - name: cp.icr.io/cp/cpd/mdm-data-spark-driver:1.32.154@sha256:d0b850ba5c4abcd33084e4efbd9d003e5d77f026654b1b24a6eecccd5347eed9
+  - name: cp.icr.io/cp/cpd/mdm-data:1.34.398@sha256:336185bfc8baf162956a1e79d7536fdce037a50d274a55b58cb08f4bad07ea8e
+  - name: cp.icr.io/cp/cpd/mdm-em-ui:1.34.305@sha256:83c5a03bc7d51da51be86984f01824ead8922a502583b15f788a3ed0fec8561d
+  - name: cp.icr.io/cp/cpd/mdm-job:1.41.75@sha256:8b67ec12c156305ef6c150114ae3860a69112bad59d83112a8446397a2916e52
+  - name: cp.icr.io/cp/cpd/mdm-matching:1.34.269@sha256:99be6198d3a4d54d6926195593243695b647f3c5d4e587d4baed275e477a48a5
+  - name: cp.icr.io/cp/cpd/mdm-message-broker:1.0.121@sha256:dbe4b54b2d6a666d229c2bdf059b73c61858700eb271512fffdefffe8be4e860
+  - name: cp.icr.io/cp/cpd/mdm-migration:0.7.12@sha256:896bdfb6fbcd9d530e9fc57a3d82c53fd6bfd3795a88c184b9756a19a42ea143
+  - name: cp.icr.io/cp/cpd/mdm-model:1.34.189@sha256:7ab2743e74e0937b8e298ef6bbd90f138a30e097add2209e96fe962ac9777fc0
+  - name: cp.icr.io/cp/cpd/mdm-post-restore-job:1.28.29@sha256:c0495d473bcc393b50c4bc087d4bd91f587b85c46682914563c02198016e1de6
+  - name: cp.icr.io/cp/cpd/mdm-post-translations-job:4.5.18@sha256:abb9b5511f8db6ea16b9440a738b853dc7b1bfd77e0ea16aac1de668e2053377
+  - name: cp.icr.io/cp/cpd/mdm-shutdown-job:0.21.24@sha256:2e3a0ad5c9a63d101a4a995875db720993c8f5fa34044740fc94b36123ed163f
+  - name: cp.icr.io/cp/cpd/mdm-spark-job:1.34.39@sha256:692f7268a6246ab421975977f735a1c220416eb90136a748982f8385d3ef920f
+  - name: cp.icr.io/cp/cpd/mdm-spark-sample-job:1.34.39@sha256:a29f40447b3f6268c9da67ec28b7bc4e19f023ef47b6b4ed9be4606fda352eab
+  - name: cp.icr.io/cp/cpd/mdm-tuning-job:1.27.39@sha256:182364dd5602bdd33020479c80c3e4387376f49ce796e7cbce4888bb282fc0d7
+  - name: cp.icr.io/cp/cpd/mdmx-neo4j-migration-image:0.7.27@sha256:f4a4222a3801cccffa51b952765447d04a8c0ea987dff51593bc05d9f784ff66
+  - name: icr.io/cpopen/mdm-operator-bundle:4.12.111@sha256:c06e3f30d7ed532729a1b0265037f9fe8b31d2fc02e11d0344418b8614ad99b3
+  - name: icr.io/cpopen/mdm-operator-catalog:4.12.111@sha256:f90a8c1073840b9e111af05e375686a9f3724b5d640dc31fbbf0730b4febb0a7
+  - name: icr.io/cpopen/mdm-operator:4.12.111@sha256:85aaaa95195b4a09ca8dc618fd27994b3fe4d40012a0508a855ace3fc64149f5

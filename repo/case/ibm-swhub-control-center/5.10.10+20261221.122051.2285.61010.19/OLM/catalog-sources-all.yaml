@@ -1,0 +1,54 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-cs-iam-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-cs-iam-4.18.5
+  publisher: IBM
+  image: icr.io/cpopen/ibm-iam-operator-catalog@sha256:22f87ed19a3ef4b9867fc70bb2d795f6fa2d3656b5b20865855ad9d28f4a9821
+  sourceType: grpc
+---
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-cs-install-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-cs-install-4.19.6
+  publisher: IBM
+  image: icr.io/cpopen/ibm-cs-install-catalog@sha256:303924f9eaa2fc70415da86ba149857b2f6b84d277f69bc77a903961ace1d599
+  sourceType: grpc
+---
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-pg-operator-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-pg-operator-28.4.13
+  publisher: IBM
+  image: icr.io/cpopen/ibm-pg-operator-catalog@sha256:2b5ecb9513b75afa690f9a079ba4eca21fb22e72f0f2fef7ff0db10f2617a2c9
+  sourceType: grpc
+---
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-swhub-control-center-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-swhub-control-center-5.10.10+20261221.122051.2285.61010.19
+  publisher: IBM
+  image: icr.io/cpopen/ibm-software-hub-control-center-operator-catalog@sha256:c3c95cea96352045fd2f8a26f3fccbc22c564e06d9efe65db701b298be85a4b1
+  sourceType: grpc
+---
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: opencloud-operators
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-cp-common-services-4.19.6
+  publisher: IBM
+  image: icr.io/cpopen/ibm-common-service-catalog@sha256:e93928a3ae8f2dbb008df9aecd74b93ab9580300305dd73d15e48cb0bdd09c3d
+  sourceType: grpc

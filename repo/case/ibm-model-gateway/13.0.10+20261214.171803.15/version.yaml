@@ -1,0 +1,50 @@
+apiVersion: v1
+case:
+  appVersion: 13.0.10
+  catalogs:
+    analytics: {}
+    dataScience: {}
+  certifications:
+    ibmccscp: {}
+  classifications:
+    commercial: {}
+  description: Centralized gateway service providing unified access to multiple AI
+    model providers with enterprise-grade features
+  displayDescription: Enterprise AI model gateway with multi-provider support, load
+    balancing, and rate limiting
+  displayName: Gateway
+  icons: []
+  licenses:
+    watsonxai-license:
+      mediaType: text/plain; charset=utf-8
+      metadata:
+        displayDescription: IBM watsonx.ai License
+        displayName: IBM watsonx.ai License
+      ref: watsonx-ai-v2-4-0-license-update.txt
+    watsonxai-non-ibm-license:
+      mediaType: text/plain; charset=utf-8
+      metadata:
+        displayDescription: Separately Licensed code for IBM watsonx.ai
+        displayName: Separately Licensed code
+      ref: non_ibm_license-for-Models-in-watsonx-ai-v2-4-0.txt
+  metadata:
+    cpairgap_ibm_com:
+      relatedImages: true
+  name: ibm-model-gateway
+  organization: IBM
+  schemaversion: 1
+  specVersion: 1.0.0
+  supports:
+    architectures:
+      amd64: {}
+      ppc64le: {}
+      s390x: {}
+    k8sDistros:
+      rhocp4: {}
+    managedPlatforms:
+      ibm: {}
+      redhat: {}
+  version: 13.0.10+20261214.171803.15
+  webPage: https://www.ibm.com
+created: 2026-12-22T05:44:37.48426305+0000
+digest: sha256:5c17a3ea8c05a1ce0ab387a9fe6c132f87ec3dd03922e0a4976bdda6379b3724

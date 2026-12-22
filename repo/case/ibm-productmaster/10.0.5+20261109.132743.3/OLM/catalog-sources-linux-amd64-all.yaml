@@ -1,0 +1,13 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-productmaster-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-productmaster-10.0.5+20261109.132743.3-linux-amd64
+  publisher: IBM
+  image: icr.io/cpopen/ibm-cpd-productmaster-operator-catalog@sha256:d77fb7f457de07b5bce177f336b0e34e41c9657bf2c450f2348ea17f7def2440
+  sourceType: grpc
+  grpcPodConfig:
+    nodeSelector:
+      kubernetes.io/arch: amd64

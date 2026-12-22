@@ -1,0 +1,15 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/br-orchestration-operator-catalog@sha256:5db86e7f6a0c47ffbc092b615a34c584f8ab5fa0ad937f24c932f645f7fabc7d
+    packages:
+    - name: br-orchestration-operator
+      channels:
+      - name: alpha
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/br-orchestration-operator-catalog:5.4.10@sha256:5db86e7f6a0c47ffbc092b615a34c584f8ab5fa0ad937f24c932f645f7fabc7d
+  - name: icr.io/cpopen/cpd/cpdbr-api:5.4.0.10@sha256:884dd7093b30b7b8325393fe0443a2ed5a84786a82e3987a0f81563e62f80583
+  - name: icr.io/cpopen/cpd/cpdbr-oadp:5.4.0.10@sha256:2a93333b54f17effd8b32d9d5869199caead9242dfbfda8af1500f1a1c1bb485
+  - name: icr.io/cpopen/cpfs/cpdbr-hook-utils:5.4.0.10@sha256:2dd318f943fa86bbabba2e666aa832650bf6bfebfb2488985b7bb254a0c5402f

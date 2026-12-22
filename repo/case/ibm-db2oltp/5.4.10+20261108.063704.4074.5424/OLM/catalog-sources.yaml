@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-db2oltp-cp4d-operator-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-db2oltp-5.4.10+20261108.063704.4074.5424
+  publisher: IBM
+  image: icr.io/cpopen/ibm-db2oltp-cp4d-operator-catalog@sha256:49b95a5c2248bc98636b106d2209dcfa5360858e81142b2c3f719df1828e32ed
+  sourceType: grpc

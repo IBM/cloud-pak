@@ -1,0 +1,7 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/watsonx-chat-app:5.4.0.680@sha256:d3b6bcaf887bcbe9935ebc5574c7729039df4cc7f54e1a5057b3438e56d6e7ff
+  - name: cp.icr.io/cp/cpd/wx-post-upgrade-job:5.4.0.93@sha256:3e34f41a66f510468a017e3c581c44546003070da2af276c194e4a734ca651f3
+  - name: icr.io/cpopen/ibm-cpd-watsonx-ai-operator:13.0.10-20261203.190026@sha256:83154cc2786e646dbd6a959695e692c25bddef49f0fbd31c9bca1b706f5c878f

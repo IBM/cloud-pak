@@ -1,0 +1,11 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/cpd/dp-api:5.4.6013-2@sha256:fcda2f6e9d671cf94e7e485e468a6a011f30a73e4fca060ab586f6cc39dafc0a
+  - name: cp.icr.io/cp/cpd/dp-privacyprocessor:5.4.6004-2@sha256:31a64572a430c97bb5b7789916d95f261e6ade3c41881065fd0122a66a1ba477
+  - name: cp.icr.io/cp/cpd/dp-subset:5.4.6004-2@sha256:df41ee1b2122699a2b023c16e151d64c1a82ecb56c3d1dfc25750865f29289ce
+  - name: cp.icr.io/cp/cpd/dp-ui:5.4.6014-2@sha256:149b61e8a78fbbdafac639c2434f3171058796f47bae1bab793fad1c310298ef
+  - name: icr.io/cpopen/ibm-cpd-dp-operator-bundle:v12.0.8113@sha256:a1778aa7d2f3c552feaa98f4a2c39790eca3bc682959517d678bdf5932bf11a5
+  - name: icr.io/cpopen/ibm-cpd-dp-operator-catalog:v12.0.8113@sha256:7d30eabdbb8dba6a9b969ee8e08cca70e819be9f0e8168fdde8d66d5aa193d46
+  - name: icr.io/cpopen/ibm-cpd-dp-operator:v12.0.8113@sha256:f42e76467d35d75b6bd7b1dfd54427366534a81c34841510621fcc909f7d1b9e
