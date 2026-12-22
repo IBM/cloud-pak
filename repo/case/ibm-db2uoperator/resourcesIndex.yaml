@@ -2309,6 +2309,7 @@ containerImages:
   - 7.7.3+20261012.155106.21621
   - 7.7.4+20261211.044957.21944
   - 7.8.0+20261023.072848.21690
+  - 7.8.1+20261218.110813.21971
   category: catalog
   digest: sha256:41bc20f8c83fedc61ff257190c1618146dc4bd9ddc706e107092d30811d2d50c
   image: cpopen/ibm-db2uoperator-catalog
@@ -2329,6 +2330,7 @@ containerImages:
   - 7.7.3+20261012.155106.21621
   - 7.7.4+20261211.044957.21944
   - 7.8.0+20261023.072848.21690
+  - 7.8.1+20261218.110813.21971
   category: catalog
   digest: sha256:c3c479cf86656ba308c4cf8830a15fcb65b59b9c76eda29e0d6e20a349bb93a3
   image: cpopen/ibm-db2uoperator-catalog
@@ -2349,6 +2351,7 @@ containerImages:
   - 7.7.3+20261012.155106.21621
   - 7.7.4+20261211.044957.21944
   - 7.8.0+20261023.072848.21690
+  - 7.8.1+20261218.110813.21971
   category: catalog
   digest: sha256:3824a8c78abdca50d5c9cd5c3feb625c9afa3861751992e27c2ed3269a3de2f4
   image: cpopen/ibm-db2uoperator-catalog
@@ -2369,6 +2372,7 @@ containerImages:
   - 7.7.3+20261012.155106.21621
   - 7.7.4+20261211.044957.21944
   - 7.8.0+20261023.072848.21690
+  - 7.8.1+20261218.110813.21971
   category: catalog
   digest: sha256:f3596edf224621175b5739cf36d7e9b53179816191f9a4123064aedb57e642e9
   image: cpopen/ibm-db2uoperator-catalog
@@ -3635,3 +3639,41 @@ containerImages:
   platform:
     imagetype: manifestList
   tag: 21803-dev
+- caseVersions:
+  - 7.8.1+20261218.110813.21971
+  category: catalog
+  digest: sha256:bf7aac37156da01519c5fd19aff44b95ca3ea3e540981f7abb978c37c6b90a97
+  image: cpopen/ibm-db2uoperator-catalog
+  platform:
+    architecture: s390x
+    imagetype: manifestList
+    os: linux
+  tag: 21971-dev-s390x
+- caseVersions:
+  - 7.8.1+20261218.110813.21971
+  category: catalog
+  digest: sha256:a7643dd82f022b0907121960e55289eefe469badf0fb1ea23fc4ead884f27e7b
+  image: cpopen/ibm-db2uoperator-catalog
+  platform:
+    architecture: ppc64le
+    imagetype: manifestList
+    os: linux
+  tag: 21971-dev-ppc64le
+- caseVersions:
+  - 7.8.1+20261218.110813.21971
+  category: catalog
+  digest: sha256:ce840030eb9e8fc533ea7fd5d3fa805a959351dcb1dc76b38b7d6f0295d3d470
+  image: cpopen/ibm-db2uoperator-catalog
+  platform:
+    architecture: amd64
+    imagetype: manifestList
+    os: linux
+  tag: 21971-dev-amd64
+- caseVersions:
+  - 7.8.1+20261218.110813.21971
+  category: catalog
+  digest: sha256:ccd408b7dcf8914a5ab7ff8255d39a7813e6c10bd0434597a491983c34f80010
+  image: cpopen/ibm-db2uoperator-catalog
+  platform:
+    imagetype: manifestList
+  tag: 21971-dev
