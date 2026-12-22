@@ -1,0 +1,7 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/ibm-pem/pem:6.2.4.8_standard@sha256:5fb1692ba26a69460fd8d96c08451ba44d98f86c6da8eb27fc02b9e32fdd026a
+  - name: cp.icr.io/cp/ibm-pem/pem_cm:6.2.4.8@sha256:5a17d823c0f938af1add820fb0f09e5247413468d41cbfbb17d00dd42dbfaf75
+  - name: cp.icr.io/cp/opencontent-common-utils:1.1.67@sha256:80c8b0c8cd51aaa95f366ced837808695d96eae327f24637b0f9c198e1353835
