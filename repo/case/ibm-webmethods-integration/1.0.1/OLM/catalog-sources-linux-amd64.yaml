@@ -1,0 +1,13 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-webmethods-integration-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-webmethods-integration-1.0.1-linux-amd64
+  publisher: IBM
+  image: icr.io/cpopen/ibm-webmethods-integration-catalog@sha256:5338b3d510f53c419617aa1f719de957dd5190bfe52bb073ed0e320df866a93c
+  sourceType: grpc
+  grpcPodConfig:
+    nodeSelector:
+      kubernetes.io/arch: amd64
