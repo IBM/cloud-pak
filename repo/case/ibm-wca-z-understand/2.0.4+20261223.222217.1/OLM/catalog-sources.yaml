@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-wca-z-understand-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-wca-z-understand-2.0.4+20261223.222217.1
+  publisher: IBM
+  image: icr.io/cpopen/ibm-wca-z-understand-operator-catalog@sha256:8e6c641360c8ed7ca27cf4caea6126f64dd99c28e9a744c83b5637e9e758d6d6
+  sourceType: grpc
