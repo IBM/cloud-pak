@@ -1,0 +1,44 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/df/cephcsi-rhel9:v4.21.20-1@sha256:444f821c4dc9babbf19024fd15ef681c5626852008215360a6097d1c3f31f84c
+  - name: cp.icr.io/cp/df/devicefinder-rhel9:v4.21.20-1@sha256:3ac7dd6c05f252247f817171b3f2699fa5817c32ba3802f62e2b4a67e1e6a8c3
+  - name: cp.icr.io/cp/df/mcg-core-rhel9:v4.21.20-1@sha256:fb874599bcdbe245e85932e87eadb87c99c9abff85e3fb2e66faaa8b21e617ec
+  - name: cp.icr.io/cp/df/ocs-client-console-rhel9:v4.21.20-1@sha256:3bbd65114ac18488d4d317a35be9f64e44c314c4b27c891172699f5e824bc8f5
+  - name: cp.icr.io/cp/df/ocs-metrics-exporter-rhel9:v4.21.20-1@sha256:6c29455d4729830ec5f9b2bce9828cfaff1cef7b8e55d4d318b076b64c9f7cd7
+  - name: cp.icr.io/cp/df/odf-blackbox-exporter-rhel9:v4.21.20-1@sha256:e1ee1a1dfaee629eddc1a290e022fab2a176079b778d280bed13e036bd4255bc
+  - name: cp.icr.io/cp/df/odf-console-rhel9:v4.21.20-1@sha256:ce1291c138ba82cd630dba7a40559667d626f84ff500cdbced577c6b16874c79
+  - name: cp.icr.io/cp/df/odf-cosi-sidecar-rhel9:v4.21.20-1@sha256:4773cac1ca967f2cfafc468390af227f795301ea9af559a42f2766926cf7d32b
+  - name: cp.icr.io/cp/df/odf-csi-addons-sidecar-rhel9:v4.21.20-1@sha256:86f62bf33e94b8728e132d968e21c3d273108a515084c86aa77288faaa62d99e
+  - name: cp.icr.io/cp/df/odf-external-snapshotter-sidecar-rhel9:v4.21.20-1@sha256:0115338f4866ed6105a8af93becb622f0597359f3db0b000afa32cd4787284b6
+  - name: cp.icr.io/cp/df/odf-lightspeed-rag-content-rhel9:v4.21.20-1@sha256:90b0364d23541d2b082b9975aed7fec4a104b75b5d6c80a26a5951956b5837b5
+  - name: cp.icr.io/cp/df/odf-multicluster-console-rhel9:v4.21.20-1@sha256:496fe343fc6c4a2f0760d665f8bc23d6e085e0b8e8f99ae96654dd5d7a9cca02
+  - name: icr.io/cpopen/cephcsi-operator-bundle:v4.21.20-1@sha256:216b3a9ffe02b4025e4cf099dc19849f2b13f584daf9a888749f80eba4a388a1
+  - name: icr.io/cpopen/cephcsi-operator:v4.21.20-1@sha256:9033a45a9db47b2bbf0a73605ecf4fd129ef6742f6202f432ff87dbdf0a4926a
+  - name: icr.io/cpopen/cnsa-dependencies-operator-bundle:v4.21.20-1@sha256:92839d909afe2880cadd337c8ab6c319c332a12e5d5f20d7f80d7246df650e7c
+  - name: icr.io/cpopen/isf-data-foundation-catalog:v4.21.20-1@sha256:f4ea97c38f817c1c72b67d98d0d0d505d7e5fb30543119da70e1657994c89efb
+  - name: icr.io/cpopen/mcg-operator-bundle:v4.21.20-1@sha256:00a8307f7c7a243128eaa30369ab07cbaafec7b10f109052d2daa3eb9f34e3b4
+  - name: icr.io/cpopen/mcg-operator:v4.21.20-1@sha256:4e53410529c5bbd265403b209a82f02410f1499be8894096d7fdb17a24238f44
+  - name: icr.io/cpopen/ocs-client-operator-bundle:v4.21.20-1@sha256:19939f850b8314301420f81ff8ed729dab681f26e4bfbcedaea033657024b15c
+  - name: icr.io/cpopen/ocs-client-operator:v4.21.20-1@sha256:6c002e712635d3e0542a91cf5d3cec4115d070e95f14bff90bf60f34087f95bf
+  - name: icr.io/cpopen/ocs-operator-bundle:v4.21.20-1@sha256:5dc50596e786e6131c80e84193cfe2800fa4e6d87e737fb75953d12d23848a14
+  - name: icr.io/cpopen/ocs-operator:v4.21.20-1@sha256:a9dc54ebe48e6e9362a467d1c4af8f4dc51e2db105f1f6927e4e42820befb18f
+  - name: icr.io/cpopen/odf-cloudnative-pg-operator:v4.21.20-1@sha256:23c268c84a1decab3579281fcef7619f1d68ea24fdb0ccc7797e842507b12147
+  - name: icr.io/cpopen/odf-csi-addons-operator-bundle:v4.21.20-1@sha256:3497afed043a4efccfb0c31e71158d342857b532f3307f74673153df92179630
+  - name: icr.io/cpopen/odf-csi-addons-operator:v4.21.20-1@sha256:5df6d83b5b410e935523fc7b713f705f8c4dae5cb9501f139cb5b21704a56299
+  - name: icr.io/cpopen/odf-dependencies-operator-bundle:v4.21.20-1@sha256:9c2cb33a3af3c8531f88ff532fa47fd845d52c9b961cfb7c6e7bf590c3a7be47
+  - name: icr.io/cpopen/odf-external-snapshotter-operator-bundle:v4.21.20-1@sha256:94a1a4a54bbea6216e9990c078a0b9ff9afb56e1b9889c5434b83b5fe677844e
+  - name: icr.io/cpopen/odf-external-snapshotter-operator:v4.21.20-1@sha256:9cd9a5fd8b1265a6cea34a4f6e6bddedfc92916b59637df6071effd8ff6093aa
+  - name: icr.io/cpopen/odf-multicluster-operator-bundle:v4.21.20-1@sha256:690d90bd288374a8c301e3415ecd53db2598c4ced2cd6a8110282f41408a0a86
+  - name: icr.io/cpopen/odf-multicluster-operator:v4.21.20-1@sha256:a025645d669286c797897f8ac4abfd5e78794e7d3a403a80a714eb03c99f71ea
+  - name: icr.io/cpopen/odf-must-gather:v4.21.20-1@sha256:f00cfe188c9ca9f1f693d872f4e603405e0f5cfd1e7c251965627b686fcf4980
+  - name: icr.io/cpopen/odf-operator-bundle:v4.21.20-1@sha256:9df1215f6886e0404c14b8a51e04b3d1a4ad5e61cc5c78203cc3a10690199c45
+  - name: icr.io/cpopen/odf-operator:v4.21.20-1@sha256:40044055c3b25a0c1f80227a78d38d1be47d233e399dcb8077e28bfcab0af4e9
+  - name: icr.io/cpopen/odf-prometheus-operator-bundle:v4.21.20-1@sha256:6b96910ebe8abf0938270d90d946ddf24b0be99ee78c1287828ab924752f355d
+  - name: icr.io/cpopen/odr-cluster-operator-bundle:v4.21.20-1@sha256:7a5a736aecd81a756a016d9a47b3bf80f7273a96b5e57b2c1e6b4caba3013fcf
+  - name: icr.io/cpopen/odr-hub-operator-bundle:v4.21.20-1@sha256:6848f89a12da2937495210110637959e05adadaf1e5539cd1cc424b345adb652
+  - name: icr.io/cpopen/odr-operator:v4.21.20-1@sha256:7840c38daeba6d336d7311a35af2322ae20a8c7f81f2dc8306640a9e34fb0241
+  - name: icr.io/cpopen/odr-recipe-operator-bundle:v4.21.20-1@sha256:950f9e3a625805c3a021be818ba80ce3dc2633f559bc9d24f0cbba7991ab2091
+  - name: icr.io/cpopen/rook-ceph-operator-bundle:v4.21.20-1@sha256:dbbc5df180aa1acd6feae6f37eb2a0bb62f523d237eaa7b37097708de6d3cc5e
+  - name: icr.io/cpopen/rook-ceph-operator:v4.21.20-1@sha256:0514010b4d0bdead7bb5ff8aa8dd34b2dc96097a683e37c5d66fdeb722ced4d6
