@@ -1,0 +1,22 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/visualinspection/vision-dataset-feature:1.1.105@sha256:a4a0c5336fb563fc67c110dfb3299ca60419ec318c05fff3ba6e22aa481969f0
+  - name: cp.icr.io/cp/visualinspection/vision-dataset-summarization:1.1.103@sha256:90132570bb215d6475483a89d7a81b62d1a4d1de3dc2ff0dec76cdec5423dea0
+  - name: cp.icr.io/cp/visualinspection/vision-dlm-policy:2.1.112@sha256:b87d8b37a3bdd32b34ff76cd43b86411f27e49ce966a7dbdb3778524f7e59be8
+  - name: cp.icr.io/cp/visualinspection/vision-dnn-service:9.5.59@sha256:d7176d696eacaf8894e657a9520ec08447759f76e84c9a197095146ca58a0e6a
+  - name: cp.icr.io/cp/visualinspection/vision-edge-dle:9.5.62@sha256:b67ae0e162e923de8740e364d8b38cba0235531efc474dce759fbfaa7ee286d6
+  - name: cp.icr.io/cp/visualinspection/vision-edge-manager:1.0.105@sha256:fe4646f3ec0558148bc37bc7f4ec8fc3eeae7ad3c95280f2a71bda2c8a9a9611
+  - name: cp.icr.io/cp/visualinspection/vision-model-conversion:8.8.82@sha256:c1b6b3dd07b3be6e37d7a60dbe32ca13b08fe4054914d574397ba17fd1c3a993
+  - name: cp.icr.io/cp/visualinspection/vision-models:8.5.143@sha256:cf9601c81f0d8b8669d83c632f6aa4baf55b35c8dec804de65c648132b02fc0f
+  - name: cp.icr.io/cp/visualinspection/vision-preprocessing:8.11.129@sha256:45f913d683fce4c843df0636645ac18d57f787fb641fd3adbcbacd0a76d0ae21
+  - name: cp.icr.io/cp/visualinspection/vision-service:9.12.137@sha256:9682edeb7ca84d3c89371e7881eade4eb1429bb47537d00d59e7df99392fbd47
+  - name: cp.icr.io/cp/visualinspection/vision-taskanaly:8.6.138@sha256:7e02112143f5be7045438738dec6aa7b04ba30cbed8823244a2da6a77608f91b
+  - name: cp.icr.io/cp/visualinspection/vision-ui:9.5.118@sha256:b64849d0dfb3d5d1b349b54fe647c98f203b838364dbc804cafafa1954cf1039
+  - name: cp.icr.io/cp/visualinspection/vision-usage-reporter:1.4.128@sha256:1d800d9006f227081711ee41b173540f548451932d6c32a514268a07bb181cd3
+  - name: cp.icr.io/cp/visualinspection/vision-useragent:8.7.97@sha256:bd090e8dc99bd7964197bc7f4019324795eec6f0aba7c66b4268ffb5525888f3
+  - name: cp.icr.io/cp/visualinspection/vision-video-microservice:9.1.140@sha256:a9e05f4f3263a9a87dd972a491ab3dc0bb18cb75e12e1d3ee326ee9a75c2a73e
+  - name: icr.io/cpopen/ibm-mas-visualinspection-operator-bundle:9.0.27@sha256:4a4bb288b0fbe6d2a9c3c6083a0f918560e07d877bef1424328f2ea728ebbc09
+  - name: icr.io/cpopen/ibm-mas-visualinspection:9.0.27@sha256:532e8f5932d417ef77e2b5e9d7b5fb168d8e49fe2ab5bd017d977fb80be0a4ba
+  - name: registry.access.redhat.com/ubi9-minimal:9.9-1797412463@sha256:2a316035c5555b17bf7f45053e49a13ce922e51cbf38ffb9e9853ecef14ec982

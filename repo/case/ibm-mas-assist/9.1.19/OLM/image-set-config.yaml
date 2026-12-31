@@ -1,0 +1,18 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/assist/ema-admin-console:2.15.28@sha256:d1abf344ee8184b51a94a7d8075d2a15c5b5befb002cf1cb5b1b355d286e0fc0
+  - name: cp.icr.io/cp/assist/ema-api:2.49.52@sha256:5b34db1e639c3a0efcd947b746811d97e0072b946420fa2fa0291ccd95d9e0e0
+  - name: cp.icr.io/cp/assist/ema-common-util:2.1.56-amd64@sha256:5d733eb6abe0f55c6798a16b290caed982ee422376bba71ef4743e30543158d0
+  - name: cp.icr.io/cp/assist/ema-haproxy:2.1.56-amd64@sha256:8f4b0697ceeb5b015cb7c13777c35e085c00bc520770e3db3bd4e3ac8c675276
+  - name: cp.icr.io/cp/assist/ema-monitor:2.2.42@sha256:d111ac75a8b8c8ab458d619ebc6d789de166e462a792a298ed4a163ca9419488
+  - name: cp.icr.io/cp/assist/ema-multi-tenant:2.19.50@sha256:4ee943290e1fc39cd174770a9f9497b29ae1353769d970343a83d3a2e30e5370
+  - name: cp.icr.io/cp/assist/ema-pg-cronjob:2.1.47@sha256:197410b7da9c97223db936c3c3e9b39f4ee86fa20c44d5afd7057bcb62c2e5c9
+  - name: cp.icr.io/cp/assist/ema-redis:2.1.56-amd64@sha256:91ec9277e666bbfb54491fdf2fe4f725dce50a8ac190ad11b599e7cb6b4f39fb
+  - name: cp.icr.io/cp/assist/ema-studio:2.12.33@sha256:1faffef1aff6efb693eebb06afff848e58ef37176178192a13ddfc91ee173bd6
+  - name: cp.icr.io/cp/assist/ema-technician:2.14.56@sha256:b57c2b4f90f58a31a1c72639a9b175df61475352ad5ecb284727334055ff220c
+  - name: cp.icr.io/cp/assist/ibm-mas-assist-primary-entity:9.1.19@sha256:f150f57f7f377cfc6ed3472fad2e18cb97c82486a0d22638eea27e54d17d5328
+  - name: cp.icr.io/cp/assist/ibm-mas-assist-ws:9.1.19@sha256:324d215f7527ae1f52ecaa3cb416572a32b38af98f87bbd167807492c9d1aad1
+  - name: icr.io/cpopen/ibm-mas-assist-operator-bundle:9.1.19@sha256:fdf3bf7323ca30f8656424343706e4c7d2481ae8b1701b8da3284f02be2bbecf
+  - name: icr.io/cpopen/ibm-mas-assist:9.1.19@sha256:929127b1114c8bd0ab4c9d3ff692219be3e1a319a8c9ea0bad1192b63287bc12

@@ -1,0 +1,39 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/aibroker/aibroker:2.0.10@sha256:305729f69faa471807eddc18b55043c692f4196d319ee9dd3cc287c93bbe02c8
+  - name: cp.icr.io/cp/aibroker/controller:2.1.10@sha256:f7a410d7943c9718dfefa23c39667f40df924562e5d395ac3197446794702007
+  - name: cp.icr.io/cp/aibroker/maximo-docsearch-predictor:1.0.10@sha256:42c3a57f8094eb199c048e28d52449473baa21c1de5bccb8bb67947a5c2bdca7
+  - name: cp.icr.io/cp/aibroker/maximo-fieldextractor-predictor:1.0.5@sha256:a6191cf0faf77c4a4dfbe04413300a4f972d3c6cf15f40f4f06d965f31e3aa53
+  - name: cp.icr.io/cp/aibroker/maximo-fieldextractor-predictor:1.0.6@sha256:3edefa4f18a9245ffae373bb12b2cdfead3ae7da0a477343b96ef2c4688a0348
+  - name: cp.icr.io/cp/aibroker/maximo-fmea-predictor:1.0.12@sha256:484538d4b6bc31e025621ded9e93ec0973938973f9bf1bf7a2f297a2d94f46da
+  - name: cp.icr.io/cp/aibroker/maximo-fmea-predictor:1.3.7@sha256:4a4b5c811b20786648f518906090c44b5e8c851dbaebe5caa5b074445d65192b
+  - name: cp.icr.io/cp/aibroker/maximo-insights-predictor:1.3.7@sha256:2c8ec4f8c53c45f8f11e3c802fe8caae6bcd10597690ae34e6cd95054ea39b1b
+  - name: cp.icr.io/cp/aibroker/maximo-mcc-predictor:1.1.14@sha256:08d828bb5e1704bfabe675f0192402e8e8d26358ec6e8f02efc2168f7b8a3362
+  - name: cp.icr.io/cp/aibroker/maximo-mcc-predictor:1.1.15@sha256:02861ae327a72c16c4a34c7f0f8a9788d56552c4bf4409883431d3cefbf597a9
+  - name: cp.icr.io/cp/aibroker/maximo-mcc-predictor:1.7.5@sha256:6249c03dc42d8cd820967b7429b812ede2caeab3f1fc9283de3edc7661a6c35e
+  - name: cp.icr.io/cp/aibroker/maximo-mcc-predictor:1.7.6@sha256:0269108f3d4007f14c569fe7ccf322ab7d34b15401f73a74cc11ff7480a8476f
+  - name: cp.icr.io/cp/aibroker/maximo-mcc-train:1.1.14@sha256:627ca6f0bd6d4855556985b1051745d77ed206dd367e7a09c900b6a8851d1895
+  - name: cp.icr.io/cp/aibroker/maximo-mcc-train:1.1.15@sha256:103a1dbe934ef9d3c31764443076bbe279e8dd2c2199331b77073baaa51692a9
+  - name: cp.icr.io/cp/aibroker/maximo-mcc-train:1.7.5@sha256:16462b40a4c0c1670edc4869b91a0ea06943c52983e470c16167f0e6bcdcb591
+  - name: cp.icr.io/cp/aibroker/maximo-mcc-train:1.7.6@sha256:c680f95ee1b1614c6e857bcf9b5d54e709c9bc093909eeaedf0c6cf697931556
+  - name: cp.icr.io/cp/aibroker/maximo-nl2oslc-predictor:1.0.16@sha256:409a76bbcbb5fd933e633eb8b688794d11173471bef7244eac755e58f9fdda73
+  - name: cp.icr.io/cp/aibroker/maximo-nl2oslc-predictor:1.4.7@sha256:cd56a4bef942403e61b1c58bc85f6bc3b2c60c0a66edb91ab69ca3e1056473a1
+  - name: cp.icr.io/cp/aibroker/maximo-pcc-predictor:1.2.15@sha256:04831f19c9d7e3b9dddb1e16e34acf28089aa36dacb2902ea4fd896400068edb
+  - name: cp.icr.io/cp/aibroker/maximo-pcc-predictor:1.2.16@sha256:71357cad612872d40d722f557e87a911eb11e6cd2a625339e1faf0b4b80c94fb
+  - name: cp.icr.io/cp/aibroker/maximo-pcc-predictor:1.8.6@sha256:2e067bfaa118ae3ddf09f7f124e528ed7807752f7768d77991182ae746a3df47
+  - name: cp.icr.io/cp/aibroker/maximo-pcc-predictor:1.8.7@sha256:7b361809dfb8d434600436be808f4305bf31e546580a3b3464990e88a607f626
+  - name: cp.icr.io/cp/aibroker/maximo-pcc-train:1.2.15@sha256:3c8b39b666a144f778e24a93069331ca0cc38ea128a14e0ed5371fe8011abc41
+  - name: cp.icr.io/cp/aibroker/maximo-pcc-train:1.2.16@sha256:f9a8f4c2f28df048bab316bc6a2bb6fa072aeee54533290395ea21ea5452d90b
+  - name: cp.icr.io/cp/aibroker/maximo-pcc-train:1.8.6@sha256:8ff294869932c9076c75db586194a1ef68165ea3c1033358895e69f2959d42a1
+  - name: cp.icr.io/cp/aibroker/maximo-pcc-train:1.8.7@sha256:2df1e795c81d60019915ce317a28894055fd4643405174725433047fbaff38b6
+  - name: cp.icr.io/cp/aibroker/maximo-similarity-predictor:1.1.5@sha256:bd1bbfdc1a377aacc7c63540b9dfbbed871a1de152ab6a9148baf211f80efa6d
+  - name: cp.icr.io/cp/aibroker/maximo-similarity-train:1.1.5@sha256:a0f21afd9b2f9b3dc7b14a11977644d4426f45990a917ebacd873c9ea76d815c
+  - name: cp.icr.io/cp/aibroker/maximo-smartcleanse-predictor:1.0.5@sha256:0714b2493c9aa32cfd277fae31d4ccb7f5923c29acc32009a144f79ca95e9919
+  - name: cp.icr.io/cp/aibroker/maximo-watsonx-predictor:1.0.9@sha256:c732d9c6e53b05689b29f72e7f93692aadfbcb2963831945c887b35dd9e6fd8b
+  - name: cp.icr.io/cp/aibroker/s3:1.0.13@sha256:3163c628568f184ccdcc87252ec5723623ba91c8d3d18fdcb0dd387bfef94210
+  - name: cp.icr.io/cp/aibroker/store:1.4.6@sha256:4c1539a106cbfe406885b7d139e517b2a33e7cb7cbc18fb0a899846b716e245d
+  - name: cp.icr.io/cp/aibroker/watcher:1.0.18@sha256:589a8aad459be01a3711d99f542bf13206c3a05dda65771553d3f9e80c97801e
+  - name: icr.io/cpopen/ibm-aiservice-operator-bundle:9.2.7@sha256:edcbb956025b99278cff03de075e988ebd1af667fd62dc15b71c4f24cb3f858a
+  - name: icr.io/cpopen/ibm-aiservice:9.2.7@sha256:5a613bd386938f02067b1b4420473327435ba42a571e100a3a2b687f4a5e55c4

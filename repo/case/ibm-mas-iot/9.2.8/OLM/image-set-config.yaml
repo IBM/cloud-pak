@@ -1,0 +1,24 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  additionalImages:
+  - name: cp.icr.io/cp/mas/ltpakeys-generator:3.4.18-amd64@sha256:6962e4b0437d30d4fac60f5e0efbb633089a88dc9194fc6d49af4a40f1f2c8ce
+  - name: cp.icr.io/cp/monitor/maximo-iot-monitor-auth-api:9.2.28@sha256:7514c6aefdd69ff40f12fa83b6b0a864538b3562bc9b25e5f33a915052acbf8c
+  - name: cp.icr.io/cp/wiotp/api-mbgadmin:4.1.44@sha256:b20641da46c9810e42ade9776c5c9688991df7108782319ba436258d1b3bc329
+  - name: cp.icr.io/cp/wiotp/ibm-iot-auth:9.2.40@sha256:ba0b20b55171970fe05f130380acde68ae4d83dcce5d3591007836b738f05446
+  - name: cp.icr.io/cp/wiotp/ibm-iot-devops:12.0.26@sha256:13f348ba18e7718937eb8358138e353f8cf93ef71615507d62183120a1343876
+  - name: cp.icr.io/cp/wiotp/ibm-iot-mbgx:9.2.50@sha256:4ae4d4166e6cdcc15bb51405502d2dcbcf08d25ca3486e075b27eb52be6b8ae5
+  - name: cp.icr.io/cp/wiotp/ibm-iot-mfgx:9.2.59@sha256:1e3ae738f962989d9c5b8c2a5669ebb8bec6b251e7aa5608f9d9d6fc905d3947
+  - name: cp.icr.io/cp/wiotp/ibm-iot-workspace:9.2.49@sha256:c0708470f5c7a8168fc1abc173a2d5e2c310e81579879c7d922ea890a6188c29
+  - name: cp.icr.io/cp/wiotp/ibm-mas-iot-primary-entity:9.2.8@sha256:175374069857b596c538e30102e013e08ee45007453188c549fe40df58eb7e53
+  - name: cp.icr.io/cp/wiotp/messagegateway-server-configurator:1.6.168@sha256:2164f1c49241b257d8c39b7555cf66dd28feeaf0dffa847f1e81d54e8ab9019e
+  - name: cp.icr.io/cp/wiotp/messagegateway-server:1.6.168@sha256:5d0563388e3cecdd2ac3168829bc2a03009adbce72f485d5dff2b97f3d8f59f1
+  - name: cp.icr.io/cp/wiotp/messagesight-configurator:5.16.176@sha256:86eabbbc143d1ec8e36cf61e99c59df5e558d3b53b679a59bd8e9158ac3ed607
+  - name: cp.icr.io/cp/wiotp/messagesight:5.16.176@sha256:294dc1967b3481d2cb83097172822e9b77166c1edc01a8a67424f845d3d1ce21
+  - name: cp.icr.io/cp/wiotp/monagent-iot:2.3.191@sha256:fbe60040061d7c2785e43ff5a8ac6c6b8db06ef11db5fa65342fedb1e96740ac
+  - name: cp.icr.io/cp/wiotp/monagent-msserver:9.2.37@sha256:41a46d0e4a739240b2ad4b4f28377ec97b1d6474657108ce85244abf81a31741
+  - name: cp.icr.io/cp/wiotp/msproxy-monitor:9.2.61@sha256:b219d37f0f7bb2b59fbd3cbc6e0230761e387a2fc86e1a10437be9b1c94837e2
+  - name: cp.icr.io/cp/wiotp/msproxy:9.2.61@sha256:b697ddc37fc97d85b130d5a4946107d7ec83f67adaa51927e8de7e8a59c82722
+  - name: cp.icr.io/cp/wiotp/statsd:1.3.222@sha256:2aee70e9c709aa1c64d8a783f89a14786a596803a981938834e28a130aa87099
+  - name: icr.io/cpopen/ibm-mas-iot-operator-bundle:9.2.8@sha256:b5d607914d0265c59e58514207117c00eebaa3640b77a74653944d28e3cbbfc8
+  - name: icr.io/cpopen/ibm-mas-iot:9.2.8@sha256:688ada0b489a6a7ef0308613ec9eea8c71651540b704135c4425150f93cdc87a
