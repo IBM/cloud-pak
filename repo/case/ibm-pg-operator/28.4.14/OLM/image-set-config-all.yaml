@@ -1,0 +1,12 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+mirror:
+  operators:
+  - catalog: icr.io/cpopen/ibm-pg-operator-catalog@sha256:a8fb2036abe3c3961bb78a7ed9d26af357ddbdc3d944f94272042fe934ae075f
+    packages:
+    - name: ibm-pg-operator
+      channels:
+      - name: v28
+    full: true
+  additionalImages:
+  - name: icr.io/cpopen/ibm-pg-operator-catalog:v28.4.14@sha256:a8fb2036abe3c3961bb78a7ed9d26af357ddbdc3d944f94272042fe934ae075f

@@ -1,0 +1,10 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: ibm-pg-operator-catalog
+  namespace: openshift-marketplace
+spec:
+  displayName: ibm-pg-operator-28.4.14
+  publisher: IBM
+  image: icr.io/cpopen/ibm-pg-operator-catalog@sha256:a8fb2036abe3c3961bb78a7ed9d26af357ddbdc3d944f94272042fe934ae075f
+  sourceType: grpc
